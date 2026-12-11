@@ -1,0 +1,20 @@
+{
+  "run_mode": "train",
+  "checkpoint_origin": "official",
+  "checkpoint_file": "D:\\VietReceipt_Table_Handover\\table_ocr\\pretrained\\vgg-seq2seq.pth",
+  "checkpoint_sha256": "0921503a41375a0584268e23ef3d414ea478a8fe8777865c7745d38f2d0bc5db",
+  "upstream_url": "https://github.com/pbcquoc/vietocr/releases/download/v0.3.2/vgg-seq2seq.pth",
+  "dataset": "D:\\VietReceipt_Table_Handover\\table_ocr\\dataset",
+  "dataset_summary_sha256": "70ac8a365d5dfd78817b7edf08eec78e833502a62b44c23984675e5c203c7809",
+  "seed": 73,
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.5.1+cpu",
+  "numpy": "1.26.4",
+  "batch_size": 32,
+  "max_epochs": 8,
+  "patience": 3,
+  "learning_rate": 0.0002,
+  "freeze_cnn": true,
+  "selection": "validation product-name CER, then overall field CER"
+}

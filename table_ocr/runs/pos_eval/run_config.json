@@ -1,0 +1,20 @@
+{
+  "run_mode": "eval_only",
+  "checkpoint_origin": "pos",
+  "checkpoint_file": "models\\ocr\\HEADER-CHECKPOINT-PRIMARY\\models\\vietocr-pos\\checkpoint.pth",
+  "checkpoint_sha256": "a4b7a6985859b8817af993870c1de5ffef8e3c3322c4e317f3964d07d317a2c2",
+  "upstream_url": null,
+  "dataset": "D:\\VietReceipt_Table_Handover\\table_ocr\\dataset",
+  "dataset_summary_sha256": "70ac8a365d5dfd78817b7edf08eec78e833502a62b44c23984675e5c203c7809",
+  "seed": 73,
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.5.1+cpu",
+  "numpy": "1.26.4",
+  "batch_size": 16,
+  "max_epochs": 8,
+  "patience": 3,
+  "learning_rate": 0.0002,
+  "freeze_cnn": true,
+  "selection": "validation product-name CER, then overall field CER"
+}

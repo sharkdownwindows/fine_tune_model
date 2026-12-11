@@ -1,0 +1,120 @@
+{
+  "train": {
+    "images": 606,
+    "rows": 2078,
+    "crops": 4162,
+    "multi_line_names": 103,
+    "crop_alignment": {
+      "exact": 3643,
+      "spacing_only": 235,
+      "manual_review": 84,
+      "visible_index_split": 200
+    },
+    "fields": {
+      "stt": {
+        "no_exact_match": 1626,
+        "accepted": 319,
+        "ambiguous_exact_match": 16,
+        "shared_block": 115,
+        "visual_qa_exclusion": 1,
+        "empty_gold": 1
+      },
+      "ten_dich_vu": {
+        "no_exact_match": 1391,
+        "accepted": 671,
+        "unsupported_transcript": 5,
+        "line_overlap_or_too_long": 10,
+        "ambiguous_row_anchor": 1
+      },
+      "don_vi_tinh": {
+        "no_exact_match": 1556,
+        "empty_gold": 400,
+        "accepted": 122
+      },
+      "so_luong": {
+        "no_exact_match": 1097,
+        "accepted": 794,
+        "ambiguous_exact_match": 19,
+        "shared_block": 115,
+        "empty_gold": 49,
+        "line_overlap_or_too_long": 3,
+        "ambiguous_row_anchor": 1
+      },
+      "don_gia": {
+        "empty_gold": 251,
+        "no_exact_match": 408,
+        "accepted": 962,
+        "ambiguous_exact_match": 347,
+        "shared_block": 109,
+        "ambiguous_row_anchor": 1
+      },
+      "thanh_tien": {
+        "no_exact_match": 435,
+        "accepted": 1167,
+        "ambiguous_exact_match": 365,
+        "shared_block": 109,
+        "ambiguous_row_anchor": 1,
+        "visual_qa_exclusion": 1
+      }
+    },
+    "crops_manifest_sha256": "e7df31de4c6fae98b6c85b7fc5ab1274ac32dd06c4d0176b8f5ebabceb0a0947"
+  },
+  "val": {
+    "images": 78,
+    "rows": 215,
+    "crops": 452,
+    "multi_line_names": 10,
+    "crop_alignment": {
+      "exact": 368,
+      "visible_index_split": 11,
+      "manual_review": 61,
+      "spacing_only": 12
+    },
+    "fields": {
+      "stt": {
+        "no_exact_match": 156,
+        "shared_block": 18,
+        "accepted": 36,
+        "ambiguous_exact_match": 3,
+        "empty_gold": 1,
+        "visual_qa_exclusion": 1
+      },
+      "ten_dich_vu": {
+        "accepted": 66,
+        "no_exact_match": 147,
+        "line_overlap_or_too_long": 1,
+        "visual_qa_exclusion": 1
+      },
+      "don_vi_tinh": {
+        "no_exact_match": 91,
+        "empty_gold": 64,
+        "accepted": 60
+      },
+      "so_luong": {
+        "no_exact_match": 85,
+        "empty_gold": 19,
+        "shared_block": 18,
+        "accepted": 88,
+        "ambiguous_exact_match": 3,
+        "line_overlap_or_too_long": 1,
+        "ambiguous_row_anchor": 1
+      },
+      "don_gia": {
+        "no_exact_match": 47,
+        "empty_gold": 31,
+        "accepted": 93,
+        "ambiguous_exact_match": 33,
+        "shared_block": 10,
+        "ambiguous_row_anchor": 1
+      },
+      "thanh_tien": {
+        "no_exact_match": 67,
+        "empty_gold": 1,
+        "accepted": 95,
+        "ambiguous_exact_match": 42,
+        "shared_block": 10
+      }
+    },
+    "crops_manifest_sha256": "fcd05da446fce088fd491c227bc27cc23d2e78bc6e72253cf6ec157347045902"
+  }
+}

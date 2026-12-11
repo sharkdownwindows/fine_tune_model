@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "b8d909a946686fb12e256e1fd559878dc24e3ebfb57a172d6cef09dd0ecfea23",
+  "best_epoch": 3,
+  "architecture_loaded_strictly": true,
+  "frozen_cnn_weights_identical": true,
+  "changed_seq2seq_state_tensors": 20,
+  "validation_metrics_reproduced": true,
+  "equal_crop_predictions": 452,
+  "original_page_polygon_inference": [
+    "bill_275-002-ten_dich_vu",
+    "bill_275-003-ten_dich_vu",
+    "bill_458-001-ten_dich_vu",
+    "bill_493-001-ten_dich_vu",
+    "bill_547-003-ten_dich_vu",
+    "bill_733-002-ten_dich_vu",
+    "bill_815-001-ten_dich_vu",
+    "bill_815-002-ten_dich_vu",
+    "bill_836-001-ten_dich_vu",
+    "bill_836-002-ten_dich_vu"
+  ]
+}

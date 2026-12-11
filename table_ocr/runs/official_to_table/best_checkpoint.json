@@ -1,0 +1,19 @@
+{
+  "epoch": 3,
+  "checkpoint_sha256": "b8d909a946686fb12e256e1fd559878dc24e3ebfb57a172d6cef09dd0ecfea23",
+  "initial_checkpoint_sha256": "0921503a41375a0584268e23ef3d414ea478a8fe8777865c7745d38f2d0bc5db",
+  "validation_name_cer": 0.0035714285714285713,
+  "validation_overall_cer": 0.007527286413248024,
+  "architecture": "vgg19_bn+seq2seq",
+  "config_sha256": {
+    "base.yml": "9c8283fadb950f06f5d3400475f80d5355700ff315c9c48b7875e6ea66647d1c",
+    "vgg-seq2seq.yml": "0160ba8d442ae96f4c6095b92ac3521c59b83ce6eda9fd5459e8628a5586c3e8"
+  },
+  "input": {
+    "height": 32,
+    "min_width": 32,
+    "max_width": 512,
+    "color": "RGB"
+  },
+  "decoder": "greedy"
+}
