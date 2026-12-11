@@ -1,0 +1,62 @@
+{
+  "bill_id": "bill_804",
+  "image_size": {
+    "width": 535,
+    "height": 137
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_14h28m50s912_4ib9j6997cc220ab484da7b57d84c9b061ea510_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 804,
+  "ocr_run_id": "fc7bff47-05c4-46a5-b182-327ce536177d",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        70,
+        466,
+        133
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "600.000",
+        "1",
+        "Khäm Mät [Phong VIP][B",
+        "-",
+        "Hang2]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Mắt [Phòng VIP] [B\\ Hạng 2]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "600.000"
+      }
+    }
+  ]
+}

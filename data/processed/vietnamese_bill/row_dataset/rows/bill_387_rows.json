@@ -1,0 +1,194 @@
+{
+  "bill_id": "bill_387",
+  "image_size": {
+    "width": 662,
+    "height": 636
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_11h06m12s381_b3vyoj9bda0e58b0e94becbd974ceb18a046430_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 387,
+  "ocr_run_id": "3d402165-f69b-49e8-8ba7-4fb11d1f3ba2",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        12,
+        85,
+        605,
+        199
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "Zealargy1omg",
+        "1",
+        "Hg.492",
+        "5010E191515013",
+        "08",
+        "Mien",
+        "30",
+        "1210"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Zealargy 10mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.087",
+        "thanh_tien": "182.610"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        12,
+        220,
+        607,
+        325
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 0.8,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "Attoni",
+        "2",
+        "5016-133-25",
+        "Hug14202s",
+        "30",
+        "1050",
+        "Vien",
+        "148500"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Attom",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.950",
+        "thanh_tien": "148.500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        19,
+        345,
+        607,
+        459
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 0.8125,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "Sovalimus,03%-up12g",
+        "m",
+        "S01o:n31025",
+        "Hdca13102028",
+        "1",
+        "301",
+        "Tust",
+        "303450"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sovalimus 0,03% - tuýp 12g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "303.450",
+        "thanh_tien": "303.450"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        22,
+        471,
+        607,
+        628
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 0.8235,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "CREDERAILOIION-HOP",
+        "4",
+        "40MIL",
+        "5610:03015",
+        "Ha.182028",
+        "w",
+        "Hop",
+        "12000",
+        "120000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CREDERM LOTION - HỘP 40ML",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    }
+  ]
+}

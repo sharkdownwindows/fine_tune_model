@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_814",
+  "image_size": {
+    "width": 696,
+    "height": 484
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_15h38m33s619_robz5u0adbbee27cf54abb80a472f28d6975f90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 814,
+  "ocr_run_id": "00158efd-fb40-4fdf-81e2-c015e7411f45",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        106,
+        626,
+        172
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1.[CLC] Khäm dich",
+        "1",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        172,
+        626,
+        235
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.8571,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "155",
+        "5",
+        "2.Cicrpheniramin",
+        "31",
+        "4mgVien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Clorpheniramin 4mg (Viên)",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "31",
+        "thanh_tien": "155"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        238,
+        626,
+        302
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "3.Imexime 100",
+        "36.515",
+        "7.303",
+        "5",
+        "100MG-GO"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Imexime 100 (100MG-GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "7.303",
+        "thanh_tien": "36.515"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        16,
+        304,
+        621,
+        395
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "4.KIN BABY",
+        "139.172",
+        "1",
+        "139.172",
+        "TEETHING GEL",
+        "(TUYP30G"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "KIN BABY TEETHING GEL (TUÝP 30G)",
+        "so_luong": "1",
+        "don_vi_tinh": "TUÝP",
+        "don_gia": "139.172",
+        "thanh_tien": "139.172"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        398,
+        626,
+        461
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 0.8667,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "5.Zinbebe10mg/5rnl",
+        "1",
+        "36.380",
+        "36.380",
+        "Lo80mi"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Zinbebe10mg/5ml (Lọ 80ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "36.380",
+        "thanh_tien": "36.380"
+      }
+    }
+  ]
+}

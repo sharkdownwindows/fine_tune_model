@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_880",
+  "sample_index": 880,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 880,
+  "source_image": "img_20251226_07h49m24s500_colhuabebe66717a104383bee786d2ac67034f0_0.jpg",
+  "image_size": {
+    "width": 861,
+    "height": 236
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BILAXTEN 20mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.951",
+      "thanh_tien": "557.256"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_239",
+  "sample_index": 239,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 239,
+  "source_image": "da4612a939d2480cb5724a57e32debdd0_0.jpg",
+  "image_size": {
+    "width": 684,
+    "height": 517
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.629",
+      "thanh_tien": "101.629"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Boncinco (ỐNG 7,5ML)",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "13.268",
+      "thanh_tien": "132.680"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pectol Te (Chai 90ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "51.360",
+      "thanh_tien": "51.360"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "A.t Fexofenadin (30mg/5ml - Chai 60ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "65.270",
+      "thanh_tien": "65.270"
+    }
+  ]
+}

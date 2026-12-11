@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_825",
+  "image_size": {
+    "width": 674,
+    "height": 484
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_08h36m37s081_6wlcmp77bf185cfdf34b729022d42765963e250_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 825,
+  "ocr_run_id": "a65c5c12-a5e8-4d7b-8e8e-287a824b57f8",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        109,
+        607,
+        173
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "1. Kham dich vu",
+        "150.000",
+        "1",
+        "theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        174,
+        608,
+        239
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "265.360",
+        "2.BoncincoONG",
+        "13.268",
+        "20",
+        "7,5ML)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Boncinco (ỐNG 7,5ML)",
+        "so_luong": "20",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "13.268",
+        "thanh_tien": "265.360"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        20,
+        242,
+        610,
+        334
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "101.629",
+        "3.Codintec",
+        "101.629",
+        "1",
+        "100mg/5mlLo",
+        "70ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        338,
+        610,
+        398
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "126.000",
+        "126.000",
+        "4.Pro-Acidol Plus",
+        "1",
+        "LO50G"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        22,
+        404,
+        611,
+        467
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "72.760",
+        "5.Prospan Cough",
+        "1",
+        "Syrup(chai 85ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    }
+  ]
+}

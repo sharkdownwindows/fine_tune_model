@@ -1,0 +1,87 @@
+{
+  "bill_id": "bill_919",
+  "image_size": {
+    "width": 1056,
+    "height": 341
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_22h02m04s685_qfzpbe0a76f60a79674033991820b49701a42f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 919,
+  "ocr_run_id": "76a98636-c6a1-43b6-97cb-f2710b4d7fa5",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        115,
+        152,
+        1018,
+        236
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.8824,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1/Taromentin457ug/5l",
+        "230.160ong",
+        "1Chaix230.160"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Taromentin 457mg/5ml:",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "230.160",
+        "thanh_tien": "230.160"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        110,
+        248,
+        1019,
+        338
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9524,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "2/SiroSnapcef 8mg/5ml10ml:",
+        "96.190dong",
+        "10Ongx",
+        "9.619"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siro Snapeef 8mg/5ml; 10ml:",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9.619",
+        "thanh_tien": "96.190"
+      }
+    }
+  ]
+}

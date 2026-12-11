@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_424",
+  "sample_index": 424,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 424,
+  "source_image": "img_20251215_10h34m07s580_j48dow4ff267a6347f44f086fbe3bfa49f64880_0.jpg",
+  "image_size": {
+    "width": 887,
+    "height": 509
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Calcium Hasan 250mg 150mg + 1470mg (Hasan-dermapharm,VN)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "9,996"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng FT3 (Free Triiodothyronine) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "13,460"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Định lượng FT4 (Free Thyroxine) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "13,460"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Định lượng TSH (Thyroid Stimulating hormone) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "12,340"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "KHÁM NỘI TIẾT (SỐ 310)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "10,120"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Levothyrox 75mcg (Merck,Đức)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "8,109"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "SaVi Losartan 100 100mg (Savipharm,VN)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "16,800"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Stavacor 20mg (Công ty TNHH Sinh dược phẩm Hera,VN)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "35,560"
+    }
+  ]
+}

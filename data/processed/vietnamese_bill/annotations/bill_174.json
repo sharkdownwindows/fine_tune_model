@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_174",
+  "sample_index": 174,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 174,
+  "source_image": "a0f49ce38e09480d8182e630fb5a91420_0.jpg",
+  "image_size": {
+    "width": 979,
+    "height": 259
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "FOVIRPOXIL 300MG *(AT2025)-G4",
+      "so_luong": "126",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15,940",
+      "thanh_tien": "2,008,440"
+    }
+  ]
+}

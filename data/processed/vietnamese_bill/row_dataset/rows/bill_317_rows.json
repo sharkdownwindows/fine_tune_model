@@ -1,0 +1,183 @@
+{
+  "bill_id": "bill_317",
+  "image_size": {
+    "width": 926,
+    "height": 596
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_09h33m31s130_abf5xwe9739ecda97a4ccd943615617af1c0d40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 317,
+  "ocr_run_id": "8c4f5dc1-ee1f-4381-8d42-75af3e00e946",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        71,
+        49,
+        782,
+        201
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "74.900",
+        "174.900",
+        "1 Tphplus",
+        "360mg/60mlLo",
+        "60ml)",
+        "1025",
+        "L0",
+        "Handung:30/10/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tphplus 360mg/60ml (Lọ 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "74.900",
+        "thanh_tien": "74.900"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        68,
+        213,
+        782,
+        316
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "5.814",
+        "58.140",
+        "2",
+        "EnteroBELLAGóI10",
+        "Gi6i",
+        "Han.ung:26/07/2028",
+        "L25035GN"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "EnteroBELLA (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.814",
+        "thanh_tien": "58.140"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        75,
+        323,
+        782,
+        449
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000018",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "ThuocHo Astemix",
+        "1",
+        "65.163",
+        "65.163",
+        "3",
+        "Chai",
+        "(chai120ml)",
+        "L508094",
+        "Handdng07/07/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "65.163",
+        "thanh_tien": "65.163"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        71,
+        458,
+        782,
+        572
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "40.66040.660",
+        "1",
+        "4 ColicareDrops",
+        "Chai",
+        "(Chai15m",
+        "L6162P2407X"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "40.660",
+        "thanh_tien": "40.660"
+      }
+    }
+  ]
+}

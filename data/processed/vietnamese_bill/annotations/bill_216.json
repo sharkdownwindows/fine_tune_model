@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_216",
+  "sample_index": 216,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 216,
+  "source_image": "c669f979baa34c75accee6b06d1988e10_0.jpg",
+  "image_size": {
+    "width": 553,
+    "height": 533
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám TMH",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "126,750"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bộ dụng cụ xông họng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "26,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Phương pháp Proetz",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "113,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Xông Họng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "43,500"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Ambroxol Auxilto 30 mg",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "24,150"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Meseca",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "96,000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Osvimec 300",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "148,400"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Pharbacol 650mg",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "21,000"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "Xonatrix forte",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "7,490"
+    }
+  ]
+}

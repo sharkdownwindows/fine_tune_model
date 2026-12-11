@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_450",
+  "image_size": {
+    "width": 922,
+    "height": 477
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_16h43m03s443_71eltd61a4c3ae812f4299ad85d1e2955ed2eb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 450,
+  "ocr_run_id": "b27fd358-8554-4cf6-a84e-676c4b994124",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        45,
+        894,
+        170
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1. DORITHRICIN",
+        "Lsx2461001",
+        "Handüng:29/10/2026",
+        "66.528d",
+        "21Vién X 3.168d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "DORITHRICIN",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.168",
+        "thanh_tien": "66.528"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        71,
+        238,
+        894,
+        363
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "CETIRIZINE Stella 10mg",
+        "Handüng01/07/2028",
+        "LsX090725",
+        "14 Vién X 506d",
+        "7.084d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CETIRIZINE Stella 10mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "506",
+        "thanh_tien": "7.084"
+      }
+    }
+  ]
+}

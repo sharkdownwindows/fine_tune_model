@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_755",
+  "sample_index": 755,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 755,
+  "source_image": "img_20251223_19h12m01s590_1mwkosd269a486389042d2ba5def4eed35e4a50_0.jpg",
+  "image_size": {
+    "width": 680,
+    "height": 352
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "EZVASTEN 20mg + 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "192.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "COPEDINA 75mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "268.900"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ESSEIL 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "173.340"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NEBICOR 5MG TABLETS",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "206.070"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "LOSAR DENK 100",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "286.470"
+    }
+  ]
+}

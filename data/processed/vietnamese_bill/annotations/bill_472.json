@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_472",
+  "sample_index": 472,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 472,
+  "source_image": "img_20251216_08h53m48s161_c5o00w7c52e5b79795495da39161c06e25485f0_0.jpg",
+  "image_size": {
+    "width": 846,
+    "height": 212
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Celebrex [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.740",
+      "thanh_tien": "178.360"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Rabicad 20 [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.550",
+      "thanh_tien": "119.700"
+    }
+  ]
+}

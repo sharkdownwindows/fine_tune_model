@@ -1,0 +1,118 @@
+{
+  "bill_id": "bill_292",
+  "image_size": {
+    "width": 960,
+    "height": 441
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251211_12h55m32s562_o3dfhd787b87be431745739f7e117336402ad40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 292,
+  "ocr_run_id": "160843e5-b274-45d3-8e41-8d16735dec23",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        16,
+        74,
+        756,
+        211
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "56Vien49.896",
+        "l calciFERAT750",
+        "ing/200IU",
+        "S616:020125",
+        "HD:07/01/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "calciFERAT 750 mg/200 IU",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "49.896"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        10,
+        228,
+        758,
+        318
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "56 Vi@n49.896",
+        "2Bidinatec5mg",
+        "HD:26/03/2027S16:25001"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bidinatec 5 mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "49.896"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        13,
+        336,
+        740,
+        428
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "3Hydrocolacyl 5 mg68Vien6.936",
+        "HD:13/08/2027S616:3100824"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Hydrocolacyl 5 mg",
+        "so_luong": "68",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "6.936"
+      }
+    }
+  ]
+}

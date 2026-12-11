@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_764",
+  "sample_index": 764,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 764,
+  "source_image": "img_20251223_22h24m26s273_loocav908dc274776b4bd99d8a8d7d7f9716860_0.jpg",
+  "image_size": {
+    "width": 837,
+    "height": 331
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Tehep - B (Tenofovir 300mg)",
+      "so_luong": "90",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,100",
+      "thanh_tien": "1,089,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Philiver (Carduus, vitamin..)",
+      "so_luong": "180",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,025",
+      "thanh_tien": "724,500"
+    }
+  ]
+}

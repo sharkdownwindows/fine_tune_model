@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_134",
+  "sample_index": 134,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 134,
+  "source_image": "7aaca00db05e4adfb0c01c5dabe04d9d0_0.jpg",
+  "image_size": {
+    "width": 613,
+    "height": 614
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Oxacilina arena 500mg capsules",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.498",
+      "thanh_tien": "153.944"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEDROL 16MG",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "56.546"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Zynadex 40mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.988",
+      "thanh_tien": "188.748"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Bisufat",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "69.300"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "BACTEROCIN OINT - TUÝP 15G",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "110.250",
+      "thanh_tien": "110.250"
+    }
+  ]
+}

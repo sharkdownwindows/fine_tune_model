@@ -1,0 +1,95 @@
+{
+  "bill_id": "bill_147",
+  "image_size": {
+    "width": 965,
+    "height": 345
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "853993f41b7f49a98b03899aba0c15830_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 147,
+  "ocr_run_id": "a8c6a20e-85e1-4fb5-bcf4-ff99fe9baeaf",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        125,
+        951,
+        215
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "Chup MRI",
+        "1. Chup MRI cöt söng that lurng (1.5 Tesla)",
+        "2,500,000",
+        "1",
+        "x2,500,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Chụp MRI cột sống thắt lưng (1.5 Tesla)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "2,500,000",
+        "thanh_tien": "2,500,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        234,
+        951,
+        322
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "Khäm benh",
+        "2.Khäm benh-CTCHPN",
+        "250,000",
+        "1",
+        "x 250,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Khám bệnh - CTCH (PN)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "250,000",
+        "thanh_tien": "250,000"
+      }
+    }
+  ]
+}

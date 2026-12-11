@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_362",
+  "sample_index": 362,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 362,
+  "source_image": "img_20251213_12h39m07s112_km9b9ia788cc2bdd8a4cfebe0203b63d37d30e0_0.jpg",
+  "image_size": {
+    "width": 699,
+    "height": 491
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "66.854",
+      "thanh_tien": "66.854"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pezypex (Ống 7,5ml)",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "12.787",
+      "thanh_tien": "127.870"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    }
+  ]
+}

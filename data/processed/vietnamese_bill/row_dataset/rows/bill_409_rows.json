@@ -1,0 +1,165 @@
+{
+  "bill_id": "bill_409",
+  "image_size": {
+    "width": 676,
+    "height": 406
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_22h08m05s513_5s598md4ad66182d0d445cad5c5d4a6cb872000_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 409,
+  "ocr_run_id": "07327f2f-5d9b-4362-94a7-e394982c0d50",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        105,
+        608,
+        173
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "1",
+        "150.000",
+        "1.Khäm dich vu",
+        "theo yéu cäu"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        23,
+        171,
+        608,
+        209
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "2.Skhäm bénh",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        24,
+        221,
+        610,
+        320
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "66.933",
+        "9",
+        "7.437",
+        "3.Bufecol 100 Susp",
+        "200mg/10ml-",
+        "Ong 10ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ống 10ml)",
+        "so_luong": "9",
+        "don_vi_tinh": "Ống",
+        "don_gia": "7.437",
+        "thanh_tien": "66.933"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        319,
+        611,
+        388
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000020",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "62.700",
+        "15",
+        "4.180",
+        "4.Usaralphar 4200",
+        "UIGoi)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Usaralphar 4200 UI (Gói)",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.180",
+        "thanh_tien": "62.700"
+      }
+    }
+  ]
+}

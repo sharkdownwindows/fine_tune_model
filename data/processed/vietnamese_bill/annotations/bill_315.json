@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_315",
+  "sample_index": 315,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 315,
+  "source_image": "img_20251212_09h10m25s098_3glrh36a5ee035609a439dbf2ca47b459902160_0.jpg",
+  "image_size": {
+    "width": 732,
+    "height": 293
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SaViMetoc 325mg + 400mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3 300",
+      "thanh_tien": "99.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Amgifer 100mg",
+      "so_luong": "10",
+      "don_vi_tinh": "V",
+      "don_gia": "10 165",
+      "thanh_tien": "101.650"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "NEXIPRAZ 40 40mg",
+      "so_luong": "10",
+      "don_vi_tinh": "V",
+      "don_gia": "5 379",
+      "thanh_tien": "53.790"
+    }
+  ]
+}

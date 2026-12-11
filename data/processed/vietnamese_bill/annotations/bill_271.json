@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_271",
+  "sample_index": 271,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 271,
+  "source_image": "img_20251210_17h23m41s192_qss8w57eee3e06a20141b59f3593c1e490be490_0.jpg",
+  "image_size": {
+    "width": 713,
+    "height": 453
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "COZAAR 100mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.203",
+      "thanh_tien": "941.052"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DOGRELSAVI 75mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "788",
+      "thanh_tien": "66.192"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "EZECEPT 20/10mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.463",
+      "thanh_tien": "542.892"
+    }
+  ]
+}

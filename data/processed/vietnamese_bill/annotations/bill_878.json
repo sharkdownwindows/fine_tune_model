@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_878",
+  "sample_index": 878,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 878,
+  "source_image": "img_20251226_05h27m50s839_geidhr7a1bd90035ec4b6f8e04bd5da837c0250_0.jpg",
+  "image_size": {
+    "width": 551,
+    "height": 798
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám răng hàm mặt_PK Chuyên khoa",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120,000",
+      "thanh_tien": "80,200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Lấy cao răng",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "300,000",
+      "thanh_tien": "207,500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Trám Composite",
+      "so_luong": "2",
+      "don_vi_tinh": "Lần",
+      "don_gia": "200,000",
+      "thanh_tien": "400,000"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Bột đánh bóng nha khoa",
+      "so_luong": "1",
+      "don_vi_tinh": "Con",
+      "don_gia": "6,000",
+      "thanh_tien": "6,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Chêm nhựa",
+      "so_luong": "1",
+      "don_vi_tinh": "Cây",
+      "don_gia": "1,000",
+      "thanh_tien": "1,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Chổi đánh bóng",
+      "so_luong": "1",
+      "don_vi_tinh": "Cây",
+      "don_gia": "4,000",
+      "thanh_tien": "4,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Cọ thoa keo",
+      "so_luong": "1",
+      "don_vi_tinh": "Cây",
+      "don_gia": "600",
+      "thanh_tien": "600"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Mũi khoan kim cương Mani",
+      "so_luong": "1",
+      "don_vi_tinh": "Cây",
+      "don_gia": "34,000",
+      "thanh_tien": "34,000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Ống hút nước bọt",
+      "so_luong": "1",
+      "don_vi_tinh": "Cây",
+      "don_gia": "1,500",
+      "thanh_tien": "1,500"
+    }
+  ]
+}

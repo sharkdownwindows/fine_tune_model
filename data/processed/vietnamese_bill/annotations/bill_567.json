@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_567",
+  "sample_index": 567,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 567,
+  "source_image": "img_20251218_06h57m41s204_wk089jff86862c3e26427d9182465f1ca83c360_0.jpg",
+  "image_size": {
+    "width": 573,
+    "height": 287
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TELMISARTAN 40 STELLA 3X10",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,140",
+      "thanh_tien": "248,400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AMLODIPIN 5MG TRƯỜNG THỌ 3X10",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "700",
+      "thanh_tien": "21,000"
+    }
+  ]
+}

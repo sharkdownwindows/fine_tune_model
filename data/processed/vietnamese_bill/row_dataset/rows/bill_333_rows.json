@@ -1,0 +1,67 @@
+{
+  "bill_id": "bill_333",
+  "image_size": {
+    "width": 563,
+    "height": 263
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_15h59m37s149_c3pm8ue8cba22f534d425595fb088a79ae27ec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 333,
+  "ocr_run_id": "8e92a16c-5c7c-42ba-a4c4-7c555b5ba518",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        29,
+        106,
+        535,
+        235
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "O",
+        "Tongphan tich te",
+        "bao mau ngoai vi",
+        "1",
+        "242.000",
+        "1",
+        "bang may dem",
+        "laser[TT23]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser) [TT23]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "242.000"
+      }
+    }
+  ]
+}

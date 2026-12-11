@@ -1,0 +1,272 @@
+{
+  "bill_id": "bill_936",
+  "image_size": {
+    "width": 623,
+    "height": 570
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_15h57m34s732_ue5cxnb4a09cc4aa244d948d56c169135ad60b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 936,
+  "ocr_run_id": "803fa910-f31d-4766-8865-90c00b4fd69b",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        98,
+        572,
+        154
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.[CLC] Khäm dich",
+        "500.000",
+        "1",
+        "500.000",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        160,
+        572,
+        216
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "2.Bioflora100MG",
+        "4",
+        "5.885",
+        "23.540",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bioflora 100MG (GÓI)",
+        "so_luong": "4",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "5.885",
+        "thanh_tien": "23.540"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        220,
+        570,
+        304
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "3.Bravine Inmed",
+        "1",
+        "106.979",
+        "106.979",
+        "125mg/5miLo",
+        "40ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Bravine Inmed 125mg/5ml (Lọ 40ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "106.979",
+        "thanh_tien": "106.979"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        305,
+        568,
+        363
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "40.660",
+        "4.Colicare Drops",
+        "1",
+        "40.660",
+        "Chai 15mi"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "40.660",
+        "thanh_tien": "40.660"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        365,
+        568,
+        425
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "255.150",
+        "255.150",
+        "5.EczekalmTuyp",
+        "1",
+        "50ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Eczekalm (Tuýp 50ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "255.150",
+        "thanh_tien": "255.150"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        14,
+        425,
+        570,
+        488
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000034",
+        "p0_b000031",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "5.280",
+        "5",
+        "26.400",
+        "6.Eucol1,25mg/5ml",
+        "Ong 5ml)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Eucol 1,25mg/5ml (Ống 5ml)",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.280",
+        "thanh_tien": "26.400"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        14,
+        491,
+        568,
+        547
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000036",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "1",
+        "72.760",
+        "72.760",
+        "7.Prospan Cough",
+        "Syrupchai 85ml"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    }
+  ]
+}

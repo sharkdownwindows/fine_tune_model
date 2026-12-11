@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_054",
+  "sample_index": 54,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 54,
+  "source_image": "27447384a17e431d8f33735df6f733120_0.jpg",
+  "image_size": {
+    "width": 515,
+    "height": 791
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Ngoại _ PK Chuyên khoa",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120,000",
+      "thanh_tien": "120,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Thay băng (vết thương hoặc vết mổ ≤ 15cm)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "100,000",
+      "thanh_tien": "100,000"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Agi-Vita C 500mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "500",
+      "thanh_tien": "7,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Ceutocid 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,420",
+      "thanh_tien": "89,880"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Hapacol 650mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "809",
+      "thanh_tien": "11,326"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Kagasdine 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "500",
+      "thanh_tien": "7,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Mecefix - B.E 250mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10,593",
+      "thanh_tien": "148,302"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Usaralphar 4200 UI",
+      "so_luong": "14",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5,564",
+      "thanh_tien": "77,896"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_082",
+  "sample_index": 82,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 82,
+  "source_image": "54409609494b47989e0085c1bf4230680_0.jpg",
+  "image_size": {
+    "width": 957,
+    "height": 562
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Chườm ngải - T7",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "80.000",
+      "thanh_tien": "80.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Cấy chỉ JBP V-line - T7",
+      "so_luong": "15",
+      "don_vi_tinh": "Huyệt",
+      "don_gia": "100.000",
+      "thanh_tien": "1.500.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Xoa bóp bấm huyệt bằng tay [KK] (T7)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120.000",
+      "thanh_tien": "120.000"
+    }
+  ]
+}

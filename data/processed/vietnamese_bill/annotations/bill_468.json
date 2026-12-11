@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_468",
+  "sample_index": 468,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 468,
+  "source_image": "img_20251216_07h34m34s598_3zic84ce3752df1dac4fe3809ee4db9652e7e50_0.jpg",
+  "image_size": {
+    "width": 842,
+    "height": 330
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Nasargum [02]",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.690",
+      "thanh_tien": "427.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "492.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Atinalox [02]",
+      "so_luong": "20",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.410",
+      "thanh_tien": "128.200"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Soldexbu [02]",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.450",
+      "thanh_tien": "218.000"
+    }
+  ]
+}

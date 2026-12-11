@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_737",
+  "image_size": {
+    "width": 552,
+    "height": 585
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_10h02m03s029_mj5jfk1bcc9f1d5e9243aa93fb30401e4228510_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 737,
+  "ocr_run_id": "44962926-b8a6-4edd-900f-6c4088ead1ab",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        35,
+        12,
+        507,
+        117
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.EXFORGE 5/80mg",
+        "Han dung30/04/2028",
+        "Lsx.B9559J",
+        "10.686",
+        "84 Vien x",
+        "897.624"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "EXFORGE 5/80mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.686",
+        "thanh_tien": "897.624"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        35,
+        157,
+        507,
+        262
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.CONCOR COR2.5mg",
+        "Losx.4225C60100",
+        "Han dung23/02/2027",
+        "3.462",
+        "290.808",
+        "84 Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CONCOR COR 2.5mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.462",
+        "thanh_tien": "290.808"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        35,
+        301,
+        504,
+        406
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.JARDIANCE 25mg",
+        "LsX404826",
+        "Han dung22/08/2027",
+        "2.384.760",
+        "28.390",
+        "84 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "JARDIANCE 25mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "28.390",
+        "thanh_tien": "2.384.760"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        38,
+        442,
+        549,
+        538
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4.LIPITOR10mg",
+        "DAGIAOT",
+        "Losx.",
+        "Handung17/09/2027",
+        "1.432.788",
+        "17.057",
+        "84 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "LIPITOR 10mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.057",
+        "thanh_tien": "1.432.788"
+      }
+    }
+  ]
+}

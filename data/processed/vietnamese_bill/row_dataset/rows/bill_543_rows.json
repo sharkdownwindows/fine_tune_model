@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_543",
+  "image_size": {
+    "width": 611,
+    "height": 480
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_15h27m27s056_4hh3sgf3d3af98cf2e4f2290641ba00bf639340_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 543,
+  "ocr_run_id": "86d1bf6c-85cb-48d5-8407-32e1e0f8f198",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        104,
+        589,
+        171
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "1",
+        "500.000",
+        "1.[CLC] Khäm dich",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        28,
+        173,
+        589,
+        237
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "159.000",
+        "159.000",
+        "1",
+        "2.Chup Xquang",
+        "nguc thang"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Chụp Xquang ngực thẳng",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "159.000",
+        "thanh_tien": "159.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        30,
+        239,
+        589,
+        327
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "11.770",
+        "117.700",
+        "10",
+        "3.Alfokid Syrup",
+        "0,1g/5mlT",
+        "5mi)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Alfokid Syrup 0,1g/5ml (Túi 5ml)",
+        "so_luong": "10",
+        "don_vi_tinh": "Túi",
+        "don_gia": "11.770",
+        "thanh_tien": "117.700"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        28,
+        330,
+        589,
+        393
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "41.730",
+        "1",
+        "4.Breezol 2mg/5m",
+        "41.730",
+        "Chai 100ml"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Breezol 2mg/5ml (Chai 100ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "41.730",
+        "thanh_tien": "41.730"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        33,
+        384,
+        589,
+        457
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "2",
+        "123.690",
+        "5.Ziusa 200MG/5ML",
+        "247.380",
+        "LO22,5ML"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Ziusa 200MG/5ML (LO 22,5ML)",
+        "so_luong": "2",
+        "don_vi_tinh": "LO",
+        "don_gia": "123.690",
+        "thanh_tien": "247.380"
+      }
+    }
+  ]
+}

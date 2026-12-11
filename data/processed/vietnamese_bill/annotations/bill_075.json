@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_075",
+  "sample_index": 75,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 75,
+  "source_image": "43ae3a71b4fd4505a0edea9fdb88773c0_0.jpg",
+  "image_size": {
+    "width": 1047,
+    "height": 127
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MyoNAL 50mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.757",
+      "thanh_tien": "78.897"
+    }
+  ]
+}

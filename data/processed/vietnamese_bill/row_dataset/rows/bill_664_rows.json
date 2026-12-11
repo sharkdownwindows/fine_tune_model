@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_664",
+  "image_size": {
+    "width": 793,
+    "height": 304
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_09h03m26s948_j5ou067e514801adf44218ba1fb2aa404288f60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 664,
+  "ocr_run_id": "ca95ad1e-1211-4fc1-bf36-916f31cd1a54",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        137,
+        737,
+        220
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9048,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "sleuam phy khoaTrang den SL1",
+        "350,000",
+        "DICHVU KHAC"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Siêu âm phụ khoa (Trắng đen)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "350,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        236,
+        736,
+        298
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "Khäm benh/Tu van San,Phu Khoa SL",
+        "200,000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Khám bệnh/ Tư vấn Sản, Phụ Khoa",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "200,000"
+      }
+    }
+  ]
+}

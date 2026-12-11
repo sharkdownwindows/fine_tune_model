@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_083",
+  "sample_index": 83,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 83,
+  "source_image": "549410e1fe2f4ecd9a75cd24be73d4160_0.jpg",
+  "image_size": {
+    "width": 598,
+    "height": 534
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Attom",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "148.500"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BV Lastin 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.508",
+      "thanh_tien": "75.240"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Althax 120mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.671",
+      "thanh_tien": "85.065"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Neutasol - tuýp 30g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "25.953",
+      "thanh_tien": "25.953"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Balm 200ml - Neutraderm",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "399.202",
+      "thanh_tien": "399.202"
+    }
+  ]
+}

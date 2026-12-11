@@ -1,0 +1,115 @@
+{
+  "bill_id": "bill_090",
+  "image_size": {
+    "width": 937,
+    "height": 309
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "611a0e973fdc4f46803aece8d2433d610_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 90,
+  "ocr_run_id": "277eea7a-de23-49dd-80d4-a790e2986ab3",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        77,
+        61,
+        874,
+        102
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "Moi ho hap",
+        "129.400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Nội hô hấp",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "129.400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        79,
+        113,
+        870,
+        225
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "Dengue NS1 Ag test nhanh.khong",
+        "76.500",
+        "chi dinh dong thoi Dengue IgM/",
+        "IgG]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Dengue NS1 Ag test nhanh. [ không chỉ định đồng thời Dengue IgM/ IgG]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "76.500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        79,
+        223,
+        873,
+        297
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Tongphan tich te bao maungoai vi",
+        "45.300",
+        "bangmay dem Laser"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi bằng máy đếm Laser",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "45.300"
+      }
+    }
+  ]
+}

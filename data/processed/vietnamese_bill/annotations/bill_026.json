@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_026",
+  "sample_index": 26,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 26,
+  "source_image": "157_11__0.jpg",
+  "image_size": {
+    "width": 546,
+    "height": 248
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZINNAT TAB 250mg",
+      "so_luong": "10",
+      "don_vi_tinh": "",
+      "don_gia": "13.386",
+      "thanh_tien": "133.860"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SINGULAIR 4mg SACHET",
+      "so_luong": "5",
+      "don_vi_tinh": "",
+      "don_gia": "14.447",
+      "thanh_tien": "72.235"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PREDSTAD 20mg",
+      "so_luong": "5",
+      "don_vi_tinh": "",
+      "don_gia": "4.895",
+      "thanh_tien": "24.475"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "300.000",
+      "thanh_tien": "300.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "bill_id": "bill_978",
+  "image_size": {
+    "width": 891,
+    "height": 225
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251229_12h44m07s994_cmkv14b8b98dcb17574d99897af23345f18c6f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 978,
+  "ocr_run_id": "bc079236-2311-4ea2-9083-fdb98547dee0",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        39,
+        80,
+        879,
+        207
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.9333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "12.120",
+        "1.212",
+        "Vi&n",
+        "10:",
+        "1",
+        "Levothyrox5omcg",
+        "(Vi/15v)",
+        "-",
+        "-.",
+        "01/08/2027",
+        "G02F7E"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Levothyrox 50mcg (Vỉ/15v)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.212",
+        "thanh_tien": "12.120"
+      }
+    }
+  ]
+}

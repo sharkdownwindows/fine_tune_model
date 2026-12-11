@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_125",
+  "sample_index": 125,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 125,
+  "source_image": "7621f71887f243e2ae82e64cb8f9dc420_0.jpg",
+  "image_size": {
+    "width": 685,
+    "height": 522
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TELFOR TAB F.C 120MG HOP 20",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,100",
+      "thanh_tien": "14,700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "LESSENOL 500",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "990",
+      "thanh_tien": "13,860"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ESORAGIM 40",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,900",
+      "thanh_tien": "49,500"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MEDROL TAB 16MG",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,000",
+      "thanh_tien": "20,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "AUGMENTIN BD TAB 625MG",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "181,000",
+      "thanh_tien": "181,000"
+    }
+  ]
+}

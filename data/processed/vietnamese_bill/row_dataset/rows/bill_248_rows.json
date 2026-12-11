@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_248",
+  "image_size": {
+    "width": 1042,
+    "height": 270
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "e3ab128a87df4573b8920edda13687870_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 248,
+  "ocr_run_id": "02f1b7ac-539a-4f76-a11c-dae9854411dd",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        147,
+        1031,
+        235
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "Khambenh",
+        "1.Tai khäm -CTCH (TB)",
+        "220,000",
+        "x 220.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tái khám - CTCH (TB)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "220,000",
+        "thanh_tien": "220,000"
+      }
+    }
+  ]
+}

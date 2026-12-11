@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_214",
+  "sample_index": 214,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 214,
+  "source_image": "c5f2e6d2025e4a10ac4914f566b4283d0_0.jpg",
+  "image_size": {
+    "width": 624,
+    "height": 467
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "131.824"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Hepedon CAP. 80mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.395",
+      "thanh_tien": "61.530"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Tonado 75g",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "346.680",
+      "thanh_tien": "346.680"
+    }
+  ]
+}

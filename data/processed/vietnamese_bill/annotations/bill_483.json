@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_483",
+  "sample_index": 483,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 483,
+  "source_image": "img_20251216_13h35m52s121_dorr53fae0444cafcc4c958b0886657bf2c70b0_0.jpg",
+  "image_size": {
+    "width": 585,
+    "height": 572
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng CRP (C-Reactive Protein)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "102.800",
+      "thanh_tien": "102.800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "86.400",
+      "thanh_tien": "86.400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Augmentin 500MG/62,5MG (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "17.135",
+      "thanh_tien": "171.350"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Bioflora 100MG (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.885",
+      "thanh_tien": "58.850"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Hapacol 250 (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "1.733",
+      "thanh_tien": "17.330"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "65.163",
+      "thanh_tien": "65.163"
+    }
+  ]
+}

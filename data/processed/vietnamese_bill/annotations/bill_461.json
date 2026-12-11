@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_461",
+  "sample_index": 461,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 461,
+  "source_image": "img_20251215_21h33m54s682_drcarfbfb6dfb846f64688888cf684b84c7d9e0_0.jpg",
+  "image_size": {
+    "width": 648,
+    "height": 513
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CITIwel Sp. 60ml 50 mg/10 ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "56.710",
+      "thanh_tien": "56.710"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+      "so_luong": "3",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.510",
+      "thanh_tien": "13.530"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BERZTIN DT 20 mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.640",
+      "thanh_tien": "7.920"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Desloratadin Sp. 40 ml 2,5 mg/5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "36.808",
+      "thanh_tien": "36.808"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "EFFEralgan GÓI 150 mg",
+      "so_luong": "9",
+      "don_vi_tinh": "Gói",
+      "don_gia": "2.808",
+      "thanh_tien": "25.272"
+    }
+  ]
+}

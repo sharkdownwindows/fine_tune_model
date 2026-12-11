@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_441",
+  "sample_index": 441,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 441,
+  "source_image": "img_20251215_13h12m42s097_pn6a8q7eb5f7b183c7491e89e77ac025daa7310_0.jpg",
+  "image_size": {
+    "width": 874,
+    "height": 740
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "JARDIANCE DUO 12.5/1000mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.976",
+      "thanh_tien": "1.509.984"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GLUCOPHAGE XR 500mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.572",
+      "thanh_tien": "216.048"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "CRESTOR 5mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.877",
+      "thanh_tien": "661.668"
+    }
+  ]
+}

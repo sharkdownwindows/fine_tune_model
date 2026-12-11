@@ -1,0 +1,99 @@
+{
+  "bill_id": "bill_551",
+  "image_size": {
+    "width": 583,
+    "height": 254
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_21h11m42s919_2rmffa73d07a2f064540f69d4a3db141f245480_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 551,
+  "ocr_run_id": "58627fef-520d-45f6-8f0b-0f8fdbbb2c84",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        63,
+        70,
+        501,
+        147
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "630.000",
+        "Sieuam Dopplermatphan",
+        "-",
+        "men(da.to chuc duroi da",
+        "co..."
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Siêu âm Doppler màu phần mềm (da, tổ chức dưới da, cơ....)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "630.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        64,
+        146,
+        501,
+        253
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "399.000",
+        "hupX-quang xirongban,",
+        "1",
+        "ngon chanthangnghieng",
+        "hoacchech[1pbi[Ben",
+        "Trai][TT23]"
+      ],
+      "master_data": {
+        "stt": "",
+        "ten_dich_vu": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch [1 phim] [Bên Trái] [TT23]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "399.000"
+      }
+    }
+  ]
+}

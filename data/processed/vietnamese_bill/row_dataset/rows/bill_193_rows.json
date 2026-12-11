@@ -1,0 +1,210 @@
+{
+  "bill_id": "bill_193",
+  "image_size": {
+    "width": 473,
+    "height": 369
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "b1085206fca24200bbda377b0939d8240_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 193,
+  "ocr_run_id": "f9859694-851d-4ff7-b350-d973bd65aa3b",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        5,
+        30,
+        366,
+        74
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "80.850",
+        "15Goi",
+        "1 Compacin250 mg",
+        "S16.040225",
+        "10102228"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Compacin 250 mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "80.850"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        78,
+        364,
+        143
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "42.535",
+        "5Goi",
+        "2atiSYRUPZINC",
+        "GO1-10ml20mg",
+        "S616502143",
+        "11D:0:022027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "atiSYRUP ZINC GÓI - 10ml 20 mg",
+        "so_luong": "5",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "42.535"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        5,
+        144,
+        365,
+        228
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "69.550",
+        "10Vicn",
+        "3Normagut",
+        "2.5x109t",
+        "bao/250mg",
+        "S16532000",
+        "HD002027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "69.550"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        6,
+        235,
+        364,
+        296
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "83.460",
+        "15Vien",
+        "4YSPBiotase",
+        "30/5/10mg",
+        "S16BA1EJF03",
+        "HD01/052028"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "YSP Biotase 30/5/10 mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "83.460"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        6,
+        303,
+        364,
+        364
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "Chai",
+        "16.906",
+        "S Dizzo airX15 ml",
+        "1",
+        "20mg/0,3ml",
+        "HD:22102027",
+        "S616:011524"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Dizzo airX 15 ml 20 mg/0,3 ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "",
+        "thanh_tien": "16.906"
+      }
+    }
+  ]
+}

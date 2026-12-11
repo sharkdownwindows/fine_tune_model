@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_376",
+  "sample_index": 376,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 376,
+  "source_image": "img_20251213_21h39m20s863_siahr2f83b807ac1ab43ea802034adde6478730_0.jpg",
+  "image_size": {
+    "width": 767,
+    "height": 327
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "JARDIANCE 25mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "28.390",
+      "thanh_tien": "794.920"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PMS ROSUVASTATIN 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.021",
+      "thanh_tien": "28.588"
+    }
+  ]
+}

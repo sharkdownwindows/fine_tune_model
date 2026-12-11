@@ -1,0 +1,97 @@
+{
+  "bill_id": "bill_824",
+  "image_size": {
+    "width": 722,
+    "height": 316
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_08h16m31s054_syvxqa04141aebd5024638baa6d509ce2ce85c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 824,
+  "ocr_run_id": "f8732b91-738a-4f43-82d8-3264dc5c4dcf",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        16,
+        619,
+        117
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.PAINCEIRIN",
+        "50mg",
+        "L6sX250.157",
+        "Handuns1/08/2028",
+        "898.450",
+        "12.835",
+        "70 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PAINCERIN 50mg",
+        "so_luong": "70",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.835",
+        "thanh_tien": "898.450"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        136,
+        621,
+        259
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "A",
+        "2.ISAIAS",
+        "600mg",
+        "Handung14/07/2028",
+        "140Vien",
+        "5.269",
+        "737.660"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ISAIAS 600mg",
+        "so_luong": "140",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.269",
+        "thanh_tien": "737.660"
+      }
+    }
+  ]
+}

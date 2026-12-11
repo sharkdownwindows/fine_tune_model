@@ -1,0 +1,412 @@
+{
+  "bill_id": "bill_878",
+  "image_size": {
+    "width": 551,
+    "height": 798
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_05h27m50s839_geidhr7a1bd90035ec4b6f8e04bd5da837c0250_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 878,
+  "ocr_run_id": "71daf014-91dc-4018-a983-0fed867ea209",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        7,
+        25,
+        536,
+        114
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.8667,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "PK Chuyen khoa",
+        "L.Khamrang hammgt",
+        "120.000",
+        "DG:",
+        "SL1",
+        "DVT:an",
+        "80.200",
+        "TT:",
+        "BHTT:39.800",
+        "BH39.800"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám răng hàm mặt_PK Chuyên khoa",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "120,000",
+        "thanh_tien": "80,200"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        10,
+        120,
+        534,
+        196
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "2.Lay cao rang",
+        "300.000",
+        "DG:",
+        "DT:Lan",
+        "SL:1",
+        "207.500",
+        "TT:",
+        "BHTT:92.500",
+        "BH92.500"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Lấy cao răng",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "300,000",
+        "thanh_tien": "207,500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        9,
+        202,
+        534,
+        304
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "3.Trim Composite",
+        "200.000",
+        "DG:",
+        "DVT:Lan",
+        "SL:2",
+        "400.000",
+        "TT:",
+        "BHTT:0",
+        "RH:0",
+        "THUOO"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Trám Composite",
+        "so_luong": "2",
+        "don_vi_tinh": "Lần",
+        "don_gia": "200,000",
+        "thanh_tien": "400,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        9,
+        308,
+        534,
+        384
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        ".Bot danh bongnha khoa",
+        "6,000",
+        "DG:",
+        "SL:1",
+        "VTCon",
+        "6.000",
+        "TT:",
+        "BHTT:0",
+        "RH:0"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Bột đánh bóng nha khoa",
+        "so_luong": "1",
+        "don_vi_tinh": "Con",
+        "don_gia": "6,000",
+        "thanh_tien": "6,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        10,
+        388,
+        534,
+        465
+      ],
+      "anchor_block_id": "p0_b000039",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000039",
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000040",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000045",
+        "p0_b000044"
+      ],
+      "ocr_texts": [
+        "2.Chem nhya",
+        "1,000",
+        "DG:",
+        "SL:1",
+        "VTCay",
+        "1.000",
+        "TT:",
+        "BHTT:0",
+        "RH:0"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Chêm nhựa",
+        "so_luong": "1",
+        "don_vi_tinh": "Cây",
+        "don_gia": "1,000",
+        "thanh_tien": "1,000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        10,
+        467,
+        533,
+        547
+      ],
+      "anchor_block_id": "p0_b000048",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000048",
+        "p0_b000052",
+        "p0_b000051",
+        "p0_b000050",
+        "p0_b000049",
+        "p0_b000056",
+        "p0_b000054",
+        "p0_b000055",
+        "p0_b000053"
+      ],
+      "ocr_texts": [
+        "3.Choi danh b6ng",
+        "4.000",
+        "DG:",
+        "SL:1",
+        "DVTCay",
+        "4.000",
+        "BHTT:0",
+        "TT:",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Chổi đánh bóng",
+        "so_luong": "1",
+        "don_vi_tinh": "Cây",
+        "don_gia": "4,000",
+        "thanh_tien": "4,000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        11,
+        550,
+        534,
+        625
+      ],
+      "anchor_block_id": "p0_b000057",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000057",
+        "p0_b000061",
+        "p0_b000060",
+        "p0_b000059",
+        "p0_b000058",
+        "p0_b000065",
+        "p0_b000063",
+        "p0_b000064",
+        "p0_b000062"
+      ],
+      "ocr_texts": [
+        "4.Co thoa keo",
+        "600",
+        "DG:",
+        "SL:1",
+        "DVTCay",
+        "600",
+        "BHTT:0",
+        "TT:",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Cọ thoa keo",
+        "so_luong": "1",
+        "don_vi_tinh": "Cây",
+        "don_gia": "600",
+        "thanh_tien": "600"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        11,
+        627,
+        533,
+        709
+      ],
+      "anchor_block_id": "p0_b000066",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000066",
+        "p0_b000070",
+        "p0_b000069",
+        "p0_b000068",
+        "p0_b000067",
+        "p0_b000074",
+        "p0_b000073",
+        "p0_b000072",
+        "p0_b000071"
+      ],
+      "ocr_texts": [
+        "S.Mui khoan kim.cuong Mani",
+        "34,000",
+        "DG:",
+        "SL:1",
+        "DVT:Cay",
+        "34,000",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Mũi khoan kim cương Mani",
+        "so_luong": "1",
+        "don_vi_tinh": "Cây",
+        "don_gia": "34,000",
+        "thanh_tien": "34,000"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        10,
+        713,
+        534,
+        794
+      ],
+      "anchor_block_id": "p0_b000075",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000075",
+        "p0_b000079",
+        "p0_b000078",
+        "p0_b000077",
+        "p0_b000076",
+        "p0_b000082",
+        "p0_b000083",
+        "p0_b000081",
+        "p0_b000080"
+      ],
+      "ocr_texts": [
+        "6.Ong hut nuocbot",
+        "1.500",
+        "DG:",
+        "SL:1",
+        "bVTCay",
+        "TT:",
+        "1,500",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Ống hút nước bọt",
+        "so_luong": "1",
+        "don_vi_tinh": "Cây",
+        "don_gia": "1,500",
+        "thanh_tien": "1,500"
+      }
+    }
+  ]
+}

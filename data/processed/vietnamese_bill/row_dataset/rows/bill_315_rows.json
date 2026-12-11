@@ -1,0 +1,135 @@
+{
+  "bill_id": "bill_315",
+  "image_size": {
+    "width": 732,
+    "height": 293
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_09h10m25s098_3glrh36a5ee035609a439dbf2ca47b459902160_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 315,
+  "ocr_run_id": "3da55b5f-e566-4ac7-b17e-4bd4a72ea081",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        59,
+        666,
+        125
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "3300",
+        "30",
+        "99.000",
+        "V",
+        "1 SaViMetoc325mg",
+        "HID:1128L6SX2510833",
+        "+400mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "SaViMetoc 325mg + 400mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3 300",
+        "thanh_tien": "99.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        137,
+        666,
+        204
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000011",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "V",
+        "1010165",
+        "101.650",
+        "2 Amgifer 100mg",
+        "I-ID:0227L6SX:24B0300"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Amgifer 100mg",
+        "so_luong": "10",
+        "don_vi_tinh": "V",
+        "don_gia": "10 165",
+        "thanh_tien": "101.650"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        217,
+        665,
+        286
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000016",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "10",
+        "5379",
+        "53.790",
+        "3 NEXIPRAZ40",
+        "I-ID:0928L6SX140925",
+        "40mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "NEXIPRAZ 40 40mg",
+        "so_luong": "10",
+        "don_vi_tinh": "V",
+        "don_gia": "5 379",
+        "thanh_tien": "53.790"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_130",
+  "sample_index": 130,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 130,
+  "source_image": "77b86b8ca90f4ed89ab0280d0f8d107a0_0.jpg",
+  "image_size": {
+    "width": 447,
+    "height": 743
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SOLIQUA SOLOSTAR 3ml",
+      "so_luong": "3",
+      "don_vi_tinh": "Bút",
+      "don_gia": "514.500",
+      "thanh_tien": "1.543.500"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GLUCOPHAGE 850mg",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.786",
+      "thanh_tien": "424.032"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "HYVALOR PLUS 5/80mg",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.280",
+      "thanh_tien": "591.360"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "INSUACT 20mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "358",
+      "thanh_tien": "20.048"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "B12 ANKERMANN 1mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.490",
+      "thanh_tien": "419.440"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "BD ULTRA-FINE PEN NEEDLES (32GX4mm) 320566",
+      "so_luong": "25",
+      "don_vi_tinh": "Cái",
+      "don_gia": "3.135",
+      "thanh_tien": "78.375"
+    }
+  ]
+}

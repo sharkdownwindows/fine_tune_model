@@ -1,0 +1,208 @@
+{
+  "bill_id": "bill_235",
+  "image_size": {
+    "width": 548,
+    "height": 528
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d88a35a85ec54e36a96a261efb9f75c20_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 235,
+  "ocr_run_id": "5a3d8351-c65a-49dc-be05-dffbd710fde6",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        13,
+        96,
+        522,
+        153
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.Knam dich vu",
+        "150.000",
+        "150.000",
+        "1",
+        "theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        158,
+        520,
+        243
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "2.Codintec",
+        "101.629",
+        "101.629",
+        "1",
+        "100mg/5ml",
+        "70ml)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        11,
+        246,
+        518,
+        305
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "3.Nexium MUPS",
+        "24.028",
+        "120.140",
+        "5",
+        "40MG(VIEN)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Nexium MUPS 40MG (VIÊN)",
+        "so_luong": "5",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "24.028",
+        "thanh_tien": "120.140"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        8,
+        307,
+        518,
+        421
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "4.Prospan Cough",
+        "72.760",
+        "1",
+        "Syrup",
+        "700mg/100mi-",
+        "Cha85ml)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        9,
+        425,
+        515,
+        508
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "164.350",
+        "164850",
+        "1",
+        "5.Ziusa",
+        "200MG/5ML",
+        "CHAI30ML"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Ziusa (200MG/5ML - CHAI 30ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "164.350",
+        "thanh_tien": "164.850"
+      }
+    }
+  ]
+}

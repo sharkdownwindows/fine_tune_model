@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_883",
+  "sample_index": 883,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 883,
+  "source_image": "img_20251226_09h02m11s458_9kat3of0a39f8906c24cb79ce48cb8e000456e0_0.jpg",
+  "image_size": {
+    "width": 797,
+    "height": 352
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRICEFIL 500mg",
+      "so_luong": "12",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.808",
+      "thanh_tien": "441.696"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PIMOINT 20mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.851",
+      "thanh_tien": "29.106"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_861",
+  "sample_index": 861,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 861,
+  "source_image": "img_20251225_18h31m08s869_yah3sedf44dfc350e4439baa825483c13090d90_0.jpg",
+  "image_size": {
+    "width": 871,
+    "height": 339
+  },
+  "master_data": [
+    {
+      "stt": "7",
+      "ten_dich_vu": "Phụ thu siêu âm",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "40,000",
+      "thanh_tien": "40,000"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Phụ thu chụp Xquang số hóa 1 film",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "30,000",
+      "thanh_tien": "30,000"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "Phụ thu công khám BHYT",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "10,000",
+      "thanh_tien": "10,000"
+    }
+  ]
+}

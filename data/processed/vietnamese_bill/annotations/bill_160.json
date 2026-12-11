@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_160",
+  "sample_index": 160,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 160,
+  "source_image": "97_10__0.jpg",
+  "image_size": {
+    "width": 557,
+    "height": 596
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "HEPAROS",
+      "so_luong": "84",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "5.778",
+      "thanh_tien": "485.352"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ZYX FILM-COATED TABLETS 5MG",
+      "so_luong": "56",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "6.634",
+      "thanh_tien": "371.504"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SILVERZINC 50MG",
+      "so_luong": "28",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "1.980",
+      "thanh_tien": "55.440"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MINOXYL SOLUTION 3% 60ML",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "409.500",
+      "thanh_tien": "409.500"
+    }
+  ]
+}

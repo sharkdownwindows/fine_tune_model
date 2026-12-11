@@ -1,0 +1,128 @@
+{
+  "bill_id": "bill_644",
+  "image_size": {
+    "width": 662,
+    "height": 330
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_13h22m28s559_m3kd8b702b0c6b88214f27874c3ff3cef8cd7f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 644,
+  "ocr_run_id": "0697f80c-9018-4057-956c-e429dde4ca66",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        12,
+        118,
+        607,
+        183
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.[CLC] Khäm dich",
+        "1",
+        "500.000",
+        "500.000",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        8,
+        190,
+        605,
+        225
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2.Atersin Ong 5ml",
+        "3.520",
+        "3",
+        "10.560"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Atersin (Ống 5ml)",
+        "so_luong": "3",
+        "don_vi_tinh": "Ống",
+        "don_gia": "3.520",
+        "thanh_tien": "10.560"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        8,
+        240,
+        605,
+        305
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "10",
+        "5.383",
+        "3.Hidrasec 10MG",
+        "53.830",
+        "INFANTS(GOI)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Hidrasec 10MG INFANTS (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "5.383",
+        "thanh_tien": "53.830"
+      }
+    }
+  ]
+}

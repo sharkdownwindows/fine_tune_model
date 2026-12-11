@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_646",
+  "image_size": {
+    "width": 950,
+    "height": 530
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_16h33m17s586_0uw3a6309c6946e5c343f0bc6f1afde78403c10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 646,
+  "ocr_run_id": "a099a780-2709-4627-b0c3-f47d631aa0a5",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        28,
+        83,
+        935,
+        191
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9697,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.Leolen Cytidine-Smg+Uridine-3mg-5mg+3mgVien",
+        "SLN:25010-HD:10/10/2028",
+        "548.800",
+        "x4,900",
+        "112"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Leolen (Cytidine-5mg + Uridine-3mg - 5mg+3mg)",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,900",
+        "thanh_tien": "548,800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        25,
+        191,
+        936,
+        305
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.NEUROpentin(Gabapentin-300mg)Vien-SLN:2072512-",
+        "HD:01/10/2028",
+        "716,800",
+        "x6,400",
+        "112"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "NEUROpentin(Gabapentin - 300mg)",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,400",
+        "thanh_tien": "716,800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        306,
+        936,
+        417
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.Moriamin(Acid amin 8loai vavit-Vien-SLN:240908-",
+        "HD:01/08/2027",
+        "112",
+        "x4,300",
+        "481,600"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Moriamin(Acid amin 8 loại và vit - )",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,300",
+        "thanh_tien": "481,600"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        23,
+        418,
+        947,
+        495
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "4.Etoxib(Etoricoxib-60mg) Vién-SLN:020225-HD:04/04/2028",
+        "x6.700",
+        "375,200",
+        "56"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Etoxib(Etoricoxib - 60mg)",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,700",
+        "thanh_tien": "375,200"
+      }
+    }
+  ]
+}

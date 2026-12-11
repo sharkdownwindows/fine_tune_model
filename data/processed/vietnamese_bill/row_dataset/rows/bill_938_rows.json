@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_938",
+  "image_size": {
+    "width": 1392,
+    "height": 419
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_17h44m47s510_gyz9tda53114998c064d758687ab7419c12bdc0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 938,
+  "ocr_run_id": "3afd6644-f79d-497d-b10e-bba8b3c7dbe1",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        135,
+        64,
+        1285,
+        363
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.9545,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1",
+        "Gel Ntom Phosphat/ A.lu-P Gel",
+        "SL:",
+        "DG: 6,200",
+        "8",
+        "Goi",
+        "Thanh tien.",
+        "49,600"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Gel Nhôm Phosphat / Alu-P Gel",
+        "so_luong": "8",
+        "don_vi_tinh": "Gói",
+        "don_gia": "6,200",
+        "thanh_tien": "49,600"
+      }
+    }
+  ]
+}

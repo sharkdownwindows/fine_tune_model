@@ -1,0 +1,244 @@
+{
+  "bill_id": "bill_786",
+  "image_size": {
+    "width": 1060,
+    "height": 607
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_11h23m20s376_tqucaj5d69677344fb41d4b6c5a3fe93bb51400_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 786,
+  "ocr_run_id": "52857e14-06f4-4c96-b6e9-050f1946af1e",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        50,
+        65,
+        1018,
+        115
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "84.420",
+        "84.420",
+        "1",
+        "Chai",
+        "1Aerius30mg60ml"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Aerius 30mg 60ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "84.420",
+        "thanh_tien": "84.420"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        48,
+        123,
+        1015,
+        307
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "24.608",
+        "24.608",
+        "1",
+        "Chai",
+        "2 Atussin 60mg+",
+        "15,96mg+",
+        "1596mg+600mg",
+        "+600mg 60ml"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Atussin 60mg + 15,96mg + 1596mg + 600mg + 600mg 60ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "24.608",
+        "thanh_tien": "24.608"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        52,
+        308,
+        1013,
+        397
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "102.804",
+        "17.134",
+        "GOi",
+        "6",
+        "3 AugmentinSAC",
+        "500mg +62,5mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Augmentin SAC 500mg + 62,5mg",
+        "so_luong": "6",
+        "don_vi_tinh": "Gói",
+        "don_gia": "17.134",
+        "thanh_tien": "102.804"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        48,
+        398,
+        1013,
+        446
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "3.465",
+        "10.395",
+        "3",
+        "4 Pred-new 5mg 5ml Ong"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Pred-new 5mg 5ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Ống",
+        "don_gia": "3.465",
+        "thanh_tien": "10.395"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        52,
+        452,
+        1010,
+        543
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "14.802",
+        "44.406",
+        "3",
+        "Ong",
+        "5 Pulmiccrtrespules",
+        "500mcg2ml"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Pulmicort respules 500mcg 2ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Ống",
+        "don_gia": "14.802",
+        "thanh_tien": "44.406"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        57,
+        546,
+        1010,
+        590
+      ],
+      "anchor_block_id": "p0_b000035",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000037",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "Vién",
+        "14.447",
+        "43.341",
+        "3",
+        "6 Singulair4mg"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Singulair 4mg",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "14.447",
+        "thanh_tien": "43.341"
+      }
+    }
+  ]
+}

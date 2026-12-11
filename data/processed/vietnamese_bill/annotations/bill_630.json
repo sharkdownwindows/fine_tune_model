@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_630",
+  "sample_index": 630,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 630,
+  "source_image": "img_20251219_21h27m59s221_o9p0eb766c930af5ae427ca1a0204c86325f820_0.jpg",
+  "image_size": {
+    "width": 644,
+    "height": 345
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ARCOXIA 60mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.218",
+      "thanh_tien": "213.052"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SCOLANZO 30mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.112",
+      "thanh_tien": "141.568"
+    }
+  ]
+}

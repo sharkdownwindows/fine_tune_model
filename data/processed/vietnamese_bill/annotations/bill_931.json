@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_931",
+  "sample_index": 931,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 931,
+  "source_image": "img_20251227_11h50m21s756_m0tlnb2f7b49708cf44303acdc90f6adf962a00_0.jpg",
+  "image_size": {
+    "width": 645,
+    "height": 792
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "NextG Cal",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.775",
+      "thanh_tien": "173.250"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Artrodar 50mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13.342",
+      "thanh_tien": "400.260"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Daflon 1000mg Tab",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.644",
+      "thanh_tien": "259.320"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Arcoxia 60mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.218",
+      "thanh_tien": "106.526"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Etiheso 40mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.840",
+      "thanh_tien": "89.880"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Nuflam 500mg/250mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.984",
+      "thanh_tien": "719.040"
+    }
+  ]
+}

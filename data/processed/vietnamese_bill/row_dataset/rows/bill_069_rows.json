@@ -1,0 +1,62 @@
+{
+  "bill_id": "bill_069",
+  "image_size": {
+    "width": 1275,
+    "height": 214
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "39512989f15e42a5ab1ee6a2e4401bfb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 69,
+  "ocr_run_id": "f264de91-f1c5-4171-8173-0b1de9c5e2f7",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        126,
+        82,
+        1233,
+        201
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "12.827",
+        "128.270",
+        "Ong",
+        "10",
+        "1 Vismed 0,18%",
+        "0,3ml"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Vismed 0,18% 0,3ml",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "12.827",
+        "thanh_tien": "128.270"
+      }
+    }
+  ]
+}

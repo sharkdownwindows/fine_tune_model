@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_452",
+  "sample_index": 452,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 452,
+  "source_image": "img_20251215_17h29m20s755_0df9i9f26ec23fb98046beb46d39660d8ee3270_0.jpg",
+  "image_size": {
+    "width": 516,
+    "height": 651
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "[Công Xông - Dịch vụ] Vinsalmol + Pulmicort + NaCl",
+      "so_luong": "2",
+      "don_vi_tinh": "",
+      "don_gia": "119.200",
+      "thanh_tien": "238.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Chụp Xquang ngực thẳng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "159.000",
+      "thanh_tien": "159.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "AziPHAR 200MG/5ML (CHAI 15G)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "73.830",
+      "thanh_tien": "73.830"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Biocemet DT 500mg/62,5mg (Viên)",
+      "so_luong": "9",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.112",
+      "thanh_tien": "91.008"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "EnteroBELLA (GÓI)",
+      "so_luong": "6",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.814",
+      "thanh_tien": "34.884"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Pulmicort Respules 500MCG/2ML (ỐNG 2ML)",
+      "so_luong": "9",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "14.802",
+      "thanh_tien": "133.218"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Sirô Hedera 0,035G/5ML (GÓI)",
+      "so_luong": "6",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "4.510",
+      "thanh_tien": "27.060"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+      "so_luong": "7",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "8.988",
+      "thanh_tien": "62.916"
+    }
+  ]
+}

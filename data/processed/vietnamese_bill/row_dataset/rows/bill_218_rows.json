@@ -1,0 +1,205 @@
+{
+  "bill_id": "bill_218",
+  "image_size": {
+    "width": 662,
+    "height": 649
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "c703e48b1c5e48a08c74793c3a3185ba0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 218,
+  "ocr_run_id": "9ea97579-6f5f-4aa3-a26d-19fc2e476290",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        8,
+        589,
+        158
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "25-Ha",
+        "1.CAPILUSA26mg-S6",
+        "C",
+        "sudung15/042028",
+        "Thanhtien",
+        "Dongia",
+        "Soluong",
+        "DVT",
+        "104.780",
+        "5.885",
+        "28",
+        "Vién"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CAPILUSA 26mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,885",
+        "thanh_tien": "164,780"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        31,
+        163,
+        589,
+        313
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "Sa161.241019-Hanst",
+        "2.Garosi500ng",
+        "dung:31/05/2027",
+        "Thanhtien",
+        "Dongia",
+        "Soluong",
+        "DVT:",
+        "280.225",
+        "57,245",
+        "5",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Garosi 500mg",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "57,245",
+        "thanh_tien": "286,225"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        29,
+        317,
+        593,
+        467
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 0.9444,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "3.Sulcilat750mg750ng-Solo2861-Han",
+        "sirdung:07/04/2027",
+        "Thanhtien",
+        "Dongia",
+        "Soluong",
+        "DVT:",
+        "389,180",
+        "27,820",
+        "14",
+        "Vién"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sulcilat 750mg 750mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "27,820",
+        "thanh_tien": "389,480"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        31,
+        472,
+        589,
+        622
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000040",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "4.Vasmetine 8mg-So1020525-Han sur",
+        "dung:07/05/2028",
+        "Thanh tien",
+        "DVT",
+        "soluong",
+        "Dogia",
+        "126.588",
+        "9.042",
+        "14",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Vasmetine 8mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9,042",
+        "thanh_tien": "126,588"
+      }
+    }
+  ]
+}

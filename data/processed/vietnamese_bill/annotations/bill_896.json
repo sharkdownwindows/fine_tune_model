@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_896",
+  "sample_index": 896,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 896,
+  "source_image": "img_20251226_14h29m15s847_b9weep1a99534873b24bfdadd7cb01ea8470f60_0.jpg",
+  "image_size": {
+    "width": 760,
+    "height": 645
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Taromentin Sp. 35ml (400/57)mg/5 ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "",
+      "thanh_tien": "144.900"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Prednisolon Sachet 5 mg",
+      "so_luong": "4",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "6.380"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Colicare Drops 15ml (40 mg; 0,005 ml; 0,0007 ml)/ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "40.660"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "27.820"
+    }
+  ]
+}

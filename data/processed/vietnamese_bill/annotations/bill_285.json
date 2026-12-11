@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_285",
+  "sample_index": 285,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 285,
+  "source_image": "img_20251211_10h08m07s363_vmfljefc90d06ff5b04cae8e1103ac4bade3350_0.jpg",
+  "image_size": {
+    "width": 474,
+    "height": 632
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TELFAST 180MG SANOFI 3X10",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,933",
+      "thanh_tien": "89,330"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PARACETAMOL STADA 500MG 10X10",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "500",
+      "thanh_tien": "5,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ACEMUC 200 SANOFI 3X10",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,700",
+      "thanh_tien": "81,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "HAXIUM 40MG DHG 3X10",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,500",
+      "thanh_tien": "45,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "AUGMENTIN 1G GSK 2X7",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "20,429",
+      "thanh_tien": "408,580"
+    }
+  ]
+}

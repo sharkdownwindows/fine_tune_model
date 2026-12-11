@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_338",
+  "sample_index": 338,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 338,
+  "source_image": "img_20251212_17h49m48s419_d5fgp9673cdd7e7d8142daa6f24a2910adcdf50_0.jpg",
+  "image_size": {
+    "width": 748,
+    "height": 338
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Amifull [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.480",
+      "thanh_tien": "314.400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Paincerin [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.830",
+      "thanh_tien": "384.900"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Etoricoxib Film-Coated Tablets 60Mg/Tab [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.720",
+      "thanh_tien": "381.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Nitidine [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Ống",
+      "don_gia": "12.300",
+      "thanh_tien": "369.000"
+    }
+  ]
+}

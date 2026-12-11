@@ -1,0 +1,92 @@
+{
+  "bill_id": "bill_472",
+  "image_size": {
+    "width": 846,
+    "height": 212
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_08h53m48s161_c5o00w7c52e5b79795495da39161c06e25485f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 472,
+  "ocr_run_id": "a9b73547-322d-4991-a940-1300e00e7141",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        90,
+        66,
+        766,
+        110
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "178.360",
+        "12.740",
+        "14V",
+        "Celebrex[02]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Celebrex [02]",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.740",
+        "thanh_tien": "178.360"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        90,
+        118,
+        766,
+        208
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "119.700",
+        "8.550",
+        "14V",
+        "Rabicad 20",
+        "[02]"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Rabicad 20 [02]",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.550",
+        "thanh_tien": "119.700"
+      }
+    }
+  ]
+}

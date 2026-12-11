@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_677",
+  "sample_index": 677,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 677,
+  "source_image": "img_20251221_16h26m17s917_abxik545def19d8b7e442ab2507261669493690_0.jpg",
+  "image_size": {
+    "width": 607,
+    "height": 414
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tập các kiểu thở",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "63.000",
+      "thanh_tien": "63.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Tập ho có trợ giúp",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "63.000",
+      "thanh_tien": "63.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+      "so_luong": "5",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "9.437",
+      "thanh_tien": "47.185"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Sirô Hedera 0,035G/5ML (GÓI)",
+      "so_luong": "5",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "4.510",
+      "thanh_tien": "22.550"
+    }
+  ]
+}

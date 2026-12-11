@@ -1,0 +1,356 @@
+{
+  "bill_id": "bill_455",
+  "image_size": {
+    "width": 511,
+    "height": 717
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_19h21m40s841_g3b6zs7eedfeefcfba4e08a83ca6d3f4a9aea60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 455,
+  "ocr_run_id": "da38be20-171b-48e0-affa-1ab07b78df00",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        38,
+        81,
+        490,
+        132
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "1.[CLC]Khan dich",
+        "1",
+        "500.000",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        36,
+        134,
+        491,
+        202
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "2.Atiflapred",
+        "57.780",
+        "1",
+        "57.780",
+        "10mg/5miChal",
+        "60ml)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Atiflapred 10mg/5ml (Chai 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "57.780",
+        "thanh_tien": "57.780"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        35,
+        207,
+        490,
+        278
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "106.979",
+        "106.979",
+        "3.Bravine Inmed",
+        "1",
+        "125mg/5miLo",
+        "40ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Bravine Inmed 125mg/5ml (Lọ 40ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "106.979",
+        "thanh_tien": "106.979"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        36,
+        279,
+        494,
+        353
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "93.625",
+        "4.Montelukas",
+        "7",
+        "13.375",
+        "Normon4mg",
+        "GranulesGói)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+        "so_luong": "7",
+        "don_vi_tinh": "Gói",
+        "don_gia": "13.375",
+        "thanh_tien": "93.625"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        66,
+        352,
+        492,
+        405
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "55.640",
+        "55.640",
+        "OleXON S(CHAI",
+        "1",
+        "90ML)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "OlexON S (CHAI 90ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "55.640",
+        "thanh_tien": "55.640"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        39,
+        404,
+        491,
+        499
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 0.75,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "103.614",
+        "7",
+        "14.802",
+        "6.F",
+        "Pulmicc:t",
+        "Respules",
+        "500MCG/2ML",
+        "(ONG2ML)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Pulmicort Respules 500MCG/2ML (ỐNG 2ML)",
+        "so_luong": "7",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "14.802",
+        "thanh_tien": "103.614"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        36,
+        498,
+        491,
+        549
+      ],
+      "anchor_block_id": "p0_b000041",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000044",
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "1.650",
+        "1.650",
+        "1",
+        "7.Zaromax100",
+        "100MG-GOI"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Zaromax 100 (100MG - GÓI)",
+        "so_luong": "1",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "1.650",
+        "thanh_tien": "1.650"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        36,
+        549,
+        492,
+        603
+      ],
+      "anchor_block_id": "p0_b000046",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000049",
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000050"
+      ],
+      "ocr_texts": [
+        "53.500",
+        "53.500",
+        "1",
+        "8.ZedcalChai",
+        "100ml)"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Zedcal (Chai 100ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "53.500",
+        "thanh_tien": "53.500"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        35,
+        601,
+        492,
+        703
+      ],
+      "anchor_block_id": "p0_b000051",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000052",
+        "p0_b000053",
+        "p0_b000054",
+        "p0_b000051",
+        "p0_b000055",
+        "p0_b000056",
+        "p0_b000057"
+      ],
+      "ocr_texts": [
+        "7",
+        "4.851",
+        "33.957",
+        "9.ZenSALBU",
+        "NEBULES2.5",
+        "2.5MG/2,5ML",
+        "ONG)"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+        "so_luong": "7",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "4.851",
+        "thanh_tien": "33.957"
+      }
+    }
+  ]
+}

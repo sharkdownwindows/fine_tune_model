@@ -1,0 +1,298 @@
+{
+  "bill_id": "bill_443",
+  "image_size": {
+    "width": 614,
+    "height": 789
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_14h49m27s816_sn0jv109e434e80a444dd984a62d82fc7af7060_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 443,
+  "ocr_run_id": "ad313982-4530-41f7-b155-7476ee90cea4",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        84,
+        601,
+        178
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Augmentin 1g",
+        "1",
+        "249.872",
+        "59%",
+        "Vien 14",
+        "17.848",
+        "S616:G12K-Han dung02/04/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 1g",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        182,
+        601,
+        277
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "Medrol4mg",
+        "2",
+        "11.300",
+        "5%",
+        "Vien 10",
+        "1.130",
+        "S16:LT4924-Han dung01/10/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Medrol 4mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.130",
+        "thanh_tien": "11.300"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        285,
+        598,
+        375
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Nexium 20mg",
+        "3",
+        "336.392",
+        "5%",
+        "Vien 14",
+        "24.028",
+        "S61o:ZFDP-Handiang18/11/2026"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Nexium 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.028",
+        "thanh_tien": "336.392"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        386,
+        599,
+        476
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "Acemuc 200mg",
+        "4",
+        "36.904",
+        "5%",
+        "2.636",
+        "Vien14",
+        "S1FVH2386-Handung20/10/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Acemuc 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.636",
+        "thanh_tien": "36.904"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        27,
+        482,
+        599,
+        576
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "Eugica Fort",
+        "M",
+        "5%",
+        "14.854",
+        "Vien 14",
+        "1.061",
+        "S16:090825-Han ding03/08/2027"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Eugica Fort",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.061",
+        "thanh_tien": "14.854"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        27,
+        585,
+        599,
+        677
+      ],
+      "anchor_block_id": "p0_b000041",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000040",
+        "p0_b000044",
+        "p0_b000045",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000046"
+      ],
+      "ocr_texts": [
+        "Medoral250ml",
+        "6",
+        "5%",
+        "96.300",
+        "Chai1",
+        "96.300",
+        "S61o0711125-Han dung03/11/2027"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Medoral 250ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "96.300",
+        "thanh_tien": "96.300"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        25,
+        685,
+        599,
+        780
+      ],
+      "anchor_block_id": "p0_b000048",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000051",
+        "p0_b000052",
+        "p0_b000049",
+        "p0_b000050",
+        "p0_b000053"
+      ],
+      "ocr_texts": [
+        "Meseca",
+        "7",
+        "5%",
+        "102.720",
+        "Chai1",
+        "102.720",
+        "S6lo:0090825-Han dung12/08/2028"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Meseca",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "102.720",
+        "thanh_tien": "102.720"
+      }
+    }
+  ]
+}

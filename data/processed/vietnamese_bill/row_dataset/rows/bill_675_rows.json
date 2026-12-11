@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_675",
+  "image_size": {
+    "width": 972,
+    "height": 359
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_15h12m09s221_1x1pf3d0eeeeb8c2264585bdaaca4e5a1812dc0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 675,
+  "ocr_run_id": "b4c94e79-76a9-4c55-af7c-d37a1527c5d2",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        95,
+        961,
+        218
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1.Agimsamin(Glucosamin/Chondrontin-500mg400mg) Vien-",
+        "SLN:041125-HD:11/11/2028",
+        "354.000",
+        "60",
+        "x5,900"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Agimsamin(Glucosamin/Chondrontin - 500mg/400mg)",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,900",
+        "thanh_tien": "354,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        14,
+        223,
+        965,
+        344
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.Calcium boston 10ml(Ca Vit Lysin-1.1g+0.1g+0.5g)Ong",
+        "SLN:040825-HD:08/09/2028",
+        "540,000",
+        "60",
+        "x9.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Calcium boston 10ml(Ca Vit Lysin - 1.1g+0.1g+0.5g)",
+        "so_luong": "60",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9,000",
+        "thanh_tien": "540,000"
+      }
+    }
+  ]
+}

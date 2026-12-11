@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_711",
+  "image_size": {
+    "width": 781,
+    "height": 473
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_14h14m55s966_nt3do5f130082f7c0e476086c942d9753b79120_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 711,
+  "ocr_run_id": "26a1009b-6a6f-469e-8995-7ee7d01a6986",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        50,
+        755,
+        176
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.EQUORAL 25mg",
+        "Lsx100071804",
+        "Han düng25/03/2027",
+        "111.232d",
+        "11Vién X 10.112d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "EQUORAL 25mg",
+        "so_luong": "11",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.112",
+        "thanh_tien": "111.232"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        21,
+        241,
+        755,
+        368
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "2.PROTOPIC OINT 0.03%10g",
+        "LsXD28609",
+        "Handüng01/11/2026",
+        "546.000d",
+        "1 Tube X 546.000d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PROTOPIC OINT 0.03% 10g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tube",
+        "don_gia": "546.000",
+        "thanh_tien": "546.000"
+      }
+    }
+  ]
+}

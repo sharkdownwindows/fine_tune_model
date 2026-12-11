@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_906",
+  "sample_index": 906,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 906,
+  "source_image": "img_20251226_17h12m57s183_7va52t18925e63a9e04463824eb12a2aec41fa0_0.jpg",
+  "image_size": {
+    "width": 649,
+    "height": 394
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VIHACAPS 600mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.025",
+      "thanh_tien": "449.400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GON SA ATZETI 10/10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.972",
+      "thanh_tien": "139.216"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "FEBUSTAD 80mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.190",
+      "thanh_tien": "254.660"
+    }
+  ]
+}

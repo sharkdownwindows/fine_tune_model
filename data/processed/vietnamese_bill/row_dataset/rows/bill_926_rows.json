@@ -1,0 +1,122 @@
+{
+  "bill_id": "bill_926",
+  "image_size": {
+    "width": 1034,
+    "height": 502
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_08h36m07s639_0lnwd5a338c939a4dc49f4a106c47f7e1f25bb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 926,
+  "ocr_run_id": "07b53ef3-4933-4c05-acc2-a2f4dad3306e",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        74,
+        66,
+        779,
+        203
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "21 Vien 256.158",
+        "1Niflad ES 600",
+        "42,9mg",
+        "HD:27/08/2027S616:ABFD006"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Niflad ES 600/ 42,9mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "256.158"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        71,
+        207,
+        761,
+        346
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "70ng44.744",
+        "2aticizal2,5",
+        "mg/5nl",
+        "HD02/02/2027S6165543"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "aticizal 2,5 mg/5ml",
+        "so_luong": "7",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "44.744"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        68,
+        352,
+        761,
+        492
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "14G163.140",
+        "3Siro Hedera GOI",
+        "5ml 0,035g/5ml",
+        "HD:20/06/2027S616100624"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+        "so_luong": "14",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "63.140"
+      }
+    }
+  ]
+}

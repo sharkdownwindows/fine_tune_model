@@ -1,0 +1,179 @@
+{
+  "bill_id": "bill_787",
+  "image_size": {
+    "width": 589,
+    "height": 265
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_11h29m02s348_jr1jdue548774984f74cebaf69af469ca8d1390_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 787,
+  "ocr_run_id": "590e0d7d-7686-476f-85e4-0e30a3605df5",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        35,
+        581,
+        84
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "ARCOXIA 9OMG",
+        "17,500",
+        "605544798",
+        "Vien",
+        "17,500"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ARCOXIA 90MG",
+        "so_luong": "1",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17,500",
+        "thanh_tien": "17,500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        90,
+        582,
+        139
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "MEDROL16MG",
+        "605545304",
+        "Vien",
+        "5,000",
+        "20,000",
+        "o"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDROL 16MG",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,000",
+        "thanh_tien": "20,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        13,
+        148,
+        582,
+        197
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "EFFERALGAN",
+        "CODEIN",
+        "EFF",
+        "Vien",
+        "605544556",
+        "20,000",
+        "4",
+        "5,000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "EFFERALGAN CODEIN EFF",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,000",
+        "thanh_tien": "20,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        12,
+        201,
+        584,
+        255
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "1G",
+        "AUGMENTIN",
+        "Vaen",
+        "505546812",
+        "10",
+        "25,000",
+        "250,000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "AUGMENTIN 1G",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "25,000",
+        "thanh_tien": "250,000"
+      }
+    }
+  ]
+}

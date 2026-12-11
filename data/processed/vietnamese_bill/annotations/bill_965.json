@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_965",
+  "sample_index": 965,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 965,
+  "source_image": "img_20251228_22h07m50s389_rygown2bb70cc8834143efac6e72d71b7109c40_0.jpg",
+  "image_size": {
+    "width": 758,
+    "height": 726
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "STADNEX 40 Cap",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.070",
+      "thanh_tien": "113.960"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "YUMANGEL F 1.5g/15ml",
+      "so_luong": "56",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5.885",
+      "thanh_tien": "329.560"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "LAMPAR 5mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.430",
+      "thanh_tien": "120.120"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NEWBUTIN SR 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "389.480"
+    }
+  ]
+}

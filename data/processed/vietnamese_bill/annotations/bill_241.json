@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_241",
+  "sample_index": 241,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 241,
+  "source_image": "db54a4760cc1422abc290d142bdffdeb0_0.jpg",
+  "image_size": {
+    "width": 1015,
+    "height": 436
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Tamiflu 75mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "56,900",
+      "thanh_tien": "398,300"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Anaferon",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,450",
+      "thanh_tien": "163,500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Depakine 200MG/ML.",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "93,000",
+      "thanh_tien": "93,000"
+    }
+  ]
+}

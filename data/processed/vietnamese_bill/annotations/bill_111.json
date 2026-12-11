@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_111",
+  "sample_index": 111,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 111,
+  "source_image": "7075e40bda2d4f15be3d22b75ab047620_0.jpg",
+  "image_size": {
+    "width": 780,
+    "height": 460
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "HEPA TAF 25mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24.610",
+      "thanh_tien": "2.067.240"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PITATOR TABLETS 2mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.819",
+      "thanh_tien": "1.076.796"
+    }
+  ]
+}

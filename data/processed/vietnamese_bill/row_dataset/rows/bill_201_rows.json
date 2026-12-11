@@ -1,0 +1,257 @@
+{
+  "bill_id": "bill_201",
+  "image_size": {
+    "width": 758,
+    "height": 614
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "b9840d3202504e28b61d12ab92d8f4a60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 201,
+  "ocr_run_id": "7b1fefbe-db21-4487-b8e3-47e42647f767",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        57,
+        64,
+        716,
+        127
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "I/TAIKHAM(Mien phi",
+        "SL:1",
+        "0"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TÁI KHÁM (Miễn phí)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "0",
+        "thanh_tien": "0"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        54,
+        138,
+        709,
+        202
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "ONG XONG MOI HONG",
+        "2/",
+        "20.000",
+        "SL:1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ỐNG XÔNG MŨI HỌNG",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "20.000",
+        "thanh_tien": "20.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        53,
+        210,
+        709,
+        271
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "3/",
+        "Xong hong1T",
+        "SL1",
+        "30.000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Xông họng (1T)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "30.000",
+        "thanh_tien": "30.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        53,
+        282,
+        709,
+        344
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "4/",
+        "Cong thurc mau 28 thong s6",
+        "65.000",
+        "SL:1",
+        "Giam20%13.000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Công thức máu (28 thông số)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "65.000",
+        "thanh_tien": "65.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        53,
+        356,
+        713,
+        417
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "5/",
+        "CRP(C-Reactive Protein)",
+        "70.000",
+        "14.000",
+        "Giam20%",
+        "SL:1"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "CRP (C-Reactive Protein)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "70.000",
+        "thanh_tien": "70.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        52,
+        425,
+        719,
+        526
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "TIEM POLTRAXON(CEFTRIAXONE1G)+DUNG",
+        "6/",
+        "MOINATRICLORID0.9%",
+        "400.000",
+        "SL2"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "TIÊM POLTRAXON (CEFTRIAXONE 1G) + DUNG MÔI NATRI CLORID 0.9%",
+        "so_luong": "2",
+        "don_vi_tinh": "",
+        "don_gia": "200.000",
+        "thanh_tien": "400.000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        52,
+        529,
+        720,
+        598
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "7/TRUYENLEVOFLOXACIN750MG/150ML",
+        "500.000",
+        "SL1"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "TRUYỀN LEVOFLOXACIN 750MG/150ML",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    }
+  ]
+}

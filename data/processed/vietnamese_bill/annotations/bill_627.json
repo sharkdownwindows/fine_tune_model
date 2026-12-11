@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_627",
+  "sample_index": 627,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 627,
+  "source_image": "img_20251219_17h54m22s501_6579679a49dd85f00842a2a2bf38478615f4300_0.jpg",
+  "image_size": {
+    "width": 747,
+    "height": 311
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mosad MT 5mg",
+      "so_luong": "90",
+      "don_vi_tinh": "",
+      "don_gia": "3,050",
+      "thanh_tien": "274,500"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Sopezid 40mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "9,600",
+      "thanh_tien": "576,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Yumangel F 1.5g",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "6,370",
+      "thanh_tien": "382,200"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_380",
+  "image_size": {
+    "width": 632,
+    "height": 440
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_06h11m34s322_uj4lwm659df85626cf435098c679c1714b4b950_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 380,
+  "ocr_run_id": "3ca70cf0-42b8-445c-96f2-e7b1136bc9c5",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        104,
+        581,
+        164
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "150.000",
+        "1",
+        "1.Kham dich vu",
+        "theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        169,
+        582,
+        263
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "257.025",
+        "15",
+        "17.135",
+        "2.Augmentin",
+        "500MG/62,5MG",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Augmentin 500MG/62,5MG (GÓI)",
+        "so_luong": "15",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "17.135",
+        "thanh_tien": "257.025"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        7,
+        262,
+        582,
+        355
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "110.250",
+        "110.250",
+        "1",
+        "3.Levoseren",
+        "Solution 0,5mg/Ml",
+        "Chai 75ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Levoseren Solution 0,5mg/Ml (Chai 75ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "110.250",
+        "thanh_tien": "110.250"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        9,
+        357,
+        583,
+        418
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "1.760",
+        "8.800",
+        "5",
+        "4.Zaromax200",
+        "200MG-GOI"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Zaromax 200 (200MG - GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "1.760",
+        "thanh_tien": "8.800"
+      }
+    }
+  ]
+}

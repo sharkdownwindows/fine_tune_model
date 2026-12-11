@@ -1,0 +1,204 @@
+{
+  "bill_id": "bill_653",
+  "image_size": {
+    "width": 649,
+    "height": 705
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_19h54m04s522_5rvwm9e2d441d209ea4f3c9fe3da44abfcbc240_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 653,
+  "ocr_run_id": "04f03b5b-ceba-458d-b329-497d1dae211b",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        16,
+        589,
+        117
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1FEBUSTAD 80img",
+        "L3X260925",
+        "Handung09/09/2028",
+        "691.220",
+        "18.190",
+        "38 Vienx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "FEBUSTAD 80mg",
+        "so_luong": "38",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18.190",
+        "thanh_tien": "691.220"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        156,
+        587,
+        260
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2MEDROL16mg",
+        "L6sxLJ2936",
+        "Handing.09/05/2027",
+        "157.521",
+        "4.039",
+        "39Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDROL 16mg",
+        "so_luong": "39",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.039",
+        "thanh_tien": "157.521"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        20,
+        293,
+        586,
+        396
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.SCOL.ANZO30mg",
+        "L6sxLC95296",
+        "Han dung30/092027",
+        "384.256",
+        "10.112",
+        "38 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SCOLANZO 30mg",
+        "so_luong": "38",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.112",
+        "thanh_tien": "384.256"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        26,
+        432,
+        585,
+        526
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4.SILYMARIN VCP 140mg",
+        "Lsx38325",
+        "Handung01/11/2028",
+        "84.360",
+        "i.110",
+        "76 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "SILYMARIN VCP 140mg",
+        "so_luong": "76",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.110",
+        "thanh_tien": "84.360"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        20,
+        557,
+        587,
+        660
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "5 ESSEROSE450mg",
+        "L8sX1070925",
+        "Han dung03/092027",
+        "504.184",
+        "6.634",
+        "76 Vien x"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "ESSEROSE 450mg",
+        "so_luong": "76",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.634",
+        "thanh_tien": "504.184"
+      }
+    }
+  ]
+}

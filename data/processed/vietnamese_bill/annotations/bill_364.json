@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_364",
+  "sample_index": 364,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 364,
+  "source_image": "img_20251213_13h32m54s638_rvs2ec79cce33bf91445d3be417c100be08e560_0.jpg",
+  "image_size": {
+    "width": 593,
+    "height": 363
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Medrol 4mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "33.900"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEDDOME 40MG GASTRO-RESISTANT CAPSULES",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "187.770"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "GOLHEAL 300",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "449.400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Amisea 277,8mg-312,5mg (tuong duong Silymarin 167mg)",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "385.200"
+    }
+  ]
+}

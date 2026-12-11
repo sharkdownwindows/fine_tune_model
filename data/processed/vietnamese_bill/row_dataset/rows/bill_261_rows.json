@@ -1,0 +1,185 @@
+{
+  "bill_id": "bill_261",
+  "image_size": {
+    "width": 812,
+    "height": 546
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "f3a0d7910020412691e71b27856480700_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 261,
+  "ocr_run_id": "a4449cbd-aafd-48be-8cc7-baebfc2e5f8c",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        53,
+        43,
+        674,
+        140
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "1Fysoline ISOTONIC 5",
+        "24.332",
+        "21.660",
+        "Ong",
+        "(ONG5ML",
+        "LUI0024",
+        "Handung01/02/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Fysoline ISOTONIC (ỐNG 5ML)",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "4.332",
+        "thanh_tien": "21.660"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        49,
+        147,
+        689,
+        256
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "10.700149.800",
+        "14",
+        "2 Gadacal(Ong",
+        "Ong",
+        "10ml",
+        "L6171025",
+        "Handung:15/10/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Gadacal (Ống 10ml)",
+        "so_luong": "14",
+        "don_vi_tinh": "Ống",
+        "don_gia": "10.700",
+        "thanh_tien": "149.800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        49,
+        267,
+        670,
+        407
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "3 AziPOWDER",
+        "72.760",
+        "1",
+        "72.760",
+        "Chai",
+        "200MG/5ML",
+        "CHAI15ML",
+        ":0132501",
+        "Han düng14/05/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "AziPOWDER (200MG/5ML - CHAI 15ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        49,
+        422,
+        668,
+        527
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000033",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "A",
+        "4 Thuc Ho Astemix",
+        "65.163",
+        "65.163",
+        "Chai",
+        "(Chai120ml)",
+        "L6:508094",
+        "Handung07/07/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "65.163",
+        "thanh_tien": "65.163"
+      }
+    }
+  ]
+}

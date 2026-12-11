@@ -1,0 +1,301 @@
+{
+  "bill_id": "bill_915",
+  "image_size": {
+    "width": 611,
+    "height": 527
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_20h16m38s950_yat2m441f4df10d15348d6bdd47345f92532910_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 915,
+  "ocr_run_id": "5b2c2499-ce00-4b1a-82e9-fc32188324d1",
+  "gt_items": 8,
+  "generated_rows": 8,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        84,
+        556,
+        149
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CL.C]khamdich",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        144,
+        556,
+        181
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.8182,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "132.900",
+        "132.900",
+        "1",
+        "2.Sieu arn oung"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siêu âm ổ bụng",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "132.900",
+        "thanh_tien": "132.900"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        185,
+        554,
+        220
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "1",
+        "3.so khäm benh"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        15,
+        226,
+        556,
+        287
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "40.660",
+        "40.660",
+        "4.Colicare Drops",
+        "1",
+        "Chai15ml"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "40.660",
+        "thanh_tien": "40.660"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        285,
+        554,
+        346
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "24.028",
+        "72.084",
+        "3",
+        "5.Nexium 10MG",
+        "(GO!)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Nexium 10MG (GÓI)",
+        "so_luong": "3",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "24.028",
+        "thanh_tien": "72.084"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        15,
+        345,
+        556,
+        379
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000029",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "926",
+        "9.260",
+        "10",
+        "6.Oreso245GO!"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Oresol 245 (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "926",
+        "thanh_tien": "9.260"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        15,
+        386,
+        556,
+        445
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000036"
+      ],
+      "ocr_texts": [
+        "126.000",
+        "126.000",
+        "7.Pro-Acidol Plus",
+        "1",
+        "LQ50G"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        16,
+        446,
+        554,
+        505
+      ],
+      "anchor_block_id": "p0_b000038",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "2.374",
+        "7.122",
+        "3",
+        "Rectiofar(Ong",
+        "8.",
+        "3mi)"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Rectiofar (Ống 3ml)",
+        "so_luong": "3",
+        "don_vi_tinh": "Ống",
+        "don_gia": "2.374",
+        "thanh_tien": "7.122"
+      }
+    }
+  ]
+}

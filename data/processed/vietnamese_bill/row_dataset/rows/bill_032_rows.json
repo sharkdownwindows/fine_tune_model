@@ -1,0 +1,54 @@
+{
+  "bill_id": "bill_032",
+  "image_size": {
+    "width": 882,
+    "height": 234
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "15a4fc3a66074a379e397eda88271d560_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 32,
+  "ocr_run_id": "fcfdb83c-3721-49f4-9499-12b6cfcfd089",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        16,
+        154,
+        829,
+        227
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "Khäm benhnhl(tren2thang tuoiSL",
+        "200.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám bệnh nhi (trên 2 tháng tuổi)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "200,000"
+      }
+    }
+  ]
+}

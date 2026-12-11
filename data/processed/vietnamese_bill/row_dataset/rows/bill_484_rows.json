@@ -1,0 +1,297 @@
+{
+  "bill_id": "bill_484",
+  "image_size": {
+    "width": 605,
+    "height": 833
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_14h09m51s746_6m5rmmc56d74fbdefe4cc28e69bb68733c47d50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 484,
+  "ocr_run_id": "16a5a230-6459-41f4-ac16-197d0149bc33",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        66,
+        558,
+        150
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Nasargum 6mg",
+        "1",
+        "S616:F1006-Hdung31/052028",
+        "154.140",
+        "11.010",
+        "14",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Nasargum 6mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.010",
+        "thanh_tien": "154.140"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        28,
+        160,
+        557,
+        252
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "BilaZIN20mg",
+        "2",
+        "S616121025.Handag09102028",
+        "9.416",
+        "Vien",
+        "282.480",
+        "30"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BilaZIN 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.416",
+        "thanh_tien": "282.480"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        31,
+        260,
+        554,
+        348
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Attom",
+        "3",
+        "S61613o725-Handung:1407/2028",
+        "4.950",
+        "Vien",
+        "148.500",
+        "30"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Attom",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.950",
+        "thanh_tien": "148.500"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        94,
+        360,
+        554,
+        446
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "Sagamome-tuyp20g",
+        "S61oYSH0322407-Handu05/122027",
+        "56.710",
+        "56.710",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Sagamome - tuýp 20g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "56.710",
+        "thanh_tien": "56.710"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        30,
+        453,
+        554,
+        582
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 0.9565,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000039",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "Kem boi dieu tiibenh chamva",
+        "5",
+        "kichung da (Dexem Cieam",
+        "S616:1133337-11andung31/05/2027",
+        "310.300",
+        "1Tuyp310.300"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Kem bôi điều trị bệnh chàm và kích ứng da (Dexem Cream)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "310.300",
+        "thanh_tien": "310.300"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        31,
+        591,
+        556,
+        686
+      ],
+      "anchor_block_id": "p0_b000041",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000040",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000045",
+        "p0_b000044",
+        "p0_b000046"
+      ],
+      "ocr_texts": [
+        "Avacne SERUM30ml-Auvi",
+        "6",
+        "S616N47224-Haudug3005/2030",
+        "1",
+        "624.024",
+        "Hop",
+        "624.024"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Avacne SERUM 30ml - Auvi",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "624.024",
+        "thanh_tien": "624.024"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        28,
+        701,
+        554,
+        823
+      ],
+      "anchor_block_id": "p0_b000047",
+      "name_prefix_similarity": 0.9565,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000047",
+        "p0_b000048",
+        "p0_b000049",
+        "p0_b000050",
+        "p0_b000053",
+        "p0_b000054",
+        "p0_b000051",
+        "p0_b000052"
+      ],
+      "ocr_texts": [
+        "Demmacos anti-acne SPOTGEL",
+        "7",
+        "15nl-Fanmona",
+        "S6119831994-Hdng31072027",
+        "229.019",
+        "229.019",
+        "1",
+        "H&p"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Dermacos anti-acne SPOT GEL 15ml - Farmona",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "229.019",
+        "thanh_tien": "229.019"
+      }
+    }
+  ]
+}

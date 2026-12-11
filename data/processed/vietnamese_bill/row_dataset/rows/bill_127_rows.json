@@ -1,0 +1,111 @@
+{
+  "bill_id": "bill_127",
+  "image_size": {
+    "width": 794,
+    "height": 374
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "76918a0ed1784449bbf86b7fc6f2dc490_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 127,
+  "ocr_run_id": "032cbe3c-851f-4427-975a-02172c1bbb05",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        46,
+        48,
+        774,
+        234
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Systane Ultra",
+        "10ml",
+        "448,000",
+        "112,000",
+        "4L",
+        "1",
+        "(Polyethylene,",
+        "Propylene)",
+        "L6SX:1212w",
+        "HanSD31/10/2026"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Systane Ultra 10ml (Polyethylene, Propylene)",
+        "so_luong": "4",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "112,000",
+        "thanh_tien": "448,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        47,
+        247,
+        774,
+        359
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "Bilomag (Ginkgo",
+        "8,030",
+        "481,800",
+        "60 Vi6n",
+        "2",
+        "biloba80mg)",
+        "HanSD30/04/2028",
+        "L6SX:504022"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bilomag (Ginkgo biloba 80mg)",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8,030",
+        "thanh_tien": "481,800"
+      }
+    }
+  ]
+}

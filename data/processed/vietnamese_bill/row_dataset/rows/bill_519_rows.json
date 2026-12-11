@@ -1,0 +1,96 @@
+{
+  "bill_id": "bill_519",
+  "image_size": {
+    "width": 824,
+    "height": 303
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_07h41m29s310_b1z5zo4f6082455b3c4107a18a453752bb3d710_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 519,
+  "ocr_run_id": "f012c7f8-937c-4fb7-aa6f-6977b6a289d2",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        78,
+        809,
+        197
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "Töng phan tich tebao",
+        "1",
+        "75,000",
+        "75,000",
+        "mau ngoai vi(bang",
+        "mäydem laser[24TS]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser )[24TS]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "75,000",
+        "thanh_tien": "75,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        211,
+        808,
+        285
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Dengue virus NS1Ag",
+        "1",
+        "130,000",
+        "130,000",
+        "testnhanh"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Dengue virus NS1Ag test nhanh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "130,000",
+        "thanh_tien": "130,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_774",
+  "sample_index": 774,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 774,
+  "source_image": "img_20251224_08h44m17s606_74nv2016633dfa7fdd4242b3d7000afb473e680_0.jpg",
+  "image_size": {
+    "width": 775,
+    "height": 519
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ROCIMUS 0,1% (Tacrolimus) 10g (1052056-0769016888)",
+      "so_luong": "2",
+      "don_vi_tinh": "Tube",
+      "don_gia": "455,000",
+      "thanh_tien": "910,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Cetecocystine B6 (L-cystin 500mg; Pyridoxin hydroclorid 50mg) H/60 (1049831-INTC01723)",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,600",
+      "thanh_tien": "336,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "VDP VITAMIN C 500mg (nang) H/100 (1050489-10196)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "700",
+      "thanh_tien": "21,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ATZINC 10mg (Kẽm) H/100 (1049192-INTC00691)",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "700",
+      "thanh_tien": "10,500"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "KLENZIT MS (Adapalene Microsphere) (1053457-05028)",
+      "so_luong": "2",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "113,400",
+      "thanh_tien": "226,800"
+    }
+  ]
+}

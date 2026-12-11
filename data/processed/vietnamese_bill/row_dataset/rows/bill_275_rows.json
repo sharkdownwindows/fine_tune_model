@@ -1,0 +1,206 @@
+{
+  "bill_id": "bill_275",
+  "image_size": {
+    "width": 1005,
+    "height": 554
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251210_21h40m23s433_yjrj294b18380a6272475892537eae597b07020_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 275,
+  "ocr_run_id": "cfe2cb51-5284-43b9-8324-984d99bc19ae",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        79,
+        79,
+        934,
+        210
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.7778,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "23.000",
+        "AT Desloratadin Chai",
+        "23.000",
+        "1,0",
+        "30ml0,5",
+        "mg/ml"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "AT Desloratadin 30 ml (0,5 mg/ml)",
+        "so_luong": "1,0",
+        "don_vi_tinh": "Chai",
+        "don_gia": "23.000",
+        "thanh_tien": "23.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        80,
+        216,
+        936,
+        314
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "6,0",
+        "30.000",
+        "5.000",
+        "Zensalbu",
+        "Ong",
+        "2,5mg/2,5ml"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Zensalbu 2,5mg/2,5ml",
+        "so_luong": "6,0",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.000",
+        "thanh_tien": "30.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        80,
+        315,
+        936,
+        415
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000017",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "Ong",
+        "3,0",
+        "51.000",
+        "17.000",
+        "Pulmicort",
+        "500mcg/2ml"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pulmicort 500mcg/2ml",
+        "so_luong": "3,0",
+        "don_vi_tinh": "Ống",
+        "don_gia": "17.000",
+        "thanh_tien": "51.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        80,
+        425,
+        935,
+        473
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "G6i",
+        "3,0",
+        "5.000",
+        "15.000",
+        "Montiget4mg"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Montiget 4mg",
+        "so_luong": "3,0",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.000",
+        "thanh_tien": "15.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        80,
+        492,
+        936,
+        535
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "73.000",
+        "73.000",
+        "Chai",
+        "1,0",
+        "Prospan75ml"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Prospan 75ml",
+        "so_luong": "1,0",
+        "don_vi_tinh": "Chai",
+        "don_gia": "73.000",
+        "thanh_tien": "73.000"
+      }
+    }
+  ]
+}

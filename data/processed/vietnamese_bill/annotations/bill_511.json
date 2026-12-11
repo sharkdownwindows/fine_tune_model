@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_511",
+  "sample_index": 511,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 511,
+  "source_image": "img_20251216_22h13m41s481_guihd39f05e3295d894d81b2a7ac7db23c077d0_0.jpg",
+  "image_size": {
+    "width": 927,
+    "height": 407
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Hornol(Cytidine-5mg + Uridine-3mg - 3mg+5mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,900",
+      "thanh_tien": "165,200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,800",
+      "thanh_tien": "39,200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Kefentech 7/10cm(Ketoprofen - 30mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Miếng",
+      "don_gia": "12,000",
+      "thanh_tien": "168,000"
+    }
+  ]
+}

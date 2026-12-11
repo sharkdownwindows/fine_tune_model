@@ -1,0 +1,73 @@
+{
+  "bill_id": "bill_493",
+  "image_size": {
+    "width": 951,
+    "height": 207
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_17h13m17s306_utij5064aac6294fab465fa7ea70dac88c4e160_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 493,
+  "ocr_run_id": "e08670c7-019a-49f9-a25b-3a37f1279a4c",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        57,
+        51,
+        929,
+        201
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "Levothyrox",
+        "1,520",
+        "103,360",
+        "T",
+        "1",
+        "Vien",
+        "68",
+        "50mcg",
+        "(Levothyroxine)",
+        "HanSD:31/08/2027",
+        "L6SXG02GE2"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Levothyrox 50mcg (Levothyroxine)",
+        "so_luong": "68",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,520",
+        "thanh_tien": "103,360"
+      }
+    }
+  ]
+}

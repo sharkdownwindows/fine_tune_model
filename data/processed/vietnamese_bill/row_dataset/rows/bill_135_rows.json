@@ -1,0 +1,254 @@
+{
+  "bill_id": "bill_135",
+  "image_size": {
+    "width": 732,
+    "height": 675
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7c42ce94ce8649468930b042c4a991690_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 135,
+  "ocr_run_id": "8a0265a8-0848-44b7-808d-5c436e98b9be",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        78,
+        49,
+        650,
+        133
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.8333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1Rotalzon50rnig-L:30",
+        "6,960",
+        "208,800",
+        "208,800"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Rotalzon 50mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "6,960",
+        "thanh_tien": "208,800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        81,
+        135,
+        648,
+        219
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2Zebacef300mg-sL:14",
+        "23,540",
+        "329.560",
+        "329,560"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Zebacef 300mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "23,540",
+        "thanh_tien": "329,560"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        76,
+        228,
+        647,
+        308
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3CenexCap 200ng-SL:14",
+        "8,050",
+        "112,700",
+        "112,700"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Cenex Cap 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "8,050",
+        "thanh_tien": "112,700"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        76,
+        319,
+        644,
+        397
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "4Litopau Tab50mg-&L:90",
+        "4,800",
+        "432,000",
+        "432,000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Litopau Tab 50mg",
+        "so_luong": "90",
+        "don_vi_tinh": "",
+        "don_gia": "4,800",
+        "thanh_tien": "432,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        76,
+        407,
+        647,
+        482
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 0.8571,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "5NomodipineSmg-SL30",
+        "4,650",
+        "139,500",
+        "139,500"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Normodipine 5mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "4,650",
+        "thanh_tien": "139,500"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        75,
+        494,
+        649,
+        574
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "6Banitase-SL90",
+        "&,000",
+        "720,000",
+        "720,000"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Banitase",
+        "so_luong": "90",
+        "don_vi_tinh": "",
+        "don_gia": "8,000",
+        "thanh_tien": "720,000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        77,
+        583,
+        648,
+        665
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "7Pawentik20mg-SL:60",
+        "6,955",
+        "417,300",
+        "417300"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Pawentik 20mg",
+        "so_luong": "60",
+        "don_vi_tinh": "",
+        "don_gia": "6,955",
+        "thanh_tien": "417,300"
+      }
+    }
+  ]
+}

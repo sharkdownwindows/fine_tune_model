@@ -1,0 +1,341 @@
+{
+  "bill_id": "bill_779",
+  "image_size": {
+    "width": 564,
+    "height": 878
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_09h39m52s092_b7lw2pd3ba0d1c94d447b88318cb8016f8ae2f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 779,
+  "ocr_run_id": "d526ce05-989a-41e8-b6a4-e97c4ac18aa4",
+  "gt_items": 8,
+  "generated_rows": 8,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        79,
+        551,
+        176
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "1",
+        "Augmentin 1g",
+        "249.872",
+        "59%",
+        "17.848",
+        "Vien14",
+        "S616:GC9M-Han ding02/04/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 1g",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        178,
+        551,
+        277
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "2",
+        "Medrol4mg",
+        "11.300",
+        "1.130",
+        "5%",
+        "Vien 10",
+        "S616:LT4924-Han ding01/10/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Medrol 4mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.130",
+        "thanh_tien": "11.300"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        282,
+        551,
+        374
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "3",
+        "Nexium 20mg",
+        "336.392",
+        "24.028",
+        "5%",
+        "Vien 14",
+        "S616ZFDP-Handlung18/11/2026"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Nexium 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.028",
+        "thanh_tien": "336.392"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        19,
+        383,
+        551,
+        477
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000033",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000030",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "4",
+        "Acemuc200mg",
+        "36.904",
+        "2.636",
+        "5%",
+        "Vien 14",
+        "S1oFVH2386-Han ding20/10/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Acemuc 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.636",
+        "thanh_tien": "36.904"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        20,
+        483,
+        551,
+        573
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000040",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000037",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "M",
+        "Hapacol650mg",
+        "11.494",
+        "821",
+        "5%",
+        "Vien14",
+        "S16200925-Han dung14/09/2028"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Hapacol 650mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "821",
+        "thanh_tien": "11.494"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        20,
+        579,
+        549,
+        672
+      ],
+      "anchor_block_id": "p0_b000043",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000047",
+        "p0_b000045",
+        "p0_b000046",
+        "p0_b000044",
+        "p0_b000048"
+      ],
+      "ocr_texts": [
+        "Dextromethorphan 15mg(TV)",
+        "6",
+        "6.188",
+        "442",
+        "5%",
+        "Vien14",
+        "S16.002-05022s-Han dung05/03/2028"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Dextromethorphan 15mg (TV)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "442",
+        "thanh_tien": "6.188"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        19,
+        679,
+        550,
+        770
+      ],
+      "anchor_block_id": "p0_b000050",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000049",
+        "p0_b000050",
+        "p0_b000055",
+        "p0_b000054",
+        "p0_b000053",
+        "p0_b000052",
+        "p0_b000051",
+        "p0_b000056"
+      ],
+      "ocr_texts": [
+        "T",
+        "VNP Spray Baby 100ml",
+        "124.950",
+        "5%",
+        "124.950",
+        "1",
+        "Lo",
+        "S616010825-Handung0908/2028"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "VNP Spray Baby 100ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "124.950",
+        "thanh_tien": "124.950"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        18,
+        783,
+        549,
+        870
+      ],
+      "anchor_block_id": "p0_b000058",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000058",
+        "p0_b000057",
+        "p0_b000062",
+        "p0_b000061",
+        "p0_b000060",
+        "p0_b000059",
+        "p0_b000063"
+      ],
+      "ocr_texts": [
+        "Medoral250ml",
+        "8",
+        "96.300",
+        "5%",
+        "96.300",
+        "Chai1",
+        "S6160711125-Handing03/11/2027"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Medoral 250ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "96.300",
+        "thanh_tien": "96.300"
+      }
+    }
+  ]
+}

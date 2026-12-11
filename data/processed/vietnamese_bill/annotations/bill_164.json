@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_164",
+  "sample_index": 164,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 164,
+  "source_image": "9929f9a9f85a41f788af56eee8e7028a0_0.jpg",
+  "image_size": {
+    "width": 1089,
+    "height": 507
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Hemopoly solution",
+      "so_luong": "20",
+      "don_vi_tinh": "Ống",
+      "don_gia": "17.120",
+      "thanh_tien": "342.400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Vinpha E",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "518",
+      "thanh_tien": "15.540"
+    }
+  ]
+}

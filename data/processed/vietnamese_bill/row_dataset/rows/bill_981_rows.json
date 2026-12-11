@@ -1,0 +1,101 @@
+{
+  "bill_id": "bill_981",
+  "image_size": {
+    "width": 1293,
+    "height": 603
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251229_13h28m42s700_3nm8j99427646147374b58be327b03169358a30_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 981,
+  "ocr_run_id": "2880f910-14b9-482a-8eba-0f43311ee1f5",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        138,
+        45,
+        1195,
+        288
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.92,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "Allopurinot 3o0mg Khapharco",
+        "1",
+        "SL:",
+        "6",
+        "Vien",
+        "DG:5,500",
+        "Thanh tien:",
+        "33,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Allopurinol 300mg Khapharco",
+        "so_luong": "6",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,500",
+        "thanh_tien": "33,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        139,
+        328,
+        1195,
+        572
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "Colchicine/Goutcolcin1mg",
+        "2",
+        "3",
+        "Vien",
+        "SL:",
+        "DG:3,200",
+        "Thanh tien:",
+        "9,600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Colchicine / Goutcolcin 1mg",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,200",
+        "thanh_tien": "9,600"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_921",
+  "image_size": {
+    "width": 650,
+    "height": 408
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_22h36m58s504_in0wm7f83fc3ea3b6e4e8c9b5c6bb9f7859c820_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 921,
+  "ocr_run_id": "ca99994a-dc0f-4a87-b9ba-9056099f2a6d",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        13,
+        562,
+        110
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.MIRENZINE5mg",
+        "Lsx050725",
+        "Han dung03/07/2028",
+        "1.265",
+        "70.840",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MIRENZINE 5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.265",
+        "thanh_tien": "70.840"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        137,
+        564,
+        231
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.BILOBAN80mg",
+        "Handung30/06/2027",
+        "LsxX2061084X",
+        "56 Vien x",
+        "6.741",
+        "377.496"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BILOBAN 80mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.741",
+        "thanh_tien": "377.496"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        257,
+        568,
+        359
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.PMS TOPIRAMATE25mg",
+        "Handung11/12/2026",
+        "Losx662760",
+        "56 Vien x",
+        "5.499",
+        "307.944"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PMS TOPIRAMATE 25mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.499",
+        "thanh_tien": "307.944"
+      }
+    }
+  ]
+}

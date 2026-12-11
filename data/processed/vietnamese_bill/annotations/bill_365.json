@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_365",
+  "sample_index": 365,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 365,
+  "source_image": "img_20251213_15h06m09s416_5ye4xoae94d72b27ec4291b0863a2ad59f27500_0.jpg",
+  "image_size": {
+    "width": 985,
+    "height": 265
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám bệnh - CTCH (TB).",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "250,000",
+      "thanh_tien": "250,000"
+    }
+  ]
+}

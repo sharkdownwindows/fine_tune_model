@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_142",
+  "image_size": {
+    "width": 668,
+    "height": 578
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "82eabbcb0b5f4b8f88a6b0ff6294a55a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 142,
+  "ocr_run_id": "a99c8513-d56b-4a25-9909-ab65dae2de89",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        15,
+        586,
+        119
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.ELIQUIS5mg",
+        "Han dung25/05/2027",
+        "Losx.LP8412",
+        "25.841",
+        "1.447.096",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ELIQUIS 5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "25.841",
+        "thanh_tien": "1.447.096"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        152,
+        582,
+        248
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.CONCOR5mg",
+        "Handung22/01/2027",
+        "Losx4204C60100",
+        "4.719",
+        "264.264",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CONCOR 5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.719",
+        "thanh_tien": "264.264"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        21,
+        282,
+        590,
+        379
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.DIOVAN 80mg",
+        "LsxB9296V",
+        "Han dung:31/05/2027",
+        "10.022",
+        "280.616",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "DIOVAN 80mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.022",
+        "thanh_tien": "280.616"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        19,
+        413,
+        595,
+        524
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.FORXIGA 10mg",
+        "Handung08/01/2028",
+        "Losx.SV838",
+        "4",
+        "20.330",
+        "28 Vien x",
+        "569.240"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "FORXIGA 10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "20.330",
+        "thanh_tien": "569.240"
+      }
+    }
+  ]
+}

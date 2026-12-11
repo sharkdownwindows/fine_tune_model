@@ -1,0 +1,183 @@
+{
+  "bill_id": "bill_026",
+  "image_size": {
+    "width": 546,
+    "height": 248
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "157_11__0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 26,
+  "ocr_run_id": "8e5817f7-57ba-4480-b204-dd785ee35a97",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        73,
+        533,
+        98
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "133.860",
+        "1013.386",
+        "1.ZINNAT TAB250mc"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ZINNAT TAB 250mg",
+        "so_luong": "10",
+        "don_vi_tinh": "",
+        "don_gia": "13.386",
+        "thanh_tien": "133.860"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        104,
+        533,
+        128
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "14.447",
+        "72.235",
+        "5",
+        "2.SINGULAIR 4mg SACHET"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SINGULAIR 4mg SACHET",
+        "so_luong": "5",
+        "don_vi_tinh": "",
+        "don_gia": "14.447",
+        "thanh_tien": "72.235"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        19,
+        131,
+        533,
+        156
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "24.475",
+        "54.895",
+        "3.PREDSTAD20mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PREDSTAD 20mg",
+        "so_luong": "5",
+        "don_vi_tinh": "",
+        "don_gia": "4.895",
+        "thanh_tien": "24.475"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        19,
+        162,
+        529,
+        207
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "4.Kham dich w theo yéu",
+        "1300.000",
+        "300.000",
+        "cau"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "300.000",
+        "thanh_tien": "300.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        17,
+        209,
+        531,
+        237
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "15.000",
+        "5.000",
+        "5.sokham benh"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    }
+  ]
+}

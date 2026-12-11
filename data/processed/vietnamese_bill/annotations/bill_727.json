@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_727",
+  "sample_index": 727,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 727,
+  "source_image": "img_20251222_22h42m34s045_qtxze97a3bd77ae74b4193aedeea02317118d30_0.jpg",
+  "image_size": {
+    "width": 574,
+    "height": 404
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mycemol (Methocarbamol, Paracetamol)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,160",
+      "thanh_tien": "94,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Virtizin (Flunarizin 5mg)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,450",
+      "thanh_tien": "69,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Catibren (Piracetam 1200mg)",
+      "so_luong": "40",
+      "don_vi_tinh": "Gói",
+      "don_gia": "12,650",
+      "thanh_tien": "506,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "TP Roitin Plus",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,140",
+      "thanh_tien": "165,600"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "bill_id": "bill_471",
+  "image_size": {
+    "width": 589,
+    "height": 566
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_08h52m19s159_87dhexe3fb05a840a74b7e82a14994e5194cfa0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 471,
+  "ocr_run_id": "516a9a2a-ada7-441e-9cd5-4bfe19f9c096",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        16,
+        93,
+        534,
+        152
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "1",
+        "150.000",
+        "1.Khäm dich vu",
+        "theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        12,
+        154,
+        534,
+        187
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "2.Sö khäm bénh",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        12,
+        196,
+        533,
+        255
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "66.982",
+        "1",
+        "66.982",
+        "3.Adivec 0,5mg/Mi",
+        "Lo 60ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Adivec 0,5mg/Ml (Lọ 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "66.982",
+        "thanh_tien": "66.982"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        12,
+        254,
+        534,
+        317
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "74.900",
+        "1",
+        "4.AmbroMEDCHAI",
+        "74.900",
+        "150ML)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "AmbroMED (CHAI 150ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "74.900",
+        "thanh_tien": "74.900"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        15,
+        314,
+        533,
+        378
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "74.900",
+        "1",
+        "5.ObikitonCHAI",
+        "74.900",
+        "120ML)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Obikiton (CHAI 120ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "74.900",
+        "thanh_tien": "74.900"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        13,
+        373,
+        531,
+        485
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "1",
+        "6.Prospan Cough",
+        "72.760",
+        "Syrup",
+        "700mg/100ml-",
+        "Chai 85ml"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        13,
+        489,
+        529,
+        546
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000039",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "193.662",
+        "21",
+        "9.222",
+        "7.Vigentin 500/125",
+        "DT(VIEN)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Vigentin 500/125 DT (VIÊN)",
+        "so_luong": "21",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "9.222",
+        "thanh_tien": "193.662"
+      }
+    }
+  ]
+}

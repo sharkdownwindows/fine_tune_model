@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_843",
+  "image_size": {
+    "width": 1160,
+    "height": 315
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_14h54m51s449_ehr1soad22aea0107747208628b62e204ad45b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 843,
+  "ocr_run_id": "118ef0cb-2d9f-4261-be74-bb17422b7c54",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        86,
+        165,
+        1126,
+        289
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "162.420",
+        "5.414",
+        "Ong 30",
+        "A.TCalci Plus",
+        "HSD:16/03/2028",
+        "s616:5205"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "A.T Calci Plus",
+        "so_luong": "30",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.414",
+        "thanh_tien": "162.420"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_578",
+  "sample_index": 578,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 578,
+  "source_image": "img_20251218_13h54m10s912_lg1t2te95d381ad40b4947b95c6888bbe6558b0_0.jpg",
+  "image_size": {
+    "width": 936,
+    "height": 555
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SALLET- Sp. 100 ML 2mg/5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "32.040"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BATIwell 2 mg/ 2,5 ml",
+      "so_luong": "14",
+      "don_vi_tinh": "Ông",
+      "don_gia": "",
+      "thanh_tien": "53.130"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Berztin DT 5 mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "6.558"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Elumast 4 mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "192.120"
+    }
+  ]
+}

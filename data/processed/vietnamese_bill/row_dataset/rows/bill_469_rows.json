@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_469",
+  "image_size": {
+    "width": 602,
+    "height": 655
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_07h58m03s905_q3gkze8a824f6d77684a5abe9d29cfd32bcee90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 469,
+  "ocr_run_id": "9eb1adfd-10bc-4b45-8c9b-efa698650c4a",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        16,
+        8,
+        531,
+        106
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.PHL.EBODIA600mg",
+        "Han ding30/04/2030",
+        "Lsx.73168",
+        "7.293",
+        "42 Vien x",
+        "306.306"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PHLEBODIA 600mg",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.293",
+        "thanh_tien": "306.306"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        14,
+        131,
+        528,
+        230
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.GIKORCEN120mg",
+        "Handung26/05/2028",
+        "Losx.5662506",
+        "28 Vien x",
+        "6.420",
+        "179.760"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "GIKORCEN 120mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.420",
+        "thanh_tien": "179.760"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        14,
+        246,
+        415,
+        353
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.URSOBIL.300mg",
+        "O0H",
+        "Han dung31/07/2028",
+        "16.842",
+        "14Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "URSOBIL 300mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "16.842",
+        "thanh_tien": "235.788"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        15,
+        380,
+        534,
+        480
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4.VENOSAN Retard 5Cmg",
+        "Handüng21/12/2027",
+        "L8sx.9650324",
+        "7.918",
+        "28 Vien x",
+        "221.704"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "VENOSAN Retard 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.918",
+        "thanh_tien": "221.704"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        14,
+        505,
+        539,
+        608
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "5.HEALIT5g",
+        "Handung31/05/2028",
+        "LosXV090525",
+        "309.750",
+        "309.750",
+        "1 Tuyp x"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "HEALIT 5g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "309.750",
+        "thanh_tien": "309.750"
+      }
+    }
+  ]
+}

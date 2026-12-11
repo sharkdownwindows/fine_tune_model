@@ -1,0 +1,58 @@
+{
+  "bill_id": "bill_530",
+  "image_size": {
+    "width": 805,
+    "height": 191
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_10h25m09s248_mw371hc0c3ccaff0dd427690a91df0c5f77db40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 530,
+  "ocr_run_id": "a27c6401-1658-4b4b-b31c-20842c53466d",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        28,
+        16,
+        726,
+        152
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1 BILAZIN",
+        "20mg",
+        "Lsx131025",
+        "dg.09/10/2028",
+        "9.309",
+        "1.117080",
+        "20n"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BILAZIN 20mg",
+        "so_luong": "120",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.309",
+        "thanh_tien": "1.117.080"
+      }
+    }
+  ]
+}

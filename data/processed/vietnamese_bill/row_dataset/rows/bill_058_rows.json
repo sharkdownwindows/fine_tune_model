@@ -1,0 +1,64 @@
+{
+  "bill_id": "bill_058",
+  "image_size": {
+    "width": 662,
+    "height": 185
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "311_6__0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 58,
+  "ocr_run_id": "f1672ede-e027-40dc-848a-f6948b18c6e3",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        60,
+        46,
+        652,
+        176
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "120.600",
+        "Congkham",
+        "Kham am sang chungKhan",
+        "120.000",
+        "chuyenkhoa(NG",
+        "S11",
+        ".gi12",
+        "Dvt:1.au"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Công khám - Khám lâm sàng chung, khám chuyên khoa (NG)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "120 000",
+        "thanh_tien": "120.000"
+      }
+    }
+  ]
+}

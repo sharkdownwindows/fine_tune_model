@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_404",
+  "sample_index": 404,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 404,
+  "source_image": "img_20251214_19h38m18s617_072zxd827f56c75a904a8494f0761e19d9937b0_0.jpg",
+  "image_size": {
+    "width": 572,
+    "height": 749
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRICEFIL 500MG",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.915",
+      "thanh_tien": "516.810"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Aescin 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.738",
+      "thanh_tien": "24.332"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Althax 120mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.671",
+      "thanh_tien": "39.697"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Maecran",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.500",
+      "thanh_tien": "38.500"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Perubar soap 75g - Lanark",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "102.599",
+      "thanh_tien": "102.599"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Houttuynia cordata MIST 100ml - Goodndoc",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "340.377",
+      "thanh_tien": "340.377"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Gel chăm sóc vết thương Curiosin",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "163.884",
+      "thanh_tien": "163.884"
+    }
+  ]
+}

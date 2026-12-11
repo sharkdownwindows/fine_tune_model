@@ -1,0 +1,243 @@
+{
+  "bill_id": "bill_424",
+  "image_size": {
+    "width": 887,
+    "height": 509
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_10h34m07s580_j48dow4ff267a6347f44f086fbe3bfa49f64880_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 424,
+  "ocr_run_id": "ef62ce7c-2ccd-45ec-9fdb-736c154d1e49",
+  "gt_items": 8,
+  "generated_rows": 8,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        105,
+        56,
+        607,
+        123
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000002"
+      ],
+      "ocr_texts": [
+        "Calcium Hasan 250mg150mg+1470mg",
+        "(Hasan-dermapharm,VN-9.996"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Calcium Hasan 250mg 150mg + 1470mg (Hasan-dermapharm,VN)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "9,996"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        103,
+        122,
+        809,
+        161
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "Dinh luong FT3(Free Triiodothyronine[Mau]-13,460"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Định lượng FT3 (Free Triiodothyronine) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "13,460"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        103,
+        171,
+        723,
+        211
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "Dinh luong FT4(FreeThyroxine)[Mau]-13,460"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Định lượng FT4 (Free Thyroxine) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "13,460"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        103,
+        221,
+        797,
+        283
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.975,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "Dinh lugng TSH(Thyroid Stimulating hormone[Mau]",
+        "12.340"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Định lượng TSH (Thyroid Stimulating hormone) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "12,340"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        101,
+        285,
+        572,
+        324
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "KHAMNQITIET(S6310)-10,120"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "KHÁM NỘI TIẾT (SỐ 310)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "10,120"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        106,
+        340,
+        600,
+        370
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "Levothyrox75mcgMerck,Duc)-8,109"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Levothyrox 75mcg (Merck,Đức)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "8,109"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        106,
+        389,
+        753,
+        414
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "SaVi Losartan 100100mg(Savipharm.VN)-16.800"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "SaVi Losartan 100 100mg (Savipharm,VN)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "16,800"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        101,
+        433,
+        835,
+        499
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Stavacor 2OmgCong ty TNHH Sinh duqc pham Hera,VN",
+        "-35,560"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Stavacor 20mg (Công ty TNHH Sinh dược phẩm Hera,VN)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "35,560"
+      }
+    }
+  ]
+}

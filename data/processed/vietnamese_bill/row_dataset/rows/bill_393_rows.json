@@ -1,0 +1,50 @@
+{
+  "bill_id": "bill_393",
+  "image_size": {
+    "width": 838,
+    "height": 117
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_14h47m29s920_zae69aa2e82d3852ea45ca89e2231f80a28a820_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 393,
+  "ocr_run_id": "7a52f4e9-ce0d-4442-a272-87353a0b4b82",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        54,
+        9,
+        782,
+        99
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001"
+      ],
+      "ocr_texts": [
+        "hon chicay chi",
+        "850.000",
+        "350.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Chôn chỉ (cấy chỉ)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "850.000",
+        "thanh_tien": "850.000"
+      }
+    }
+  ]
+}

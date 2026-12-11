@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_924",
+  "image_size": {
+    "width": 542,
+    "height": 350
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_00h28m22s790_8k5all5124e02ee0494c3eb2d667dc0cc339400_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 924,
+  "ocr_run_id": "22af612d-6d64-4446-9a45-11c23e8056c0",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        13,
+        485,
+        97
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1.CYSTINEB6 BAILLEUL",
+        "500/50mg",
+        "Handung08/02/2029",
+        "LsxVE2493",
+        "5.390",
+        "56 Vien x",
+        "301.840"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CYSTINE B6 BAILLEUL 500/50mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.390",
+        "thanh_tien": "301.840"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        125,
+        483,
+        205
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.VITAMIN AD Hataphar",
+        "Handung1607/2028",
+        "L6sx.1o0725",
+        "689",
+        "38.584",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "VITAMIN AD Hataphar",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "689",
+        "thanh_tien": "38.584"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        29,
+        230,
+        481,
+        348
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3WINDA15g",
+        "Handung14/01/2028",
+        "0125",
+        "UTEEN,",
+        "119.700",
+        "1Tuypx"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "WINDA 15g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "119.700",
+        "thanh_tien": "119.700"
+      }
+    }
+  ]
+}

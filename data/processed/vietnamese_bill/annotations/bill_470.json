@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_470",
+  "sample_index": 470,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 470,
+  "source_image": "img_20251216_08h42m57s828_rqgpzv877b4cd58d594f37aceeee5595feb4be0_0.jpg",
+  "image_size": {
+    "width": 858,
+    "height": 338
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zynadex 40 [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.960",
+      "thanh_tien": "250.880"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "344.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Soldexbu [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.450",
+      "thanh_tien": "152.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Rabicad 20 [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.550",
+      "thanh_tien": "239.400"
+    }
+  ]
+}

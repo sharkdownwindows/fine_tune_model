@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_459",
+  "sample_index": 459,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 459,
+  "source_image": "img_20251215_20h42m30s934_e246o8c3d98210b8844f3bab875316b0091e7c0_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 311
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám nội tiêu hóa gan mật (Tái khám)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "59.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Thuốc điều trị",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "131.180"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nội soi thực quản, dạ dày, tá tràng ống mềm không sinh thiết (+clotest)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "504.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Siêu âm màu Bụng Tổng Quát",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "184.000"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_824",
+  "sample_index": 824,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 824,
+  "source_image": "img_20251225_08h16m31s054_syvxqa04141aebd5024638baa6d509ce2ce85c0_0.jpg",
+  "image_size": {
+    "width": 722,
+    "height": 316
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PAINCERIN 50mg",
+      "so_luong": "70",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.835",
+      "thanh_tien": "898.450"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ISAIAS 600mg",
+      "so_luong": "140",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.269",
+      "thanh_tien": "737.660"
+    }
+  ]
+}

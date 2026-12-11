@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_903",
+  "sample_index": 903,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 903,
+  "source_image": "img_20251226_17h03m52s436_do2dj36e16f2f884f34aada8a49285de8b3fae0_0.jpg",
+  "image_size": {
+    "width": 814,
+    "height": 369
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SILVERZINC 50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.750",
+      "thanh_tien": "77.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CETECO CYSTINE B6 500/50mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.409",
+      "thanh_tien": "134.904"
+    }
+  ]
+}

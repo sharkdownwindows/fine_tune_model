@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_273",
+  "sample_index": 273,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 273,
+  "source_image": "img_20251210_18h04m56s379_6he1sf31ebd87415b4460c8f51ec6669973a5c0_0.jpg",
+  "image_size": {
+    "width": 767,
+    "height": 421
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PENRESIT 1mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.290",
+      "thanh_tien": "180.180"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "JANUMET 50/500mg",
+      "so_luong": "168",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.388",
+      "thanh_tien": "1.913.184"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PITATOR TABLETS 2mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.819",
+      "thanh_tien": "1.076.796"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_855",
+  "sample_index": 855,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 855,
+  "source_image": "img_20251225_16h41m41s109_hvbn5y7eef3dcc06f84271a1fdcfd987bf2b920_0.jpg",
+  "image_size": {
+    "width": 575,
+    "height": 670
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Asthmastop 5 (Viên)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.422",
+      "thanh_tien": "44.220"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "G-xtil 500 (Viên)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.399",
+      "thanh_tien": "63.990"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Pallas 250MG (500MG/10ML - ỐNG 10ML)",
+      "so_luong": "10",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "5.778",
+      "thanh_tien": "57.780"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Pm KIDDIECAL (Viên)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Solu KIDS 20MG (VIÊN)",
+      "so_luong": "10",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "3.408",
+      "thanh_tien": "34.080"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+      "so_luong": "15",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "8.986",
+      "thanh_tien": "134.820"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "ZenSONID (0,5MG/2ML-ỐNG)",
+      "so_luong": "15",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "12.733",
+      "thanh_tien": "190.995"
+    }
+  ]
+}

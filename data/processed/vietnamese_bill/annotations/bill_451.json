@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_451",
+  "sample_index": 451,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 451,
+  "source_image": "img_20251215_16h53m36s090_miukuh1790704835ce46d7a749452c9b42f4f90_0.jpg",
+  "image_size": {
+    "width": 1029,
+    "height": 606
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Pricefil 500Mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.808",
+      "thanh_tien": "736.160"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Clarithromycin Stella 500Mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.115",
+      "thanh_tien": "82.300"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Medrol 4Mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "22.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Permixon 160Mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.016",
+      "thanh_tien": "160.320"
+    }
+  ]
+}

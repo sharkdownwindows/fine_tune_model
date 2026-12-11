@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_757",
+  "image_size": {
+    "width": 976,
+    "height": 295
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_20h08m22s908_v1k152c8411a5f9b5b42a19a31a63ccd75b1ec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 757,
+  "ocr_run_id": "2ef0ccd9-202c-4876-aaae-64f2f20ceb31",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        64,
+        104,
+        897,
+        191
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.7619,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "100.000",
+        "Sieuan o bunggan nt,y lach",
+        "Phoug Siéu am",
+        "than,bgang[01]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Siêu âm ổ bụng (gan, mật, tụy, lách, thận, bàng quang) [01]",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "100.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        67,
+        197,
+        897,
+        282
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.92,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "195.600",
+        "Sieu an tu cung buong tiung qua",
+        "Phong Sieu am",
+        "duongamdao[daud][T2-03]"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siêu âm tử cung buồng trứng qua đường âm đạo [đầu dò][T2-03]",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "195.600"
+      }
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "bill_id": "bill_483",
+  "image_size": {
+    "width": 585,
+    "height": 572
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_13h35m52s121_dorr53fae0444cafcc4c958b0886657bf2c70b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 483,
+  "ocr_run_id": "0fba1cd9-2301-4bdc-a3ff-d548adbab7f1",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        17,
+        84,
+        531,
+        147
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC] Khäm dich",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        143,
+        530,
+        200
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "102.800",
+        "102.800",
+        "2.Dinh luong CRPC",
+        "-Reactive Protein"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Định lượng CRP (C-Reactive Protein)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "102.800",
+        "thanh_tien": "102.800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        198,
+        530,
+        307
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "86.400",
+        "86.400",
+        "1",
+        "3.Tong phan tich te",
+        "bao mäu ngoai vi",
+        "bang mäy dem",
+        "laser)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "86.400",
+        "thanh_tien": "86.400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        304,
+        528,
+        390
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "17.135",
+        "171.350",
+        "10",
+        "4.Augnentin",
+        "500MG/62,5MG",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Augmentin 500MG/62,5MG (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "17.135",
+        "thanh_tien": "171.350"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        15,
+        384,
+        528,
+        445
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "58.850",
+        "5.885",
+        "10",
+        "5.Bioflora 100MG",
+        "(GO1)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Bioflora 100MG (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "5.885",
+        "thanh_tien": "58.850"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        15,
+        441,
+        528,
+        501
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000036"
+      ],
+      "ocr_texts": [
+        "17.330",
+        "1.733",
+        "10",
+        "6.Hapacol 250",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Hapacol 250 (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "1.733",
+        "thanh_tien": "17.330"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        17,
+        496,
+        528,
+        556
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "65.163",
+        "65.163",
+        "1",
+        "7.Thuc Ho Astemix",
+        "Chai 120ml"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "65.163",
+        "thanh_tien": "65.163"
+      }
+    }
+  ]
+}

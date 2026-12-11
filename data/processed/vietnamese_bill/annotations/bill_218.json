@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_218",
+  "sample_index": 218,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 218,
+  "source_image": "c703e48b1c5e48a08c74793c3a3185ba0_0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 649
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CAPILUSA 26mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,885",
+      "thanh_tien": "164,780"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Garosi 500mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "57,245",
+      "thanh_tien": "286,225"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sulcilat 750mg 750mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "27,820",
+      "thanh_tien": "389,480"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Vasmetine 8mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,042",
+      "thanh_tien": "126,588"
+    }
+  ]
+}

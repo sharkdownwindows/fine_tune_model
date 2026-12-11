@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_166",
+  "sample_index": 166,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 166,
+  "source_image": "9ab0dfb9b3c541f6b852eb116c8bf0400_0.jpg",
+  "image_size": {
+    "width": 680,
+    "height": 590
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VITAMIN AD Hataphar",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "689",
+      "thanh_tien": "19.292"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AIPENXIN 2% 10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "74.870",
+      "thanh_tien": "74.870"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PROTOPIC OINT 0.1% 10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tube",
+      "don_gia": "608.999",
+      "thanh_tien": "608.999"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "DAIVOBET 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tube",
+      "don_gia": "303.188",
+      "thanh_tien": "303.188"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "bill_id": "bill_724",
+  "image_size": {
+    "width": 716,
+    "height": 626
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_21h38m31s958_x0f9qs0f023723ea55463186069d39f7f00aa10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 724,
+  "ocr_run_id": "f396b0a9-86ff-4551-be6d-218da7798a56",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        57,
+        60,
+        596,
+        219
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "3Vien 20.865",
+        "1 Normagut",
+        "2,5x109te",
+        "bao/250mg",
+        "HD:20/08/2027S616:$32060"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "20.865"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        55,
+        220,
+        610,
+        379
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "6 Ong 159.894",
+        "2PULMICORT",
+        "RESPULES 2ml",
+        "0.5 mg/mL",
+        "HD:04/11/2026S616:PFEA"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PULMICORT RESPULES 2ml 0.5 mg/mL",
+        "so_luong": "6",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "159.894"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        55,
+        385,
+        593,
+        498
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "9 ng43.659",
+        "3zensalbunebules",
+        "2,5mg/2,5ml",
+        "HD25/11/2028S1081125"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "zensalbu nebules 2,5mg/2,5ml",
+        "so_luong": "9",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "43.659"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        50,
+        502,
+        593,
+        617
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "3",
+        "G6i",
+        "4Siro Hedera GóI",
+        "13.530",
+        "5ml 0,035g/5ml",
+        "S616:110624",
+        "HD24/06/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "13.530"
+      }
+    }
+  ]
+}

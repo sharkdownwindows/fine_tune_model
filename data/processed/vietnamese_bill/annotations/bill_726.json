@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_726",
+  "sample_index": 726,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 726,
+  "source_image": "img_20251222_22h38m39s907_u02ukpb3985e1410a749589ad5a248afb36cb90_0.jpg",
+  "image_size": {
+    "width": 930,
+    "height": 296
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Constipass",
+      "so_luong": "12",
+      "don_vi_tinh": "Gói",
+      "don_gia": "29.700",
+      "thanh_tien": "356.400"
+    }
+  ]
+}

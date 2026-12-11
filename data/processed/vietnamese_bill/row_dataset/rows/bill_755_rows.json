@@ -1,0 +1,174 @@
+{
+  "bill_id": "bill_755",
+  "image_size": {
+    "width": 680,
+    "height": 352
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_19h12m01s590_1mwkosd269a486389042d2ba5def4eed35e4a50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 755,
+  "ocr_run_id": "bc22d089-23f7-4d25-acfc-419afe1d41f7",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        108,
+        6,
+        543,
+        69
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.8125,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001"
+      ],
+      "ocr_texts": [
+        "E2VASTEN20ing+10g",
+        "S192.60VN",
+        "Sng30"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "EZVASTEN 20mg + 10mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "192.600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        112,
+        79,
+        541,
+        137
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "COPEDINA75mg",
+        "5512B.90DVND",
+        "Salcng30"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "COPEDINA 75mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "268.900"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        108,
+        144,
+        541,
+        206
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "ESSElL.10mg",
+        "Sticn173.3+DVND",
+        "1.30"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ESSEIL 10mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "173.340"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        108,
+        214,
+        541,
+        277
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "NEBICOR5IMGTABLETS",
+        "55tn206.070VND",
+        "Shlrgng30"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "NEBICOR 5MG TABLETS",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "206.070"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        108,
+        286,
+        541,
+        347
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "LOSAR-DENK100",
+        "5526.470VND",
+        "56l3"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "LOSAR DENK 100",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "286.470"
+      }
+    }
+  ]
+}

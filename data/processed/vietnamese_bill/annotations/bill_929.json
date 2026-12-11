@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_929",
+  "sample_index": 929,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 929,
+  "source_image": "img_20251227_11h14m44s896_zlu68fa4077ccde474404c83e9e33a3e745a580_0.jpg",
+  "image_size": {
+    "width": 715,
+    "height": 186
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ASAKOYA 100mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.840",
+      "thanh_tien": "719.040"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_523",
+  "sample_index": 523,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 523,
+  "source_image": "img_20251217_08h38m42s464_biu6rf0af70134578444f8a6c305cc53af37c20_0.jpg",
+  "image_size": {
+    "width": 464,
+    "height": 296
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BETASERC 24MG ABBOTT 5X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,600",
+      "thanh_tien": "120,400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TANGANIL 500MG PIERRE FABRE 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,720",
+      "thanh_tien": "94,080"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MAGNE B6 CORBIERE SANOFI 5X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,680",
+      "thanh_tien": "37,520"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_388",
+  "sample_index": 388,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 388,
+  "source_image": "img_20251214_11h07m23s230_7f3cq0c9a476ac7a0f46a4b6fe8def3ba37fb20_0.jpg",
+  "image_size": {
+    "width": 1034,
+    "height": 529
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CURAM 1000MG H/80 (Amoxicillin / Clavulanate) (1050049-INTC00990)",
+      "so_luong": "14",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "14,000",
+      "thanh_tien": "196,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PULMICORT 1mg/2ml (Budesonide) H/20 (1049061-15124)",
+      "so_luong": "14",
+      "don_vi_tinh": "Ống",
+      "don_gia": "37,600",
+      "thanh_tien": "526,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "CLARITYNE (Loratadine 10mg) H/10 (1052910-INTC00143)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,000",
+      "thanh_tien": "84,000"
+    }
+  ]
+}

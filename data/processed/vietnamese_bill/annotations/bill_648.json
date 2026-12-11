@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_648",
+  "sample_index": 648,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 648,
+  "source_image": "img_20251220_16h59m44s014_zv47rj7ac33b9833554d649723861ed78a7a950_0.jpg",
+  "image_size": {
+    "width": 753,
+    "height": 609
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "GLUCOPHAGE XR 750mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.045",
+      "thanh_tien": "339.780"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "LOSTAD T50 50mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.453",
+      "thanh_tien": "122.052"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PMS ROSUVASTATIN 20mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.759",
+      "thanh_tien": "147.756"
+    }
+  ]
+}

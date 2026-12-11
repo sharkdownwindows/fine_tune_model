@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_335",
+  "sample_index": 335,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 335,
+  "source_image": "img_20251212_16h39m45s290_qr1yn05809a8008b184bbd9cb8923d7a9309f80_0.jpg",
+  "image_size": {
+    "width": 1054,
+    "height": 361
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Magne-B6 Corbiere(Magnes + Vit B6 - 470mg+5mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,155",
+      "thanh_tien": "60,340"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Agimsamin(Glucosamin/Chondrontin - 500mg/400mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,900",
+      "thanh_tien": "165,200"
+    }
+  ]
+}

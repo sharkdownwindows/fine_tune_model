@@ -1,0 +1,126 @@
+{
+  "bill_id": "bill_964",
+  "image_size": {
+    "width": 829,
+    "height": 620
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251228_22h07m50s053_kas0yybffcb6905fd0477b8581b23ca42b433f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 964,
+  "ocr_run_id": "487bbf76-3962-453f-a045-af1495aba666",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        42,
+        804,
+        158
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "COVERSYL PLUS ARGININE 5/1.25mg",
+        "1.",
+        "Lsx6126627",
+        "Han düng:01/07/2028",
+        "194.740d",
+        "28 Vién X 6.955d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "COVERSYL PLUS ARGININE 5/1.25mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.955",
+        "thanh_tien": "194.740"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        21,
+        218,
+        804,
+        335
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.CONCOR COR 2.5mg",
+        "Lsx4225C60100",
+        "Han düng23/02/2027",
+        "14 Vien X 3.462d",
+        "48.468d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CONCOR COR 2.5mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.462",
+        "thanh_tien": "48.468"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        399,
+        804,
+        519
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.SULPIRID 5Omg Danapha",
+        "Lsx041025",
+        "Han düng16/10/2028",
+        "11.284",
+        "28 Vién X 403d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SULPIRID 50mg Danapha",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "403",
+        "thanh_tien": "11.284"
+      }
+    }
+  ]
+}

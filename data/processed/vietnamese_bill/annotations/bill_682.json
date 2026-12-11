@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_682",
+  "sample_index": 682,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 682,
+  "source_image": "img_20251221_18h12m03s560_zootip7b01fd7f7fd84978900d08434e6f01b80_0.jpg",
+  "image_size": {
+    "width": 861,
+    "height": 507
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Klacid 250MG (VIÊN)",
+      "so_luong": "11",
+      "don_vi_tinh": "Viên",
+      "don_gia": "19.260",
+      "thanh_tien": "211.860"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Normagut (Viên)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.148",
+      "thanh_tien": "100.072"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Cezinco (Ống 5ml)",
+      "so_luong": "7",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10.486",
+      "thanh_tien": "73.402"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "AmbroMED (CHAI 150ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "74.900",
+      "thanh_tien": "74.900"
+    }
+  ]
+}

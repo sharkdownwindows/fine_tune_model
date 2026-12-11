@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_877",
+  "sample_index": 877,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 877,
+  "source_image": "img_20251226_03h52m32s524_13hyci7360f615be8e4654ba7e94ee285c8c600_0.jpg",
+  "image_size": {
+    "width": 559,
+    "height": 678
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Nhi _ PK Chuyên khoa",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120,000",
+      "thanh_tien": "80,200"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cepmox-Clav 875mg + 125mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,250",
+      "thanh_tien": "0"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Imexofen 60mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,733",
+      "thanh_tien": "10,398"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Panactol 325mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "115",
+      "thanh_tien": "0"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Progermila 2x10^9 CFU/5ml",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5,842",
+      "thanh_tien": "35,053"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "SaVi Montelukast 5mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,970",
+      "thanh_tien": "8,910"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Siro ho Hedera 10ml",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "8,000",
+      "thanh_tien": "48,000"
+    }
+  ]
+}

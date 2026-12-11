@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_375",
+  "sample_index": 375,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 375,
+  "source_image": "img_20251213_21h28m24s004_2mw95o6022110839eb414b860b1e8b1163b9d40_0.jpg",
+  "image_size": {
+    "width": 728,
+    "height": 344
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DUPHALAC 10g/15ml 200ml",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "92.020",
+      "thanh_tien": "184.040"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "HEALIT 5g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "309.750",
+      "thanh_tien": "309.750"
+    }
+  ]
+}

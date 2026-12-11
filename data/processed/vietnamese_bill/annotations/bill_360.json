@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_360",
+  "sample_index": 360,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 360,
+  "source_image": "img_20251213_10h52m49s851_5she267e8450d55ffb48a5b4185e9862f625610_0.jpg",
+  "image_size": {
+    "width": 611,
+    "height": 124
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Soi tươi dịch Âm Đạo",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "85,000",
+      "thanh_tien": "85,000"
+    }
+  ]
+}

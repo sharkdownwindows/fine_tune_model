@@ -1,0 +1,143 @@
+{
+  "bill_id": "bill_092",
+  "image_size": {
+    "width": 664,
+    "height": 453
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "62cf844ab74049dfba7de6b8b63cf6350_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 92,
+  "ocr_run_id": "ce73dbcd-5b91-4840-83a8-508bf9894ad2",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        77,
+        609,
+        184
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "Sporal 100mg",
+        "1",
+        "S16QC16W00-Han dung25/03/2028",
+        "28",
+        "422.436",
+        "Vien",
+        "15.087"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Sporal 100mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.087",
+        "thanh_tien": "422.436"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        197,
+        608,
+        311
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.8182,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "Leitazin Smg",
+        "2",
+        "S616DE6682-Han düng31/08/2027",
+        "28",
+        "4.345",
+        "Vién",
+        "121.660"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Leritazin 5mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.345",
+        "thanh_tien": "121.660"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        324,
+        607,
+        438
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "Pirolam-tuyp20g",
+        "3",
+        "Ss616:011024-Handung11/10/2026",
+        "1.Tuyp",
+        "94.159",
+        "94.159"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pirolam - tuýp 20g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "94.159",
+        "thanh_tien": "94.159"
+      }
+    }
+  ]
+}

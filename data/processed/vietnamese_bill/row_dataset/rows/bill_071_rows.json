@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_071",
+  "image_size": {
+    "width": 794,
+    "height": 495
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "4215e2f931f643bbb7a3b24d2e7bb9870_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 71,
+  "ocr_run_id": "d4048868-1787-46b9-ae9c-859b40bb5b93",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        49,
+        768,
+        207
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.9677,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.",
+        "REFRESHTEARS LUBRICANTEYEDROPS O.5%",
+        "15ml",
+        "LsX424467",
+        "Han düng:31/07/2027",
+        "68.587d",
+        "1 Lo X 68.587d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "REFRESH TEARS LUBRICANT EYE DROPS 0.5% 15ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "68.587",
+        "thanh_tien": "68.587"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        271,
+        767,
+        392
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.AVANTOMEGA1g",
+        "Lsx1252402",
+        "Han düng:20/11/2027",
+        "442.650d",
+        "30 VienX14.755d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "AVANTOMEGA 1g",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "14.755",
+        "thanh_tien": "442.650"
+      }
+    }
+  ]
+}

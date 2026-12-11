@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_071",
+  "sample_index": 71,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 71,
+  "source_image": "4215e2f931f643bbb7a3b24d2e7bb9870_0.jpg",
+  "image_size": {
+    "width": 794,
+    "height": 495
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "REFRESH TEARS LUBRICANT EYE DROPS 0.5% 15ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "68.587",
+      "thanh_tien": "68.587"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AVANTOMEGA 1g",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14.755",
+      "thanh_tien": "442.650"
+    }
+  ]
+}

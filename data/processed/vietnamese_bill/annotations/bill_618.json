@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_618",
+  "sample_index": 618,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 618,
+  "source_image": "img_20251219_15h26m34s746_co89t301c7701ffff145c0a0d3929a5e37846f0_0.jpg",
+  "image_size": {
+    "width": 1062,
+    "height": 111
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Nhi 2",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "270,000"
+    }
+  ]
+}

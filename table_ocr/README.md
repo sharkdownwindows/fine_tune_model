@@ -14,17 +14,16 @@ Module nhận dạng chữ cho sáu trường `stt`, `ten_dich_vu`, `don_vi_tinh
 
 ## Chạy lại
 
-Chạy từ thư mục gốc repo với Python 3.12. Cấu hình và mã VietOCR được đặt trong `models/ocr/HEADER-CHECKPOINT-PRIMARY`. Hai lệnh đánh giá và fine-tune bên dưới dùng crop có sẵn trong repo và trọng số khởi tạo chính thức tải từ GitHub. Phần tích hợp bên dưới dùng thẳng `best.pth` trong repo.
+Chạy từ thư mục gốc repo với Python 3.12. Cấu hình và mã VietOCR được đặt trong `models/ocr/HEADER-CHECKPOINT-PRIMARY`. Hai lệnh đánh giá và fine-tune bên dưới dùng crop và trọng số khởi tạo chính thức có sẵn trong repo. Phần tích hợp bên dưới dùng thẳng `best.pth`.
 
 ```powershell
 python -m pip install -r table_ocr/requirements.txt
-New-Item -ItemType Directory -Force table_ocr/pretrained | Out-Null
-Invoke-WebRequest https://github.com/pbcquoc/vietocr/releases/download/v0.3.2/vgg-seq2seq.pth -OutFile table_ocr/pretrained/vgg-seq2seq.pth
 python -m table_ocr.experiment --output table_ocr/runs/official_eval --eval-only
 python -m table_ocr.experiment --output table_ocr/runs/official_to_table_repeat --device cpu --epochs 8 --batch-size 32 --torch-threads 6
+python -m table_ocr.experiment --weights models/ocr/HEADER-CHECKPOINT-PRIMARY/models/vietocr-pos/checkpoint.pth --origin pos --eval-only --device cpu --torch-threads 3 --output table_ocr/runs/pos_eval_repeat
 ```
 
-Để dựng lại crop bằng `python -m table_ocr.build_dataset --output table_ocr/dataset_rebuilt`, cần cây `data/processed` từ gói bàn giao gốc. Số liệu đối chiếu từ lần chạy checkpoint POS có trong [runs/pos_eval](runs/pos_eval). Để chạy lại phép đo POS, cần checkpoint POS tương ứng từ gói bàn giao gốc.
+Để dựng lại crop từ `data/processed`, chạy `python -m table_ocr.build_dataset --output table_ocr/dataset_rebuilt`. Số liệu đối chiếu từ lần chạy checkpoint POS có trong [runs/pos_eval](runs/pos_eval).
 
 VietOCR gốc dùng VGG19-BN + Seq2Seq, ảnh RGB cao 32 px, rộng 32–512 px và giải mã greedy. Bản phát hành chính thức dùng để đo baseline và khởi tạo huấn luyện. Checkpoint POS bàn giao là một mốc đối chiếu riêng, với provenance ghi nhận đã xem hóa đơn development và chưa có xác nhận độc lập. [VietOCR và định dạng huấn luyện](https://github.com/pbcquoc/vietocr) · [Nguồn checkpoint chính thức](https://github.com/pbcquoc/vietocr/releases/tag/v0.3.2)
 

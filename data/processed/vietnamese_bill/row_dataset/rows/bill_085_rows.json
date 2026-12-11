@@ -1,0 +1,225 @@
+{
+  "bill_id": "bill_085",
+  "image_size": {
+    "width": 637,
+    "height": 540
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "59a4219e243647e7b5a32568434a2dfa0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 85,
+  "ocr_run_id": "9048e5ac-84d7-4850-9f01-a5191808eff6",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        83,
+        57,
+        589,
+        111
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1/MEIACT200MG(CEFDITOREN200MG)",
+        "124.000",
+        "4 Vien",
+        "31.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MEIACT 200MG (CEFDITOREN 200MG)",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "31.000",
+        "thanh_tien": "124.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        78,
+        130,
+        591,
+        205
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "TERAVOX5OOMG(LEVOFLOXACIN",
+        "2/500MG",
+        "16.000",
+        "8.000",
+        "2 Vién"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "TERAVOX 500MG(LEVOFLOXACIN 500MG)",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.000",
+        "thanh_tien": "16.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        112,
+        220,
+        591,
+        303
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "R0DOGYL.(spiramycin750.000i.u,",
+        "metronidazole125m",
+        "176.000",
+        "11.000",
+        "16Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "RODOGYL.( spiramycin 750.000i.u, metronidazole 125m",
+        "so_luong": "16",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.000",
+        "thanh_tien": "176.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        80,
+        320,
+        594,
+        381
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "4/MEDROL4MG(METHYLPREDNISOLON)",
+        "5.200",
+        "1.300",
+        "4Vién"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MEDROL 4MG (METHYLPREDNISOLON)",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.300",
+        "thanh_tien": "5.200"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        76,
+        393,
+        597,
+        456
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "5/DEXIPHARM15MG(Dextromethorphan)",
+        "8.000",
+        "1.000",
+        "8Vien"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "DEXIPHARM 15MG(Dextromethorphan)",
+        "so_luong": "8",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.000",
+        "thanh_tien": "8.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        83,
+        467,
+        601,
+        530
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "6/SHINESOME40MG(ESOMEPRAZOL)",
+        "72.000",
+        "18.000",
+        "4Vien"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "SHINESOME 40MG (ESOMEPRAZOL)",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18.000",
+        "thanh_tien": "72.000"
+      }
+    }
+  ]
+}

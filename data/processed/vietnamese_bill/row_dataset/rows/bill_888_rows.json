@@ -1,0 +1,131 @@
+{
+  "bill_id": "bill_888",
+  "image_size": {
+    "width": 458,
+    "height": 385
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_10h58m30s218_7nemcf0a1cca37902a4431aa47ac50d1acf8a80_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 888,
+  "ocr_run_id": "372c47c4-cfa1-442b-8f92-1f4221e50a21",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        4,
+        44,
+        453,
+        137
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "METRONIDAZOL250MG DOMESCO2X10",
+        "HSDTren 6thang",
+        "700",
+        "28Vién",
+        "19,600"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "METRONIDAZOL 250MG DOMESCO 2X10",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "700",
+        "thanh_tien": "19,600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        0,
+        143,
+        451,
+        271
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "ALPHA-CHYMOTRYPSIN4200IU EUVIPHARM",
+        "2X10",
+        "HSDTrén 6 thang",
+        "1,400",
+        "14Vien",
+        "19,600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ALPHA-CHYMOTRYPSIN 4200IU EUVIPHARM 2X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,400",
+        "thanh_tien": "19,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        0,
+        283,
+        451,
+        375
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "TRANSAMIN500MG10X10",
+        "HSDTren 6thäng",
+        "6,050",
+        "24,200",
+        "4Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "TRANSAMIN 500MG 10X10",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,050",
+        "thanh_tien": "24,200"
+      }
+    }
+  ]
+}

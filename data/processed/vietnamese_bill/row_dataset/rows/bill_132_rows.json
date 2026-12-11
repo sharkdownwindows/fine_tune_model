@@ -1,0 +1,247 @@
+{
+  "bill_id": "bill_132",
+  "image_size": {
+    "width": 542,
+    "height": 614
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "79202e33acfc46b083e6a3a2fa23171d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 132,
+  "ocr_run_id": "bfc83a61-5cd6-4d20-bde9-346610bf4eff",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        7,
+        476,
+        82
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.IBAMENTIN",
+        "1000/62.5mig",
+        "Han dung04/08/2027",
+        "L6250575",
+        "446.404",
+        "28 Vien x",
+        "15.943"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "IBAMENTIN 1000/62.5mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.943",
+        "thanh_tien": "446.404"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        99,
+        474,
+        181
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2EMANERA20m0",
+        "Han dung30/06/2027",
+        "SXSP2474",
+        "161.476",
+        "5.767",
+        "OA",
+        "28Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "EMANERA 20mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.767",
+        "thanh_tien": "161.476"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        12,
+        201,
+        475,
+        277
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.MIMELIN100F.I.P",
+        "L6sX0072S",
+        "Handung02/10/2028",
+        "206.724",
+        "7.383",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MIMELIN 100F.I.P",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.383",
+        "thanh_tien": "206.724"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        15,
+        300,
+        473,
+        378
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "4ZEALARGY10mg",
+        "L.6sXET915E5013",
+        "Han ding14/09/2027",
+        "82.390",
+        "5.885",
+        "14Vinx"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ZEALARGY 10mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.885",
+        "thanh_tien": "82.390"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        14,
+        401,
+        474,
+        479
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "300mg",
+        "5.FOSMITIC",
+        "LsX030825",
+        "Han dung20/08/2028",
+        "94.160",
+        "94.160",
+        "1Lox"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "FOSMITIC 300mg",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "94.160",
+        "thanh_tien": "94.160"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        12,
+        499,
+        473,
+        583
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "6 NOZEYTIN F 60 lieu",
+        "Han dung25/09/2027",
+        "Lsx004/25",
+        "126.000",
+        "2Hpx",
+        "252.000"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "NOZEYTIN F 60 liều",
+        "so_luong": "2",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "126.000",
+        "thanh_tien": "252.000"
+      }
+    }
+  ]
+}

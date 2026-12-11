@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_488",
+  "sample_index": 488,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 488,
+  "source_image": "img_20251216_15h19m28s618_690sap5bc15482ba874d1085a327292a55af700_0.jpg",
+  "image_size": {
+    "width": 823,
+    "height": 489
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PAIN TAVIC 500mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.420",
+      "thanh_tien": "203.280"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BETASERC 24mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.379",
+      "thanh_tien": "357.224"
+    }
+  ]
+}

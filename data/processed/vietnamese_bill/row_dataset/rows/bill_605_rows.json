@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_605",
+  "image_size": {
+    "width": 928,
+    "height": 294
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_21h58m54s506_q4nym8c863629286294a61bf2602159c470b3e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 605,
+  "ocr_run_id": "8b0393f0-14a3-42b4-aba8-dccdea0a4280",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        90,
+        122,
+        918,
+        225
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "Kham Y hoc co truyen - NG",
+        "120.000",
+        "D.gia120.000",
+        "SL: 1",
+        "Dvt:Lan"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Y học cổ truyền - NG",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "120.000",
+        "thanh_tien": "120.000"
+      }
+    }
+  ]
+}

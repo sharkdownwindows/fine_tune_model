@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "bill_003-002-ten_dich_vu",
+    "transcript": "Sagamome - tuýp 20g",
+    "alignment": "proposal",
+    "crop": "crops/bill_003-002-ten_dich_vu.png",
+    "evidence_text": "Sagamome-tuyp 20g",
+    "block_ids": [
+      "p0_b000014"
+    ],
+    "polygon": [
+      [
+        105.000244140625,
+        220.99986267089844
+      ],
+      [
+        460.9996643066406,
+        215.9998321533203
+      ],
+      [
+        460.9996643066406,
+        246.0000457763672
+      ],
+      [
+        105.99988555908203,
+        251.00009155273438
+      ]
+    ]
+  },
+  {
+    "id": "bill_004-001-ten_dich_vu",
+    "transcript": "Bacterocin Oint - tuýp 5g",
+    "alignment": "proposal",
+    "crop": "crops/bill_004-001-ten_dich_vu.png",
+    "evidence_text": "Bacterocin Oint-tuyp5g",
+    "block_ids": [
+      "p0_b000009"
+    ],
+    "polygon": [
+      [
+        108.00032043457031,
+        74.99988555908203
+      ],
+      [
+        462.9998474121094,
+        72.9998779296875
+      ],
+      [
+        462.9998474121094,
+        101.00001525878906
+      ],
+      [
+        108.00032043457031,
+        103.0000228881836
+      ]
+    ]
+  },
+  {
+    "id": "bill_020-003-ten_dich_vu",
+    "transcript": "LIVOLIN-H 300MG",
+    "alignment": "proposal",
+    "crop": "crops/bill_020-003-ten_dich_vu.png",
+    "evidence_text": "3.LIVOLIN-H300MG",
+    "block_ids": [
+      "p0_b000012"
+    ],
+    "polygon": [
+      [
+        45.000003814697266,
+        263.00018310546875
+      ],
+      [
+        281.0000915527344,
+        263.00018310546875
+      ],
+      [
+        281.0000915527344,
+        285.00006103515625
+      ],
+      [
+        45.000003814697266,
+        285.00006103515625
+      ]
+    ]
+  },
+  {
+    "id": "bill_022-006-ten_dich_vu",
+    "transcript": "SERIMOLE NASAL SPRAY",
+    "alignment": "proposal",
+    "crop": "crops/bill_022-006-ten_dich_vu.png",
+    "evidence_text": "6.SERIMOLENASALSPRAY",
+    "block_ids": [
+      "p0_b000032"
+    ],
+    "polygon": [
+      [
+        26.999807357788086,
+        629.9996948242188
+      ],
+      [
+        410.99981689453125,
+        628.0001831054688
+      ],
+      [
+        410.99981689453125,
+        652.0001831054688
+      ],
+      [
+        26.999807357788086,
+        653.999755859375
+      ]
+    ]
+  },
+  {
+    "id": "bill_024-004-ten_dich_vu",
+    "transcript": "SILVERZINC 50MG",
+    "alignment": "proposal",
+    "crop": "crops/bill_024-004-ten_dich_vu.png",
+    "evidence_text": "4.SILVERZINC 50MG",
+    "block_ids": [
+      "p0_b000020"
+    ],
+    "polygon": [
+      [
+        41.000144958496094,
+        439.9998779296875
+      ],
+      [
+        310.0,
+        439.9998779296875
+      ],
+      [
+        310.0,
+        462.9998779296875
+      ],
+      [
+        41.000144958496094,
+        462.9998779296875
+      ]
+    ]
+  },
+  {
+    "id": "bill_026-001-ten_dich_vu",
+    "transcript": "ZINNAT TAB 250mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_026-001-ten_dich_vu.png",
+    "evidence_text": "ZINNAT TAB250mc",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        40.591888427734375,
+        77.00003051757812
+      ],
+      [
+        243.999755859375,
+        77.00003051757812
+      ],
+      [
+        243.999755859375,
+        96.99999237060547
+      ],
+      [
+        40.591888427734375,
+        96.99999237060547
+      ]
+    ]
+  },
+  {
+    "id": "bill_026-005-ten_dich_vu",
+    "transcript": "Sổ khám bệnh",
+    "alignment": "proposal",
+    "crop": "crops/bill_026-005-ten_dich_vu.png",
+    "evidence_text": "sokham benh",
+    "block_ids": [
+      "p0_b000018"
+    ],
+    "polygon": [
+      [
+        38.990501403808594,
+        212.7412872314453
+      ],
+      [
+        187.00009155273438,
+        210.99989318847656
+      ],
+      [
+        187.99981689453125,
+        233.99990844726562
+      ],
+      [
+        39.1197624206543,
+        235.74130249023438
+      ]
+    ]
+  },
+  {
+    "id": "bill_035-001-ten_dich_vu",
+    "transcript": "Calcium boston 10ml(Ca Vit Lysin- 1.1g+0.1g+0.5g)",
+    "alignment": "proposal",
+    "crop": "crops/bill_035-001-ten_dich_vu.png",
+    "evidence_text": "Calcium boston 10mlCa Vit Lysin-1.1g+0.1g+0.5gOng",
+    "block_ids": [
+      "p0_b000003"
+    ],
+    "polygon": [
+      [
+        36.53288650512695,
+        77.03324127197266
+      ],
+      [
+        783.0,
+        78.00016021728516
+      ],
+      [
+        783.0,
+        105.99993896484375
+      ],
+      [
+        36.53288650512695,
+        105.03302001953125
+      ]
+    ]
+  },
+  {
+    "id": "bill_037-003-ten_dich_vu",
+    "transcript": "ATMURCAT 4mg (GÓI)",
+    "alignment": "proposal",
+    "crop": "crops/bill_037-003-ten_dich_vu.png",
+    "evidence_text": "ATMURCAT4mgGOI)",
+    "block_ids": [
+      "p0_b000014"
+    ],
+    "polygon": [
+      [
+        40.57627487182617,
+        174.00009155273438
+      ],
+      [
+        266.0002136230469,
+        174.00009155273438
+      ],
+      [
+        266.0002136230469,
+        191.9999542236328
+      ],
+      [
+        40.57627487182617,
+        191.9999542236328
+      ]
+    ]
+  },
+  {
+    "id": "bill_039-002-ten_dich_vu",
+    "transcript": "New peg (Gói)",
+    "alignment": "proposal",
+    "crop": "crops/bill_039-002-ten_dich_vu.png",
+    "evidence_text": "New peg(G6i)",
+    "block_ids": [
+      "p0_b000012"
+    ],
+    "polygon": [
+      [
+        135.1237335205078,
+        258.99981689453125
+      ],
+      [
+        468.9994812011719,
+        258.99981689453125
+      ],
+      [
+        468.9994812011719,
+        307.0000305175781
+      ],
+      [
+        135.1237335205078,
+        307.0000305175781
+      ]
+    ]
+  },
+  {
+    "id": "bill_041-001-ten_dich_vu",
+    "transcript": "Refresh Tears 0,5%",
+    "alignment": "proposal",
+    "crop": "crops/bill_041-001-ten_dich_vu.png",
+    "evidence_text": "RefreshTears0.5%",
+    "block_ids": [
+      "p0_b000000"
+    ],
+    "polygon": [
+      [
+        94.13196563720703,
+        13.41861343383789
+      ],
+      [
+        374.99993896484375,
+        7.999935150146484
+      ],
+      [
+        375.99993896484375,
+        36.999996185302734
+      ],
+      [
+        95.132080078125,
+        41.51559066772461
+      ]
+    ]
+  },
+  {
+    "id": "bill_041-002-ten_dich_vu",
+    "transcript": "Mazzgin 470mg + 5mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_041-002-ten_dich_vu.png",
+    "evidence_text": "Mazgin470mg+5mg",
+    "block_ids": [
+      "p0_b000006"
+    ],
+    "polygon": [
+      [
+        93.09025573730469,
+        111.54788970947266
+      ],
+      [
+        425.9997253417969,
+        106.99990844726562
+      ],
+      [
+        426.999755859375,
+        141.00001525878906
+      ],
+      [
+        94.09027099609375,
+        145.54798889160156
+      ]
+    ]
+  },
+  {
+    "id": "bill_047-004-ten_dich_vu",
+    "transcript": "ALLERPHAST 180MG MEBIPHAR 1X10",
+    "alignment": "proposal",
+    "crop": "crops/bill_047-004-ten_dich_vu.png",
+    "evidence_text": "ALLERPHAST18OMGMEBIPHAR1X10",
+    "block_ids": [
+      "p0_b000022"
+    ],
+    "polygon": [
+      [
+        9.000075340270996,
+        402.0000305175781
+      ],
+      [
+        373.9999694824219,
+        390.000244140625
+      ],
+      [
+        373.9999694824219,
+        409.9998779296875
+      ],
+      [
+        9.000075340270996,
+        422.00030517578125
+      ]
+    ]
+  },
+  {
+    "id": "bill_049-001-ten_dich_vu",
+    "transcript": "Tamvelier 0,5%",
+    "alignment": "proposal",
+    "crop": "crops/bill_049-001-ten_dich_vu.png",
+    "evidence_text": "Tamvelier 0,s%",
+    "block_ids": [
+      "p0_b000000"
+    ],
+    "polygon": [
+      [
+        57.10710525512695,
+        13.000036239624023
+      ],
+      [
+        316.9997863769531,
+        13.000036239624023
+      ],
+      [
+        316.9997863769531,
+        39.00010681152344
+      ],
+      [
+        57.10710525512695,
+        39.00010681152344
+      ]
+    ]
+  },
+  {
+    "id": "bill_053-002-ten_dich_vu",
+    "transcript": "Emzine tablets 20mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_053-002-ten_dich_vu.png",
+    "evidence_text": "Emzine,tablets 20ng",
+    "block_ids": [
+      "p0_b000017"
+    ],
+    "polygon": [
+      [
+        120.00027465820312,
+        201.00013732910156
+      ],
+      [
+        457.9998474121094,
+        202.9998779296875
+      ],
+      [
+        457.9998474121094,
+        235.00009155273438
+      ],
+      [
+        120.00027465820312,
+        232.9999237060547
+      ]
+    ]
+  },
+  {
+    "id": "bill_053-003-ten_dich_vu",
+    "transcript": "Coderimo 0,1% Lotion - chai 30ml",
+    "alignment": "proposal",
+    "crop": "crops/bill_053-003-ten_dich_vu.png",
+    "evidence_text": "Codeimo0.1%Lotion-chai30ml",
+    "block_ids": [
+      "p0_b000023"
+    ],
+    "polygon": [
+      [
+        115.00032806396484,
+        315.0002136230469
+      ],
+      [
+        671.9999389648438,
+        309.9999694824219
+      ],
+      [
+        671.9999389648438,
+        340.9999084472656
+      ],
+      [
+        116.00031280517578,
+        346.0001220703125
+      ]
+    ]
+  },
+  {
+    "id": "bill_054-003-ten_dich_vu",
+    "transcript": "Agi-Vita C 500mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_054-003-ten_dich_vu.png",
+    "evidence_text": ".Agi-Vita C500mg",
+    "block_ids": [
+      "p0_b000021"
+    ],
+    "polygon": [
+      [
+        13.999759674072266,
+        277.00030517578125
+      ],
+      [
+        228.99989318847656,
+        273.0002136230469
+      ],
+      [
+        228.99989318847656,
+        296.0001220703125
+      ],
+      [
+        13.999759674072266,
+        301.0000305175781
+      ]
+    ]
+  },
+  {
+    "id": "bill_054-007-ten_dich_vu",
+    "transcript": "Mecefix - B.E 250mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_054-007-ten_dich_vu.png",
+    "evidence_text": "5.Mecefix-B.E250mg",
+    "block_ids": [
+      "p0_b000058"
+    ],
+    "polygon": [
+      [
+        14.999890327453613,
+        614.0003051757812
+      ],
+      [
+        262.00006103515625,
+        616.999755859375
+      ],
+      [
+        260.99993896484375,
+        645.0003662109375
+      ],
+      [
+        14.999890327453613,
+        642.0001220703125
+      ]
+    ]
+  },
+  {
+    "id": "bill_054-008-ten_dich_vu",
+    "transcript": "Usaralphar 4200 UI",
+    "alignment": "proposal",
+    "crop": "crops/bill_054-008-ten_dich_vu.png",
+    "evidence_text": "Usaralphar4200Ul",
+    "block_ids": [
+      "p0_b000067"
+    ],
+    "polygon": [
+      [
+        41.09681701660156,
+        704.0003051757812
+      ],
+      [
+        255.9998016357422,
+        704.0003051757812
+      ],
+      [
+        255.9998016357422,
+        728.0
+      ],
+      [
+        41.09681701660156,
+        728.0
+      ]
+    ]
+  },
+  {
+    "id": "bill_060-001-ten_dich_vu",
+    "transcript": "ROSEPIRE 3/0.02mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_060-001-ten_dich_vu.png",
+    "evidence_text": "1 ROSEPIRE3/0.02mg",
+    "block_ids": [
+      "p0_b000000"
+    ],
+    "polygon": [
+      [
+        31.999759674072266,
+        11.000189781188965
+      ],
+      [
+        411.9998474121094,
+        15.000120162963867
+      ],
+      [
+        411.9998474121094,
+        48.999778747558594
+      ],
+      [
+        31.999759674072266,
+        44.99985122680664
+      ]
+    ]
+  },
+  {
+    "id": "bill_064-002-ten_dich_vu",
+    "transcript": "Baci-Subti (Gói)",
+    "alignment": "proposal",
+    "crop": "crops/bill_064-002-ten_dich_vu.png",
+    "evidence_text": "Baci-SubtiGoi",
+    "block_ids": [
+      "p0_b000011"
+    ],
+    "polygon": [
+      [
+        76.60279846191406,
+        221.99981689453125
+      ],
+      [
+        397.0002746582031,
+        221.99981689453125
+      ],
+      [
+        397.0002746582031,
+        258.9998779296875
+      ],
+      [
+        76.60279846191406,
+        258.9998779296875
+      ]
+    ]
+  },
+  {
+    "id": "bill_068-002-ten_dich_vu",
+    "transcript": "GLYXAMBI 25MG/5MG BOEHRINGER 3X10",
+    "alignment": "proposal",
+    "crop": "crops/bill_068-002-ten_dich_vu.png",
+    "evidence_text": "GLYXAMBI25MG/5MGB0EHRINGER3X10",
+    "block_ids": [
+      "p0_b000010"
+    ],
+    "polygon": [
+      [
+        14.000144958496094,
+        171.00010681152344
+      ],
+      [
+        397.00006103515625,
+        168.0001220703125
+      ],
+      [
+        397.00006103515625,
+        188.9999542236328
+      ],
+      [
+        14.000144958496094,
+        191.0000457763672
+      ]
+    ]
+  },
+  {
+    "id": "bill_080-001-ten_dich_vu",
+    "transcript": "Khám Bệnh",
+    "alignment": "proposal",
+    "crop": "crops/bill_080-001-ten_dich_vu.png",
+    "evidence_text": "Khäm Benh",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        130.6219940185547,
+        53.00004577636719
+      ],
+      [
+        329.99951171875,
+        53.00004577636719
+      ],
+      [
+        329.99951171875,
+        85.00003051757812
+      ],
+      [
+        130.6219940185547,
+        85.00003051757812
+      ]
+    ]
+  },
+  {
+    "id": "bill_082-001-ten_dich_vu",
+    "transcript": "Chườm ngải - T7",
+    "alignment": "proposal",
+    "crop": "crops/bill_082-001-ten_dich_vu.png",
+    "evidence_text": "Chuomngai-T7",
+    "block_ids": [
+      "p0_b000006"
+    ],
+    "polygon": [
+      [
+        91.00017547607422,
+        145.99972534179688
+      ],
+      [
+        379.99981689453125,
+        138.00022888183594
+      ],
+      [
+        380.9998779296875,
+        170.99974060058594
+      ],
+      [
+        92.00023651123047,
+        178.99981689453125
+      ]
+    ]
+  },
+  {
+    "id": "bill_082-002-ten_dich_vu",
+    "transcript": "Cấy chỉ JBP V-line - T7",
+    "alignment": "proposal",
+    "crop": "crops/bill_082-002-ten_dich_vu.png",
+    "evidence_text": "Cay chiJBPV-line-T7",
+    "block_ids": [
+      "p0_b000009"
+    ],
+    "polygon": [
+      [
+        92.00023651123047,
+        289.9998779296875
+      ],
+      [
+        491.0003356933594,
+        281.9997863769531
+      ],
+      [
+        492.0003967285156,
+        314.9998779296875
+      ],
+      [
+        93.00030517578125,
+        322.99993896484375
+      ]
+    ]
+  },
+  {
+    "id": "bill_083-003-ten_dich_vu",
+    "transcript": "Althax 120mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_083-003-ten_dich_vu.png",
+    "evidence_text": "Aithax120mg",
+    "block_ids": [
+      "p0_b000021"
+    ],
+    "polygon": [
+      [
+        69.00022888183594,
+        250.00010681152344
+      ],
+      [
+        266.99981689453125,
+        251.99993896484375
+      ],
+      [
+        265.9999694824219,
+        283.000244140625
+      ],
+      [
+        69.00022888183594,
+        280.9998779296875
+      ]
+    ]
+  },
+  {
+    "id": "bill_083-004-ten_dich_vu",
+    "transcript": "Neutasol - tuýp 30g",
+    "alignment": "proposal",
+    "crop": "crops/bill_083-004-ten_dich_vu.png",
+    "evidence_text": "Neutasol-tuyp30g",
+    "block_ids": [
+      "p0_b000027"
+    ],
+    "polygon": [
+      [
+        70.99993896484375,
+        347.9997863769531
+      ],
+      [
+        347.0002746582031,
+        347.9997863769531
+      ],
+      [
+        347.0002746582031,
+        377.9999084472656
+      ],
+      [
+        70.99993896484375,
+        377.9999084472656
+      ]
+    ]
+  },
+  {
+    "id": "bill_090-001-ten_dich_vu",
+    "transcript": "Nội hô hấp",
+    "alignment": "proposal",
+    "crop": "crops/bill_090-001-ten_dich_vu.png",
+    "evidence_text": "Moi ho hap",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        80.0001220703125,
+        61.99992370605469
+      ],
+      [
+        229.99977111816406,
+        68.00008392333984
+      ],
+      [
+        228.00021362304688,
+        101.99996948242188
+      ],
+      [
+        77.99962615966797,
+        96.0001220703125
+      ]
+    ]
+  },
+  {
+    "id": "bill_095-001-ten_dich_vu",
+    "transcript": "MESECA ADVANCED MERAPLION 60 LIỀU",
+    "alignment": "proposal",
+    "crop": "crops/bill_095-001-ten_dich_vu.png",
+    "evidence_text": "MESECAADVANCED MERAPLION6OLIEU",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        12.000227928161621,
+        47.00031280517578
+      ],
+      [
+        494.0002746582031,
+        48.99995803833008
+      ],
+      [
+        492.9997253417969,
+        76.00017547607422
+      ],
+      [
+        12.000227928161621,
+        73.99961853027344
+      ]
+    ]
+  },
+  {
+    "id": "bill_095-003-ten_dich_vu",
+    "transcript": "SCOLANZO 30MG LABORATORIOS LICONSA 2X7",
+    "alignment": "proposal",
+    "crop": "crops/bill_095-003-ten_dich_vu.png",
+    "evidence_text": "SCOLANZO 3OMG LABORATORIOS LICONSA",
+    "block_ids": [
+      "p0_b000016"
+    ],
+    "polygon": [
+      [
+        8.999748229980469,
+        326.00042724609375
+      ],
+      [
+        522.0000610351562,
+        328.0000915527344
+      ],
+      [
+        522.0000610351562,
+        355.9996643066406
+      ],
+      [
+        8.999748229980469,
+        354.0000305175781
+      ]
+    ]
+  },
+  {
+    "id": "bill_095-004-ten_dich_vu",
+    "transcript": "DAFLON 500MG SERVIER 4X15",
+    "alignment": "proposal",
+    "crop": "crops/bill_095-004-ten_dich_vu.png",
+    "evidence_text": "DAFLON500MGSERVER4X15",
+    "block_ids": [
+      "p0_b000023"
+    ],
+    "polygon": [
+      [
+        9.999719619750977,
+        492.0001220703125
+      ],
+      [
+        364.99993896484375,
+        495.00006103515625
+      ],
+      [
+        364.99993896484375,
+        519.0003662109375
+      ],
+      [
+        9.999719619750977,
+        515.0001220703125
+      ]
+    ]
+  },
+  {
+    "id": "bill_095-006-ten_dich_vu",
+    "transcript": "ANTIBIO PRO BAYER 20 GÓI X 1G",
+    "alignment": "proposal",
+    "crop": "crops/bill_095-006-ten_dich_vu.png",
+    "evidence_text": "ANTIBIO PROBAYER20GOIX1G",
+    "block_ids": [
+      "p0_b000035"
+    ],
+    "polygon": [
+      [
+        11.000255584716797,
+        765.999755859375
+      ],
+      [
+        391.9997253417969,
+        768.0003051757812
+      ],
+      [
+        391.9997253417969,
+        791.9996948242188
+      ],
+      [
+        11.000255584716797,
+        790.0000610351562
+      ]
+    ]
+  },
+  {
+    "id": "bill_098-001-ten_dich_vu",
+    "transcript": "Fuxicure-400 400mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_098-001-ten_dich_vu.png",
+    "evidence_text": "Fuocure-400400mg",
+    "block_ids": [
+      "p0_b000008"
+    ],
+    "polygon": [
+      [
+        193.0003204345703,
+        142.99993896484375
+      ],
+      [
+        413.9998779296875,
+        149.00021362304688
+      ],
+      [
+        413.9998779296875,
+        173.00003051757812
+      ],
+      [
+        193.0003204345703,
+        168.00001525878906
+      ]
+    ]
+  },
+  {
+    "id": "bill_107-005-ten_dich_vu",
+    "transcript": "Sổ khám bệnh",
+    "alignment": "proposal",
+    "crop": "crops/bill_107-005-ten_dich_vu.png",
+    "evidence_text": "so kham benh",
+    "block_ids": [
+      "p0_b000018"
+    ],
+    "polygon": [
+      [
+        39.81340026855469,
+        210.7315216064453
+      ],
+      [
+        187.00009155273438,
+        209.00001525878906
+      ],
+      [
+        187.99981689453125,
+        232.00003051757812
+      ],
+      [
+        39.95254898071289,
+        234.597412109375
+      ]
+    ]
+  },
+  {
+    "id": "bill_108-001-ten_dich_vu",
+    "transcript": "Khám tại khoa - 211",
+    "alignment": "proposal",
+    "crop": "crops/bill_108-001-ten_dich_vu.png",
+    "evidence_text": "Khamtaikhoa-211",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        48.00034713745117,
+        72.99996948242188
+      ],
+      [
+        308.99981689453125,
+        72.99996948242188
+      ],
+      [
+        308.99981689453125,
+        98.0000991821289
+      ],
+      [
+        48.00034713745117,
+        98.0000991821289
+      ]
+    ]
+  },
+  {
+    "id": "bill_120-004-ten_dich_vu",
+    "transcript": "Asbesone - tuýp 30g",
+    "alignment": "proposal",
+    "crop": "crops/bill_120-004-ten_dich_vu.png",
+    "evidence_text": "Asbesone-tuyp30g",
+    "block_ids": [
+      "p0_b000027"
+    ],
+    "polygon": [
+      [
+        107.00003814697266,
+        359.00030517578125
+      ],
+      [
+        379.9997253417969,
+        361.0002136230469
+      ],
+      [
+        379.9997253417969,
+        388.0000915527344
+      ],
+      [
+        107.00003814697266,
+        386.0001525878906
+      ]
+    ]
+  },
+  {
+    "id": "bill_125-001-ten_dich_vu",
+    "transcript": "TELFOR TAB F.C 120MG HOP 20",
+    "alignment": "proposal",
+    "crop": "crops/bill_125-001-ten_dich_vu.png",
+    "evidence_text": "ELF0R TAB F.C120MG HOP 20",
+    "block_ids": [
+      "p0_b000005"
+    ],
+    "polygon": [
+      [
+        13.529694557189941,
+        60.05906295776367
+      ],
+      [
+        360.9997863769531,
+        62.00002670288086
+      ],
+      [
+        360.9997863769531,
+        86.0000228881836
+      ],
+      [
+        13.529694557189941,
+        84.05905151367188
+      ]
+    ]
+  },
+  {
+    "id": "bill_125-005-ten_dich_vu",
+    "transcript": "AUGMENTIN BD TAB 625MG",
+    "alignment": "proposal",
+    "crop": "crops/bill_125-005-ten_dich_vu.png",
+    "evidence_text": "AUGMENTIN BD TAB 6ZSMG",
+    "block_ids": [
+      "p0_b000025"
+    ],
+    "polygon": [
+      [
+        5.99991512298584,
+        416.00006103515625
+      ],
+      [
+        295.0000305175781,
+        413.999755859375
+      ],
+      [
+        296.0001525878906,
+        437.999755859375
+      ],
+      [
+        5.99991512298584,
+        440.00006103515625
+      ]
+    ]
+  },
+  {
+    "id": "bill_130-003-ten_dich_vu",
+    "transcript": "HYVALOR PLUS 5/80mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_130-003-ten_dich_vu.png",
+    "evidence_text": "3HYVALOR PLUS5/80mg",
+    "block_ids": [
+      "p0_b000013"
+    ],
+    "polygon": [
+      [
+        7.9999589920043945,
+        251.00025939941406
+      ],
+      [
+        291.0001220703125,
+        246.9999542236328
+      ],
+      [
+        291.0001220703125,
+        273.99981689453125
+      ],
+      [
+        7.9999589920043945,
+        279.0002136230469
+      ]
+    ]
+  },
+  {
+    "id": "bill_132-002-ten_dich_vu",
+    "transcript": "EMANERA 20mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_132-002-ten_dich_vu.png",
+    "evidence_text": "EMANERA20m0",
+    "block_ids": [
+      "p0_b000007"
+    ],
+    "polygon": [
+      [
+        36.094764709472656,
+        99.28471374511719
+      ],
+      [
+        266.00006103515625,
+        102.00013732910156
+      ],
+      [
+        266.00006103515625,
+        129.0001678466797
+      ],
+      [
+        36.094764709472656,
+        126.28475189208984
+      ]
+    ]
+  },
+  {
+    "id": "bill_132-003-ten_dich_vu",
+    "transcript": "MIMELIN 100F.I.P",
+    "alignment": "proposal",
+    "crop": "crops/bill_132-003-ten_dich_vu.png",
+    "evidence_text": "3.MIMELIN100F.I.P",
+    "block_ids": [
+      "p0_b000014"
+    ],
+    "polygon": [
+      [
+        12.999870300292969,
+        204.00027465820312
+      ],
+      [
+        257.0001525878906,
+        201.99986267089844
+      ],
+      [
+        257.0001525878906,
+        222.0002899169922
+      ],
+      [
+        12.999870300292969,
+        224.00009155273438
+      ]
+    ]
+  },
+  {
+    "id": "bill_132-006-ten_dich_vu",
+    "transcript": "NOZEYTIN F 60 liều",
+    "alignment": "proposal",
+    "crop": "crops/bill_132-006-ten_dich_vu.png",
+    "evidence_text": "NOZEYTIN F 60 lieu",
+    "block_ids": [
+      "p0_b000033"
+    ],
+    "polygon": [
+      [
+        35.583797454833984,
+        502.6640625
+      ],
+      [
+        281.9998779296875,
+        499.000244140625
+      ],
+      [
+        281.9998779296875,
+        520.0003051757812
+      ],
+      [
+        35.583797454833984,
+        523.6641235351562
+      ]
+    ]
+  }
+]

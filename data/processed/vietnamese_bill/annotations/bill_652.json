@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_652",
+  "sample_index": 652,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 652,
+  "source_image": "img_20251220_19h42m54s200_jiluuveac6a431353b456186bf51edb84146750_0.jpg",
+  "image_size": {
+    "width": 989,
+    "height": 279
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zyrtec Sol 1mg/ml 60ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "72,000",
+      "thanh_tien": "72,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Alphachymotrypsin Choay",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,000",
+      "thanh_tien": "30,000"
+    }
+  ]
+}

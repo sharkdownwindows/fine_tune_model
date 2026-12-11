@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_754",
+  "sample_index": 754,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 754,
+  "source_image": "img_20251223_16h37m29s290_gmlxqx51acc8acb5564ab98e501568271c0bc40_0.jpg",
+  "image_size": {
+    "width": 1003,
+    "height": 632
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ksdb CRAVIT 500mg (Levofloxacin) H/5 (1055743-INTC00349)",
+      "so_luong": "11",
+      "don_vi_tinh": "Viên",
+      "don_gia": "62,600",
+      "thanh_tien": "688,600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TELFAST HD 180mg (Fexofenadin hydroclorid) H/30 (1054950-INTC01103)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11,250",
+      "thanh_tien": "78,750"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1055730-INTC00384)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,750",
+      "thanh_tien": "14,250"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zentason (Mometasone furoate monohydrate) 120 liều xịt H/1 (1054559-INTC01753)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "220,000",
+      "thanh_tien": "220,000"
+    }
+  ]
+}

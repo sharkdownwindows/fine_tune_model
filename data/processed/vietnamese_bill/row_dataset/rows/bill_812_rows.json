@@ -1,0 +1,204 @@
+{
+  "bill_id": "bill_812",
+  "image_size": {
+    "width": 684,
+    "height": 502
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_15h36m24s190_a8eevifbaaabe8c7424ddbafb39d059e6adbc00_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 812,
+  "ocr_run_id": "42d1ec57-cb33-4411-9978-c8cfde2ff26f",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        55,
+        107,
+        648,
+        165
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1",
+        "500.000",
+        "1. [CLC]Kham dich",
+        "500.000",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        50,
+        171,
+        646,
+        256
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "2.DesTACURE",
+        "66.854",
+        "66.854",
+        "1",
+        "2,5MG/5ML",
+        "CHAI60ML"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "66.854",
+        "thanh_tien": "66.854"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        48,
+        264,
+        645,
+        325
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "3.Efferalgan 150MG",
+        "6",
+        "16.848",
+        "2.808",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Efferalgan 150MG (GÓI)",
+        "so_luong": "6",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "2.808",
+        "thanh_tien": "16.848"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        49,
+        333,
+        645,
+        389
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "4.Prospan Ccugh",
+        "1",
+        "72.760",
+        "Syrupchai 8Sml)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        50,
+        396,
+        646,
+        488
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "159.430",
+        "2",
+        "5.Quincef",
+        "79.715",
+        "125mg/5mlChai",
+        "50m!)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Quincef 125mg/5ml (Chai 50ml)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "79.715",
+        "thanh_tien": "159.430"
+      }
+    }
+  ]
+}

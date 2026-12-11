@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_785",
+  "sample_index": 785,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 785,
+  "source_image": "img_20251224_11h13m05s990_ewtkmg0dc59f6046c9498ba2644ed5287b71c10_0.jpg",
+  "image_size": {
+    "width": 1069,
+    "height": 219
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Bio Sprenatal (TPCN) (0328 - 27C325)",
+      "so_luong": "30",
+      "don_vi_tinh": "viên",
+      "don_gia": "12.958",
+      "thanh_tien": "388.740"
+    }
+  ]
+}

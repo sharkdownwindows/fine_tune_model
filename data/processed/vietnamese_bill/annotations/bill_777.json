@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_777",
+  "sample_index": 777,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 777,
+  "source_image": "img_20251224_09h09m03s462_x5f0s030782e603bb54e9caa046c89686c88dc0_0.jpg",
+  "image_size": {
+    "width": 608,
+    "height": 517
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PHLEBODIA 600mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.293",
+      "thanh_tien": "408.408"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GIKORCEN 120mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.420",
+      "thanh_tien": "359.520"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "VENOSAN Retard 50mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.918",
+      "thanh_tien": "443.408"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ASAKOYA 100mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.840",
+      "thanh_tien": "719.040"
+    }
+  ]
+}

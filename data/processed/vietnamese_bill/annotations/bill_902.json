@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_902",
+  "sample_index": 902,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 902,
+  "source_image": "img_20251226_16h47m23s257_dr2pmjc2c4fa24ea1946d4882d93eb46c24bf00_0.jpg",
+  "image_size": {
+    "width": 922,
+    "height": 581
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "AUGMENTIN 1g H/14 (Amoxicillin / Clavulanate) (1054703-INTC00629)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24,200",
+      "thanh_tien": "338,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Zentason (Mometasone furoate monohydrate) 120 liều xịt H/1 (1054559-INTC01753)",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "220,000",
+      "thanh_tien": "440,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BISOLVON 8mg (Bromhexin) H/30 (1054347-01209)",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,400",
+      "thanh_tien": "50,400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1054644-INTC00384)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,750",
+      "thanh_tien": "14,250"
+    }
+  ]
+}

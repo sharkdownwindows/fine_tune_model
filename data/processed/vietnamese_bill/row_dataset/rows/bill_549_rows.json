@@ -1,0 +1,136 @@
+{
+  "bill_id": "bill_549",
+  "image_size": {
+    "width": 1267,
+    "height": 500
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_19h53m22s770_5yz55y52422137e71b403fae57158e9d5ef9650_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 549,
+  "ocr_run_id": "c5a691c8-3343-4e1f-991e-1bcb99316e8d",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        57,
+        90,
+        1193,
+        214
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000006",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "1",
+        "12.000",
+        "28",
+        "336.000",
+        "Exforge Uong,vien",
+        "5mg+80mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Exforge Uống, viên 5mg + 80mg",
+        "so_luong": "28",
+        "don_vi_tinh": "viên",
+        "don_gia": "12.000",
+        "thanh_tien": "336.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        51,
+        224,
+        1193,
+        346
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "2",
+        "8.000",
+        "28",
+        "Lipanthyl200M",
+        "224.000",
+        "200mg$"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Lipanthyl 200M 200mg$",
+        "so_luong": "28",
+        "don_vi_tinh": "",
+        "don_gia": "8.000",
+        "thanh_tien": "224.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        41,
+        355,
+        1181,
+        484
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "3",
+        "3.000",
+        "Diamicron MR",
+        "28",
+        "84.000",
+        "30mg@"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Diamicron MR 30mg@",
+        "so_luong": "28",
+        "don_vi_tinh": "",
+        "don_gia": "3.000",
+        "thanh_tien": "84.000"
+      }
+    }
+  ]
+}

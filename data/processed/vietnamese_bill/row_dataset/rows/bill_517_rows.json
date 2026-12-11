@@ -1,0 +1,223 @@
+{
+  "bill_id": "bill_517",
+  "image_size": {
+    "width": 593,
+    "height": 577
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_01h14m03s402_iu8b7j139e0c263134426b82d524b87580d2210_1.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 517,
+  "ocr_run_id": "c95031d9-e18a-4f7a-b0c2-fe7159ef2523",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        48,
+        455,
+        140
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "9Ong43.639",
+        "lzensalbunebules",
+        "2,5mg/2,5ml",
+        "HD:0/11/2028S16Q41125"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "zensalbu nebules 2,5mg/2,5ml",
+        "so_luong": "9",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "43.659"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        35,
+        144,
+        456,
+        236
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "3Gi13.530",
+        "2SiroHedera GOl",
+        "5ml0,035g/5ml",
+        "HD:20/06/2027S18100624"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "13.530"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        43,
+        243,
+        441,
+        306
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "6Vien6.558",
+        "3Berztin DT5mg",
+        "HD20/08/2028S18010825"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Berztin DT 5 mg",
+        "so_luong": "6",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "6.558"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        44,
+        314,
+        456,
+        430
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "6Vien 4173o",
+        "4Normagut",
+        "2.5x109te",
+        "bao/250mg",
+        "HD:28/07/227S61532030"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+        "so_luong": "6",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "41.730"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        46,
+        439,
+        558,
+        500
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "2G6",
+        "25.616",
+        "5Elumast4mg",
+        "40",
+        "HD:30/042027S616:Z009"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Elumast 4 mg",
+        "so_luong": "2",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "25.616"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        49,
+        510,
+        470,
+        570
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "28Goi",
+        "6Elumast4mg",
+        "358.624",
+        "HD30/04/2027S616Z009"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Elumast 4 mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "358.624"
+      }
+    }
+  ]
+}

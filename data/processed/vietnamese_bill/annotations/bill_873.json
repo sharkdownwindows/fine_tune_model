@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_873",
+  "sample_index": 873,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 873,
+  "source_image": "img_20251225_21h56m51s383_h2whr03cb6467c42f44e84bdc213c45a9d998f0_0.jpg",
+  "image_size": {
+    "width": 681,
+    "height": 387
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Định lượng FT4 [Free Thyroxine] [Máu]",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "125,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng TSH [Thyroid Stimulating hormone] [Máu]",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "125,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Siêu âm Doppler màu mạch máu [vùng cổ bao gồm tuyến giáp, hạch cổ, ...]",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "350,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi [bằng máy đếm laser]",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "93,000"
+    }
+  ]
+}

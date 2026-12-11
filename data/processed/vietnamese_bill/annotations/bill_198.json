@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_198",
+  "sample_index": 198,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 198,
+  "source_image": "b5012f70cb1d42d496ba2b4145d3847f0_0.jpg",
+  "image_size": {
+    "width": 689,
+    "height": 395
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CDHA",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "249.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Công khám",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "450.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nhóm khác",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Thủ Thuật",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "180.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Thuốc",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "291.361"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Xét nghiệm",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "571.600"
+    }
+  ]
+}

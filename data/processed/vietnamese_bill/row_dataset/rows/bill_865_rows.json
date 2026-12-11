@@ -1,0 +1,134 @@
+{
+  "bill_id": "bill_865",
+  "image_size": {
+    "width": 906,
+    "height": 408
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_19h43m01s278_sj2hxg098323f814d54256ab7a4eec8b4de96b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 865,
+  "ocr_run_id": "08929f52-13f7-403b-b4d2-06aabb430c32",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        38,
+        47,
+        667,
+        142
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.8571,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "Chai 16.906",
+        "1",
+        "lDizzoairX1Eml",
+        "20mg/0,3ml",
+        "S616:0110.4",
+        "HID22/1Q/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Dizzo airX 15 ml 20 mg/0,3 ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "",
+        "thanh_tien": "16.906"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        37,
+        156,
+        666,
+        250
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Vi@83.460",
+        "2YSPBiotase",
+        "15",
+        "30/5/10mg",
+        "HD01/05/2028",
+        "S616BTEJE0O4"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "YSPBiotase 30/5/10 mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "83.460"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        34,
+        265,
+        670,
+        398
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "10Vin69.550",
+        "3Normagut",
+        "2,5x109té",
+        "bao/250mg",
+        "HD20/08/2027",
+        "S616532060"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "69.550"
+      }
+    }
+  ]
+}

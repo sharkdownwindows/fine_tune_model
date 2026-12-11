@@ -1,0 +1,135 @@
+{
+  "bill_id": "bill_571",
+  "image_size": {
+    "width": 524,
+    "height": 417
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_09h55m08s140_6yztg08af323609ce749679801facc0f5fa41a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 571,
+  "ocr_run_id": "282f8c90-b4ae-4239-b39b-e86736b04e45",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        14,
+        44,
+        512,
+        160
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.92,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "TATANOL500PYMEPHARC01DX10",
+        "HSDTren6thang",
+        "SanxuattalViet Nam",
+        "500",
+        "6,000",
+        "12Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TATANOL 500 PYMEPHARCO 10X10",
+        "so_luong": "12",
+        "don_vi_tinh": "Viên",
+        "don_gia": "500",
+        "thanh_tien": "6,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        14,
+        167,
+        512,
+        283
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "ZYX5MGBIOFARM4X7",
+        "HSDTren 6thang",
+        "Sän xuat talBa Lan",
+        "1Vi",
+        "52,500",
+        "52,500"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ZYX 5MG BIOFARM 4X7",
+        "so_luong": "1",
+        "don_vi_tinh": "Vỉ",
+        "don_gia": "52,500",
+        "thanh_tien": "52,500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        14,
+        291,
+        512,
+        407
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "CEFIXIM 200MGC0PHAVINA2X10",
+        "HSDTren6thang",
+        "San xuattaiViet Nam",
+        "14Vien",
+        "3,500",
+        "49,000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "CEFIXIM 200MG COPHAVINA 2X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,500",
+        "thanh_tien": "49,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_709",
+  "sample_index": 709,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 709,
+  "source_image": "img_20251222_13h22m08s939_szsttm0d2901c9ca0548d88fd365b8b3045fe80_0.jpg",
+  "image_size": {
+    "width": 609,
+    "height": 297
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MOBIC 7.5MG BOEHRINGER 2X10",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11,100",
+      "thanh_tien": "33,300"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MYONAL 50MG EISAI 3X10",
+      "so_luong": "9",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,030",
+      "thanh_tien": "45,270"
+    }
+  ]
+}

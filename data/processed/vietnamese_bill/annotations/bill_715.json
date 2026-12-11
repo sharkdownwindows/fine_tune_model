@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_715",
+  "sample_index": 715,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 715,
+  "source_image": "img_20251222_17h04m52s872_te03mea617c83dc26b4482bd077d76e4f05b250_0.jpg",
+  "image_size": {
+    "width": 631,
+    "height": 475
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16MG",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "12.117"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "94.160"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sagamome - tuýp 20g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "56.710",
+      "thanh_tien": "56.710"
+    }
+  ]
+}

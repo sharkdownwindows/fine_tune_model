@@ -1,0 +1,280 @@
+{
+  "bill_id": "bill_829",
+  "image_size": {
+    "width": 596,
+    "height": 572
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_09h35m05s389_ajsk983b1ba1c0b5974452ad97bc4d920fb6ac0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 829,
+  "ocr_run_id": "680828b0-7caf-4b79-b49a-2f78b0379c98",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        41,
+        86,
+        558,
+        144
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1.[CLC]Kham dich",
+        "1",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        41,
+        143,
+        558,
+        202
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "102.800",
+        "102.800",
+        "2.Dinh lugng CRPC",
+        "-Reactive Protein"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Định lượng CRP (C-Reactive Protein)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "102.800",
+        "thanh_tien": "102.800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        42,
+        198,
+        558,
+        306
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "36.400",
+        "86.400",
+        "3. Tong phan tich te",
+        "1",
+        "bao maungoai vi",
+        "bang may dem",
+        "laser,"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "86.400",
+        "thanh_tien": "86.400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        39,
+        305,
+        557,
+        362
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "216.594",
+        "108.297",
+        "4.Kiacid 125MG/5ML",
+        "2",
+        "LQ60ML"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Klacid 125MG/5ML (LỌ 60ML)",
+        "so_luong": "2",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "108.297",
+        "thanh_tien": "216.594"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        44,
+        358,
+        557,
+        418
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "56.175",
+        "Nutrohadi-F",
+        "8.025",
+        "7",
+        "5.",
+        "Ong 10ml"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Nutrohadi-F (Ống 10ml)",
+        "so_luong": "7",
+        "don_vi_tinh": "Ống",
+        "don_gia": "8.025",
+        "thanh_tien": "56.175"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        44,
+        416,
+        558,
+        498
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 0.8333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000035",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000032",
+        "p0_b000037",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "44.918",
+        "44.918",
+        "OieSOM",
+        "1",
+        "6.",
+        "30MG/5ML(CHAI",
+        "100ML)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "OleSOM 30MG/5ML (CHAI 100ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "44.918",
+        "thanh_tien": "44.918"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        45,
+        492,
+        558,
+        553
+      ],
+      "anchor_block_id": "p0_b000040",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000039",
+        "p0_b000044"
+      ],
+      "ocr_texts": [
+        "52.800",
+        "5.280",
+        "Tanero 325Ong",
+        "10",
+        "7",
+        "5ml)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Tahero 325 (Ống 5ml)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.280",
+        "thanh_tien": "52.800"
+      }
+    }
+  ]
+}

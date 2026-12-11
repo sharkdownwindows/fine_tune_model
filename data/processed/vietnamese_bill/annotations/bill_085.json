@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_085",
+  "sample_index": 85,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 85,
+  "source_image": "59a4219e243647e7b5a32568434a2dfa0_0.jpg",
+  "image_size": {
+    "width": 637,
+    "height": 540
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEIACT 200MG (CEFDITOREN 200MG)",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "31.000",
+      "thanh_tien": "124.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TERAVOX 500MG(LEVOFLOXACIN 500MG)",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.000",
+      "thanh_tien": "16.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "RODOGYL.( spiramycin 750.000i.u, metronidazole 125m",
+      "so_luong": "16",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.000",
+      "thanh_tien": "176.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MEDROL 4MG (METHYLPREDNISOLON)",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.300",
+      "thanh_tien": "5.200"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "DEXIPHARM 15MG(Dextromethorphan)",
+      "so_luong": "8",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.000",
+      "thanh_tien": "8.000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "SHINESOME 40MG (ESOMEPRAZOL)",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.000",
+      "thanh_tien": "72.000"
+    }
+  ]
+}

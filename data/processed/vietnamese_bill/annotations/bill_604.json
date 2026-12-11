@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_604",
+  "sample_index": 604,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 604,
+  "source_image": "img_20251218_21h43m31s042_go06c382cdf654458c4144a08e108b1bff95070_0.jpg",
+  "image_size": {
+    "width": 747,
+    "height": 763
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám ngoại tổng quát",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "",
+      "thanh_tien": "100,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Chụp Xquang xương bàn, ngón chân T thẳng và nghiêng (1 phím)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "",
+      "thanh_tien": "200,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Ceutocid 200mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "32,100"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Sotig 20",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "54,570"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Paratramol",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "22,900"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "MHAescin 40mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "86,156"
+    }
+  ]
+}

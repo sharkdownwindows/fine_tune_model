@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_041",
+  "sample_index": 41,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 41,
+  "source_image": "18cf55c4215243b8aa929a31a56700950_0.jpg",
+  "image_size": {
+    "width": 612,
+    "height": 215
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Refresh Tears 0,5%",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "68.588",
+      "thanh_tien": "68.568"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Mazzgin 470mg + 5mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "724",
+      "thanh_tien": "7.240"
+    }
+  ]
+}

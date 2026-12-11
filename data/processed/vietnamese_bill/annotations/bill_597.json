@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_597",
+  "sample_index": 597,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 597,
+  "source_image": "img_20251218_20h15m23s084_f0s95023e857fe2fb441afa05a559496765a850_0.jpg",
+  "image_size": {
+    "width": 927,
+    "height": 372
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "OFLOVID 0,3%-5mL",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "59.782",
+      "thanh_tien": "59.782"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Flumetholon 0,1%-5mL",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "34.424",
+      "thanh_tien": "34.424"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Eyflox Ophthalmic Ointment 0,3%; 3",
+      "so_luong": "1",
+      "don_vi_tinh": "Tube",
+      "don_gia": "51.568",
+      "thanh_tien": "51.568"
+    }
+  ]
+}

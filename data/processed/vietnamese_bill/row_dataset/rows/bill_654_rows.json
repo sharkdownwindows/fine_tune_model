@@ -1,0 +1,249 @@
+{
+  "bill_id": "bill_654",
+  "image_size": {
+    "width": 682,
+    "height": 772
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_20h04m22s557_ps5w7lf6579d2919cc4bebb5fabb9e263052260_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 654,
+  "ocr_run_id": "94ab944f-0c29-4748-aa94-b5c1b5c59e8d",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        100,
+        8,
+        624,
+        104
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.8182,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "Sporal100nig",
+        "S6i6QCL6W00-Handung25/03/2028",
+        "211.218",
+        "14",
+        "Vien",
+        "15.087"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Sporal 100mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.087",
+        "thanh_tien": "211.218"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        36,
+        109,
+        624,
+        209
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Livosil 140mg",
+        "2",
+        "S61625537-Handuug31/082028",
+        "14",
+        "6.831",
+        "Vien",
+        "95634"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Livosil 140mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.831",
+        "thanh_tien": "95.634"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        35,
+        217,
+        618,
+        315
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.7647,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "Ennzinctablcts20nmg",
+        "3",
+        "102.300",
+        "3.110",
+        "30",
+        "Vén"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Emzinc tablets 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.410",
+        "thanh_tien": "102.300"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        36,
+        321,
+        618,
+        434
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "TadaritinSmg",
+        "4",
+        "5.257",
+        "157.710",
+        "30",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Tadaritin 5mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.257",
+        "thanh_tien": "157.710"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        44,
+        450,
+        621,
+        609
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000028",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "CREDERMLOTION-HOP",
+        "5",
+        "40M1",
+        "126.000",
+        "126.000",
+        "1",
+        "Hop"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "CREDERM LOTION - HỘP 40ML",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        32,
+        623,
+        625,
+        761
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000039",
+        "p0_b000036"
+      ],
+      "ocr_texts": [
+        "Dercos anti-dandruif shampoo",
+        "6",
+        "200ml-Vichy",
+        "S1644Z301-Hndung31/03/2028",
+        "378196",
+        "Hop",
+        "378.196",
+        "1"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Dercos anti-dandruff shampoo 200ml - Vichy",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "378.196",
+        "thanh_tien": "378.196"
+      }
+    }
+  ]
+}

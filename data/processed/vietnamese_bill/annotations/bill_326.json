@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_326",
+  "sample_index": 326,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 326,
+  "source_image": "img_20251212_14h22m41s095_q3lb9sb1f55094d7d3408abab22c7cfcec58340_0.jpg",
+  "image_size": {
+    "width": 821,
+    "height": 473
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PROLANDEX 60MG",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17,120.0",
+      "thanh_tien": "513,600.0"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AMISEA 167MG",
+      "so_luong": "90",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,313.0",
+      "thanh_tien": "568,170.0"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "THYROBERG 100MCG",
+      "so_luong": "90",
+      "don_vi_tinh": "Viên",
+      "don_gia": "569.0",
+      "thanh_tien": "51,210.0"
+    }
+  ]
+}

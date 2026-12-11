@@ -1,0 +1,158 @@
+{
+  "bill_id": "bill_468",
+  "image_size": {
+    "width": 842,
+    "height": 330
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_07h34m34s598_3zic84ce3752df1dac4fe3809ee4db9652e7e50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 468,
+  "ocr_run_id": "846d582f-e10e-4c5d-9d0d-bbff6b8a3859",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        62,
+        762,
+        162
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "427.600",
+        "10.690",
+        "40V",
+        "Nasargum",
+        "[02]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Nasargum [02]",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.690",
+        "thanh_tien": "427.600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        157,
+        768,
+        211
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "492.000",
+        "12.300",
+        "40V",
+        "My-Rise [02]"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "My-Rise [02]",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.300",
+        "thanh_tien": "492.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        29,
+        213,
+        770,
+        268
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "128.200",
+        "6.410",
+        "20G",
+        "Atinalox [02]"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Atinalox [02]",
+        "so_luong": "20",
+        "don_vi_tinh": "Gói",
+        "don_gia": "6.410",
+        "thanh_tien": "128.200"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        271,
+        772,
+        324
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "218.000",
+        "5.450",
+        "40V",
+        "Soldexbu [02]"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Soldexbu [02]",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.450",
+        "thanh_tien": "218.000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_387",
+  "sample_index": 387,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 387,
+  "source_image": "img_20251214_11h06m12s381_b3vyoj9bda0e58b0e94becbd974ceb18a046430_0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 636
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zealargy 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.087",
+      "thanh_tien": "182.610"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Attom",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "148.500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sovalimus 0,03% - tuýp 12g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "303.450",
+      "thanh_tien": "303.450"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "CREDERM LOTION - HỘP 40ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    }
+  ]
+}

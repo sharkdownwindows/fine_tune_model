@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_955",
+  "image_size": {
+    "width": 706,
+    "height": 204
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251228_11h56m46s928_8ukji2789886ca32b64438961a3dfb5e13f9b50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 955,
+  "ocr_run_id": "c7f4457e-699f-401e-b93d-bddb3927e549",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        75,
+        637,
+        181
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "Cat cäc loai u vung inat co duong kinh",
+        "-",
+        "duoi 5cm1-2cm)",
+        "3.500.000",
+        "1",
+        "3.500.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Cắt các loại u vùng mặt có đường kính dưới 5 cm (1-2cm)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "3.500.000",
+        "thanh_tien": "3.500.000"
+      }
+    }
+  ]
+}

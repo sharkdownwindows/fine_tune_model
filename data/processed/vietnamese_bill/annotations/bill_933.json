@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_933",
+  "sample_index": 933,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 933,
+  "source_image": "img_20251227_13h40m08s452_q36igc228da1685aac4d82b33115c573814fd40_0.jpg",
+  "image_size": {
+    "width": 636,
+    "height": 531
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SEACAMINFORT 1500mcg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "92.400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PAINCERIN 50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.835",
+      "thanh_tien": "359.380"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BAMIFEN 10mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.860",
+      "thanh_tien": "160.160"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "DOBUTANE SPRAY 1% 60ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "183.750",
+      "thanh_tien": "183.750"
+    }
+  ]
+}

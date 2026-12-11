@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_444",
+  "sample_index": 444,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 444,
+  "source_image": "img_20251215_15h10m57s217_nccfvpef45c342aa074c22b1a0b5994f55e63c0_0.jpg",
+  "image_size": {
+    "width": 554,
+    "height": 676
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZELFAMOX 875/125 DT",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.120",
+      "thanh_tien": "239.680"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "47.740"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Povidon iod 10% - chai 90ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "12.359",
+      "thanh_tien": "12.359"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Codeimo 0,1% Lotion - chai 30ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "249.900",
+      "thanh_tien": "249.900"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Remowart - chai 10ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "262.500",
+      "thanh_tien": "262.500"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "ILCAPIL KR 150ml - Isis",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "491.655",
+      "thanh_tien": "491.655"
+    }
+  ]
+}

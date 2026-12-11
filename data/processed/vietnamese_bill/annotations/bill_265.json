@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_265",
+  "sample_index": 265,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 265,
+  "source_image": "fb2a73d14f3640fa93caab56486913290_0.jpg",
+  "image_size": {
+    "width": 981,
+    "height": 245
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Pezypex [02]",
+      "so_luong": "56",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10.690",
+      "thanh_tien": "598.640"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "688.800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Ultradol [02]",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.020",
+      "thanh_tien": "57.120"
+    }
+  ]
+}

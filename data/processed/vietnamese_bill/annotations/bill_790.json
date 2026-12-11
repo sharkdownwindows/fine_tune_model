@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_790",
+  "sample_index": 790,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 790,
+  "source_image": "img_20251224_12h24m25s102_0y3xo55826297d4ea94c6b858a5d66c2c32aba0_0.jpg",
+  "image_size": {
+    "width": 1006,
+    "height": 233
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mimelin [02]",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.480",
+      "thanh_tien": "418.880"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Paincerin [02]",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.830",
+      "thanh_tien": "718.480"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "344.400"
+    }
+  ]
+}

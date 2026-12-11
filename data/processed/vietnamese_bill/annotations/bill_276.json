@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_276",
+  "sample_index": 276,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 276,
+  "source_image": "img_20251210_21h53m44s835_tzti41c9da70330ba64e4a851f60d1cd364ae10_0.jpg",
+  "image_size": {
+    "width": 472,
+    "height": 346
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MOBIC 7 5MG BOEHRINGER 2X10",
+      "so_luong": "8",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11,100",
+      "thanh_tien": "88,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ESOMEPRAZOL 20MG KHAPHARCO 10X10 VỈ NHÔM",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,000",
+      "thanh_tien": "4,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MYONAL 50MG EISAI 3X10",
+      "so_luong": "8",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,030",
+      "thanh_tien": "40,240"
+    }
+  ]
+}

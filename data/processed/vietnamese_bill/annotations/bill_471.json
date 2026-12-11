@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_471",
+  "sample_index": 471,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 471,
+  "source_image": "img_20251216_08h52m19s159_87dhexe3fb05a840a74b7e82a14994e5194cfa0_0.jpg",
+  "image_size": {
+    "width": 589,
+    "height": 566
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Adivec 0,5mg/Ml (Lọ 60ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "66.982",
+      "thanh_tien": "66.982"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "AmbroMED (CHAI 150ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "74.900",
+      "thanh_tien": "74.900"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Obikiton (CHAI 120ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "74.900",
+      "thanh_tien": "74.900"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Vigentin 500/125 DT (VIÊN)",
+      "so_luong": "21",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "9.222",
+      "thanh_tien": "193.662"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "bill_id": "bill_929",
+  "image_size": {
+    "width": 715,
+    "height": 186
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_11h14m44s896_zlu68fa4077ccde474404c83e9e33a3e745a580_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 929,
+  "ocr_run_id": "2ff61e94-ec42-40f6-88a1-0b8af33d7a4a",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        36,
+        14,
+        637,
+        125
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1 ASAKOYA",
+        "100mg",
+        "L0sx.116625",
+        "Han dung05/05/2028",
+        "56 Vien x",
+        "12.840",
+        "719.040"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ASAKOYA 100mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.840",
+        "thanh_tien": "719.040"
+      }
+    }
+  ]
+}

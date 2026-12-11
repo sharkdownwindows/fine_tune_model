@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_267",
+  "sample_index": 267,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 267,
+  "source_image": "fe84089f20cc484ea0cc2256499abcc10_0.jpg",
+  "image_size": {
+    "width": 787,
+    "height": 671
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZAROMAX 500MG",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.618",
+      "thanh_tien": "11.236"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Metronidazol 250mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "290",
+      "thanh_tien": "8.120"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Viên đạn đặt âm đạo Ovumix",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "47.080",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Intimate wash 150ml - Auvi",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "208.008",
+      "thanh_tien": "208.008"
+    }
+  ]
+}

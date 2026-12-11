@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_409",
+  "sample_index": 409,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 409,
+  "source_image": "img_20251214_22h08m05s513_5s598md4ad66182d0d445cad5c5d4a6cb872000_0.jpg",
+  "image_size": {
+    "width": 676,
+    "height": 406
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ống 10ml)",
+      "so_luong": "9",
+      "don_vi_tinh": "Ống",
+      "don_gia": "7.437",
+      "thanh_tien": "66.933"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Usaralphar 4200 UI (Gói)",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.180",
+      "thanh_tien": "62.700"
+    }
+  ]
+}

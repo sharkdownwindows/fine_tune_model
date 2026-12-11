@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_219",
+  "sample_index": 219,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 219,
+  "source_image": "c74070f62e124a7cbd295b1e0f3833b00_0.jpg",
+  "image_size": {
+    "width": 808,
+    "height": 291
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Xét nghiệm tế bào học áp nhuộm thường quy",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "190,400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Chọc hút tế bào khối u dưới hướng dẫn của siêu âm [tuyến giáp]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "171,900"
+    }
+  ]
+}

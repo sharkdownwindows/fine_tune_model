@@ -1,0 +1,129 @@
+{
+  "bill_id": "bill_662",
+  "image_size": {
+    "width": 512,
+    "height": 321
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_23h48m35s071_c6i1a9b701ad928e844ea49f7c1a0c9abf8b790_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 662,
+  "ocr_run_id": "9d3029b0-3711-412d-b1b4-d4ca490cc828",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        8,
+        37,
+        502,
+        128
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "AUGMENTIN1G GSK 2X7",
+        "HSDTren6thang",
+        "23,000",
+        "14Vién",
+        "322,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "AUGMENTIN 1G GSK 2X7",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "23,000",
+        "thanh_tien": "322,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        8,
+        131,
+        502,
+        220
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "PRAZOPRO40MGTVP2X7",
+        "HsDTren 6thang",
+        "7Vien",
+        "2,330",
+        "16,310"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PRAZO PRO 40MG TVP 2X7",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,330",
+        "thanh_tien": "16,310"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        6,
+        226,
+        502,
+        314
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9524,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "HAPACOL50OMGDHG4X4-SUI",
+        "HSDTren 6thang",
+        "2,725",
+        "57,225",
+        "21Vién"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "HAPACOL 500MG DHG 4X4 - SÚI",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,725",
+        "thanh_tien": "57,225"
+      }
+    }
+  ]
+}

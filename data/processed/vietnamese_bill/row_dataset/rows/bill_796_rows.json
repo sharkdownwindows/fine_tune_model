@@ -1,0 +1,231 @@
+{
+  "bill_id": "bill_796",
+  "image_size": {
+    "width": 680,
+    "height": 648
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_13h28m10s314_a3b8ea52acdc64b18e4b19a37f6f00b183ad110_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 796,
+  "ocr_run_id": "4831f2d4-ec4d-490b-8a15-208c26ce268f",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        38,
+        565,
+        107
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "128.100128.100",
+        "1 FlutifurexLo 8ml 1L",
+        "L6E2503024",
+        "Handung30/03/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Flutifurex (Lọ 8ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "128.100",
+        "thanh_tien": "128.100"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        114,
+        565,
+        200
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "14",
+        "17.848",
+        "2",
+        "249.872",
+        "Augmentin iG",
+        "Vien",
+        "(VIEN)",
+        "LET3T",
+        "Han düng18/03/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Augmentin 1G (VIÊN)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        206,
+        568,
+        282
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000017",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "7.148",
+        "14",
+        "100.072",
+        "3 NormagutVien",
+        "Vien",
+        "532050",
+        "Han düng:18/08/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Normagut (Viên)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.148",
+        "thanh_tien": "100.072"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        289,
+        568,
+        402
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "14",
+        "8.453",
+        "4Fexocinco",
+        "118.342",
+        "Ong",
+        "30MG/5ML(ONG",
+        "10ML)",
+        "L6011125",
+        "Han düng:07/11/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Fexocinco 30MG/5ML (ỐNG 10ML)",
+        "so_luong": "14",
+        "don_vi_tinh": "Ống",
+        "don_gia": "8.453",
+        "thanh_tien": "118.342"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        64,
+        414,
+        565,
+        639
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000044",
+        "p0_b000043"
+      ],
+      "ocr_texts": [
+        "328.344328.344",
+        "1",
+        "Ziaja MED ATOPIC",
+        "Tuy",
+        "SKIN",
+        "DERMATOLOGICALP",
+        "FORMULAFACE",
+        "CREAMSOOTHING",
+        "MOISTURISING",
+        "(TUYP50ML)",
+        "LS000192",
+        "Handung30/04/2027"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Ziaja MED ATOPIC SKIN DERMATOLOGICAL FORMULA FACE CREAM SOOTHING MOISTURISING (TUÝP 50ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuý",
+        "don_gia": "328.344",
+        "thanh_tien": "328.344"
+      }
+    }
+  ]
+}

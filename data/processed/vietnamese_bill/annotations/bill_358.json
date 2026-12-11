@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_358",
+  "sample_index": 358,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 358,
+  "source_image": "img_20251213_10h36m51s701_ihmstbea08a8c8a95c44758d03b908e3b2a2790_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 618
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sporal 100mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.087",
+      "thanh_tien": "422.436"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "204.600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pirolam - tuýp 20g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "94.159",
+      "thanh_tien": "94.159"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Liverplant",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.243",
+      "thanh_tien": "97.290"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Thuốc mỡ Tacropic 0,1% - tuýp 10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "61.952",
+      "thanh_tien": "61.952"
+    }
+  ]
+}

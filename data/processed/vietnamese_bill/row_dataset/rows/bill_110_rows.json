@@ -1,0 +1,208 @@
+{
+  "bill_id": "bill_110",
+  "image_size": {
+    "width": 497,
+    "height": 610
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7010b05d1172418088ef3127d6915adf0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 110,
+  "ocr_run_id": "be220829-5446-4b2b-8122-612d32fda94c",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        17,
+        6,
+        447,
+        91
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.MINAXEN 50mg",
+        "L sx.22351",
+        "Han dung06/09/2026",
+        "292.110",
+        "14Vien x",
+        "20.865"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MINAXEN 50mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "20.865",
+        "thanh_tien": "292.110"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        119,
+        446,
+        230
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.ITRACONAZOLE100mg hard",
+        "capsules Liconsa",
+        "Lsx.LC94801",
+        "Han dung30/06/2027",
+        "14.017",
+        "280.340",
+        "20 Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ITRACONAZOLE 100mg hard capsules Liconsa",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "14.017",
+        "thanh_tien": "280.340"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        13,
+        256,
+        446,
+        343
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3.BILAZIN 20mg",
+        "s151025",
+        "Han ding09/10/2028",
+        "260.652",
+        "9.309",
+        "28 Vienx"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BILAZIN 20mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.309",
+        "thanh_tien": "260.652"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        14,
+        368,
+        447,
+        454
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4.ZINC 15mg",
+        "Han dung14/112028",
+        "sx0030",
+        "137.984",
+        "4.928",
+        "28 G6ix"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ZINC 15mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.928",
+        "thanh_tien": "137.984"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        13,
+        485,
+        453,
+        596
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000030",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "5.A.T KETOCONAZOLE2%.10g",
+        "Losx504091",
+        "Han dung09/04/2028",
+        "4.532",
+        "1Tuyp x",
+        "4.532",
+        "11"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "A.T KETOCONAZOLE 2% 10g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "4.532",
+        "thanh_tien": "4.532"
+      }
+    }
+  ]
+}

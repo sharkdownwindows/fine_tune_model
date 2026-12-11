@@ -1,0 +1,147 @@
+{
+  "bill_id": "bill_364",
+  "image_size": {
+    "width": 593,
+    "height": 363
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_13h32m54s638_rvs2ec79cce33bf91445d3be417c100be08e560_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 364,
+  "ocr_run_id": "c7b8b826-dfb3-4a1b-8006-008786dc43e3",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        62,
+        3,
+        437,
+        61
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001"
+      ],
+      "ocr_texts": [
+        "Madrol4mg",
+        "Stien33.900vND",
+        "Saluang30"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Medrol 4mg",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "33.900"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        59,
+        69,
+        470,
+        169
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "MEOOCME40MGGASTRO-RESISTANT",
+        "CAPSULES",
+        "Sn187.770VN",
+        "Slang30"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDDOME 40MG GASTRO-RESISTANT CAPSULES",
+        "so_luong": "30",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "187.770"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        61,
+        181,
+        449,
+        242
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "GOLHEAL300",
+        "S449.400VND",
+        "So.ludng60"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GOLHEAL 300",
+        "so_luong": "60",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "449.400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        56,
+        250,
+        479,
+        354
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Amiaea277,8mg-312.5mgtunaduong",
+        "Silyinarln167mg",
+        "Sen385.200VN",
+        "Sluyng60"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Amisea 277,8mg-312,5mg (tuong duong Silymarin 167mg)",
+        "so_luong": "60",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "385.200"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_543",
+  "sample_index": 543,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 543,
+  "source_image": "img_20251217_15h27m27s056_4hh3sgf3d3af98cf2e4f2290641ba00bf639340_0.jpg",
+  "image_size": {
+    "width": 611,
+    "height": 480
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Chụp Xquang ngực thẳng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "159.000",
+      "thanh_tien": "159.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Alfokid Syrup 0,1g/5ml (Túi 5ml)",
+      "so_luong": "10",
+      "don_vi_tinh": "Túi",
+      "don_gia": "11.770",
+      "thanh_tien": "117.700"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Breezol 2mg/5ml (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "41.730",
+      "thanh_tien": "41.730"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Ziusa 200MG/5ML (LO 22,5ML)",
+      "so_luong": "2",
+      "don_vi_tinh": "LO",
+      "don_gia": "123.690",
+      "thanh_tien": "247.380"
+    }
+  ]
+}

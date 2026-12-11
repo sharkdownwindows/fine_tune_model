@@ -1,0 +1,173 @@
+{
+  "bill_id": "bill_160",
+  "image_size": {
+    "width": 557,
+    "height": 596
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "97_10__0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 160,
+  "ocr_run_id": "80c70cc7-a54c-49c1-ab3a-c1cb9904eea0",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        23,
+        497,
+        125
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.HEPAROS",
+        "1.20004",
+        "Han duny",
+        "0/23",
+        "84",
+        "3.778",
+        "485.352",
+        "VIEN"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HEPAROS",
+        "so_luong": "84",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "5.778",
+        "thanh_tien": "485.352"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        161,
+        503,
+        269
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "2.ZYX FILM-COATED TABLETS5MG",
+        "Han dung23",
+        "1.0s200",
+        "56",
+        "371.504",
+        "6.63"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ZYX FILM-COATED TABLETS 5MG",
+        "so_luong": "56",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "6.634",
+        "thanh_tien": "371.504"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        18,
+        301,
+        488,
+        402
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "3.SILVERZINC50MG",
+        "Handung1021",
+        "Losx.111018",
+        "28",
+        "IEN1.980",
+        "55.4.1"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SILVERZINC 50MG",
+        "so_luong": "28",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "1.980",
+        "thanh_tien": "55.440"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        18,
+        438,
+        500,
+        541
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.MINOXYLSOLUTION3%60ML",
+        "Handmg023",
+        "20P03",
+        "1",
+        "409.500",
+        "409.560",
+        "WA"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MINOXYL SOLUTION 3% 60ML",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "409.500",
+        "thanh_tien": "409.500"
+      }
+    }
+  ]
+}

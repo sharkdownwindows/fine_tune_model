@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_067",
+  "sample_index": 67,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 67,
+  "source_image": "358f65a0fdde4f368bf5903a24d0e87c0_1.jpg",
+  "image_size": {
+    "width": 542,
+    "height": 252
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Tổng quát - Ngoài giờ T7, CN",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "200.000"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Phí dịch vụ đăng ký lịch khám",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "10.000"
+    }
+  ]
+}

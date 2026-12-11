@@ -1,0 +1,141 @@
+{
+  "bill_id": "bill_594",
+  "image_size": {
+    "width": 685,
+    "height": 515
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_18h06m56s940_muve01a761ebc0b0f4406588dc57690dc0fec80_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 594,
+  "ocr_run_id": "a5fd6b7d-89fd-401f-8e64-b3640cf1dd41",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        111,
+        673,
+        231
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "1",
+        "Silygamma 150mg",
+        "5.428",
+        "325.680",
+        "5%",
+        "Vien 60",
+        "s6t6:463096-Han ding31/05/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Silygamma 150mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.428",
+        "thanh_tien": "325.680"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        243,
+        670,
+        368
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "2",
+        "Melopower 300mg",
+        "Vien 60",
+        "3.740",
+        "224.400",
+        "5%",
+        "S616:652225-Han ding11/09/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Melopower 300mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.740",
+        "thanh_tien": "224.400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        382,
+        670,
+        506
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "3",
+        "Lipanthyl200mg",
+        "Vien 30",
+        "226.410",
+        "7.547",
+        "5%",
+        "So16:37934-Han ding19/06/2028"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Lipanthyl 200mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.547",
+        "thanh_tien": "226.410"
+      }
+    }
+  ]
+}

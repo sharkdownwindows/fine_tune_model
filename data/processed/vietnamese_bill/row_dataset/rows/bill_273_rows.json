@@ -1,0 +1,136 @@
+{
+  "bill_id": "bill_273",
+  "image_size": {
+    "width": 767,
+    "height": 421
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251210_18h04m56s379_6he1sf31ebd87415b4460c8f51ec6669973a5c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 273,
+  "ocr_run_id": "9a326330-4fef-4dc6-8d8c-984f2b2233cd",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        79,
+        10,
+        700,
+        112
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "PENRESIT",
+        "1mg",
+        "Handung31/10/2027",
+        "L6$X168704",
+        "4.290",
+        "180.180",
+        "4Vienx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PENRESIT 1mg",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.290",
+        "thanh_tien": "180.180"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        43,
+        147,
+        700,
+        246
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.J.ANUMET",
+        "50/500mg",
+        "L6sx.Z010322",
+        "Handung05/03/2c27",
+        "1.913.184",
+        "11.388",
+        "168 Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "JANUMET 50/500mg",
+        "so_luong": "168",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.388",
+        "thanh_tien": "1.913.184"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        43,
+        279,
+        698,
+        377
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "3.PITATORTABLETS",
+        "2mg",
+        "Handing31/08/2c28",
+        "LsXP121016",
+        "1.076.796",
+        "8Vienx",
+        "12/819"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PITATOR TABLETS 2mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.819",
+        "thanh_tien": "1.076.796"
+      }
+    }
+  ]
+}

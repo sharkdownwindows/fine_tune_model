@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_921",
+  "sample_index": 921,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 921,
+  "source_image": "img_20251226_22h36m58s504_in0wm7f83fc3ea3b6e4e8c9b5c6bb9f7859c820_0.jpg",
+  "image_size": {
+    "width": 650,
+    "height": 408
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MIRENZINE 5mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.265",
+      "thanh_tien": "70.840"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BILOBAN 80mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.741",
+      "thanh_tien": "377.496"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PMS TOPIRAMATE 25mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.499",
+      "thanh_tien": "307.944"
+    }
+  ]
+}

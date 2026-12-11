@@ -1,0 +1,94 @@
+{
+  "bill_id": "bill_567",
+  "image_size": {
+    "width": 573,
+    "height": 287
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_06h57m41s204_wk089jff86862c3e26427d9182465f1ca83c360_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 567,
+  "ocr_run_id": "bc0396ea-9ca0-4abc-9fde-77f435a2f05a",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        52,
+        559,
+        156
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "TELMISARTAN40STELLA3X10",
+        "HSDTren6thang",
+        "248,400",
+        "60Vién",
+        "4,140"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TELMISARTAN 40 STELLA 3X10",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,140",
+        "thanh_tien": "248,400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        165,
+        560,
+        272
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "AMLODIPIN 5MG TRUONG THQ 3X10",
+        "HSDTren 6thäng",
+        "21,000",
+        "700",
+        "30Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "AMLODIPIN 5MG TRƯỜNG THỌ 3X10",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "700",
+        "thanh_tien": "21,000"
+      }
+    }
+  ]
+}

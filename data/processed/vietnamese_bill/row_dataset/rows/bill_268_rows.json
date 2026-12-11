@@ -1,0 +1,237 @@
+{
+  "bill_id": "bill_268",
+  "image_size": {
+    "width": 640,
+    "height": 517
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "ffe95e61ae7d4dbdb5851fc35d1b4ad90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 268,
+  "ocr_run_id": "a49ccb77-5f69-4a95-9d9f-097746b42e9d",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        96,
+        582,
+        153
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "150.000",
+        "1. Kham dich vu",
+        "1",
+        "theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        157,
+        582,
+        217
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "40.660",
+        "2. Coiicare Drops",
+        "40.660",
+        "1",
+        "Chai 15ml"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "40.660",
+        "thanh_tien": "40.660"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        220,
+        578,
+        310
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "56.544",
+        "3.NeopeptineF",
+        "56.544",
+        "1",
+        "DROPS(CHAI",
+        "15ML)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Neopeptine®F DROPS (CHAI 15ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "56.544",
+        "thanh_tien": "56.544"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        15,
+        309,
+        578,
+        370
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "126.000",
+        "126.000",
+        "4.Pro-Acidol Plus",
+        "1",
+        "LO50G"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        14,
+        372,
+        579,
+        433
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "48.150",
+        "48.150",
+        "5.UbinutroLo",
+        "1",
+        "120ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Ubinutro (Lọ 120ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "48.150",
+        "thanh_tien": "48.150"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        13,
+        436,
+        578,
+        499
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "147.000",
+        "147.000",
+        "6.Zibifer 1500MG",
+        "1",
+        "CHAI 30ML"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Zibifer 1500MG (CHAI 30ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "147.000",
+        "thanh_tien": "147.000"
+      }
+    }
+  ]
+}

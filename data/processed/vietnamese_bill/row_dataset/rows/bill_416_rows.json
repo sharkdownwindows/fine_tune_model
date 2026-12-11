@@ -1,0 +1,208 @@
+{
+  "bill_id": "bill_416",
+  "image_size": {
+    "width": 681,
+    "height": 672
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_08h22m23s980_zywzwv5e44b6d84fbe45c9a2f06142ac7aefc10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 416,
+  "ocr_run_id": "50345675-73eb-439d-907c-b859a8ddf800",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        41,
+        8,
+        616,
+        104
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "5/80mg",
+        "1EXFORGE",
+        ".0sX95591",
+        "Handung30/02028",
+        "$98.416",
+        "10.686",
+        "56 Vicnx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "EXFORGE 5/80mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.686",
+        "thanh_tien": "598.416"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        37,
+        133,
+        618,
+        231
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2GON SAATZETI",
+        "10/10mg",
+        "1.85X251562",
+        "Han dungJ1082028",
+        "278.432",
+        "4.972",
+        "56Wien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "GON SA ATZETI 10/10mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.972",
+        "thanh_tien": "278.432"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        34,
+        260,
+        618,
+        359
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.BETALOCZOK25mg",
+        "LsXZB",
+        "Handung10/03/2028",
+        "270.368",
+        "4.828",
+        "56 Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BETALOC ZOK 25mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.828",
+        "thanh_tien": "270.368"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        41,
+        395,
+        616,
+        494
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "4 DOGRELSAVI75mg",
+        "L6sX2509519",
+        "Hanung27/092028",
+        "44.128",
+        "788",
+        "S6 Wienx"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "DOGRELSAVI 75mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "788",
+        "thanh_tien": "44.128"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        39,
+        529,
+        619,
+        627
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "5AVODART0.5mg",
+        "L.6sXE00",
+        "Handug16/04/2029",
+        "1.034.040",
+        "18.465",
+        "56 Vien"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "AVODART 0.5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18.465",
+        "thanh_tien": "1.034.040"
+      }
+    }
+  ]
+}

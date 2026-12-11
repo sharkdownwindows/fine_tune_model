@@ -1,0 +1,179 @@
+{
+  "bill_id": "bill_620",
+  "image_size": {
+    "width": 660,
+    "height": 317
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251219_16h00m18s267_vmbq3b51681fe05ca548b0a4d36beae8e68b320_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 620,
+  "ocr_run_id": "702aa994-922a-4413-9434-bce32aa2eb53",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        6,
+        43,
+        653,
+        105
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "SCANNEURON",
+        "1500",
+        "vien",
+        "30",
+        "605544590",
+        "45,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "SCANNEURON",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,500",
+        "thanh_tien": "45,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        6,
+        109,
+        654,
+        169
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000018",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "MG",
+        "MYONAL50",
+        "4,000",
+        "605544616",
+        "vien",
+        "20",
+        "80,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MYONAL 50 MG",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,000",
+        "thanh_tien": "80,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        7,
+        177,
+        650,
+        236
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "CAVIAR 4OMG",
+        "11,500",
+        "605544748",
+        "10",
+        "vien",
+        "115,000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "CAVIAR 40MG",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11,500",
+        "thanh_tien": "115,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        10,
+        247,
+        650,
+        305
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "CELEBREX",
+        "200MG",
+        "605544243",
+        "12,700",
+        "10",
+        "vien",
+        "127,000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CELEBREX 200MG",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12,700",
+        "thanh_tien": "127,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_255",
+  "sample_index": 255,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 255,
+  "source_image": "e8a10a559d344c799a864cd6fdf4114d0_0.jpg",
+  "image_size": {
+    "width": 843,
+    "height": 788
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fasthan 20Mg",
+      "so_luong": "35",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.206",
+      "thanh_tien": "217.210"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Althax 120Mg",
+      "so_luong": "70",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.671",
+      "thanh_tien": "396.970"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Medrol 4Mg",
+      "so_luong": "35",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "39.550"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Eskafolvit",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "104.325"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Eskafolvit",
+      "so_luong": "55",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "382.525"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Rabeto 40Mg",
+      "so_luong": "18",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.095",
+      "thanh_tien": "163.710"
+    }
+  ]
+}

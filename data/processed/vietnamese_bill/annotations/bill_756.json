@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_756",
+  "sample_index": 756,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 756,
+  "source_image": "img_20251223_20h06m56s358_kus5cs6a4491840fc648c8b16d87a4d94b65f50_0.jpg",
+  "image_size": {
+    "width": 1152,
+    "height": 302
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sterimar Nose Hygiene and Comfort 50ml (1055817-1300097221)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "161,000",
+      "thanh_tien": "161,000"
+    }
+  ]
+}

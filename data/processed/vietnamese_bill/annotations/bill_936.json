@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_936",
+  "sample_index": 936,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 936,
+  "source_image": "img_20251227_15h57m34s732_ue5cxnb4a09cc4aa244d948d56c169135ad60b0_0.jpg",
+  "image_size": {
+    "width": 623,
+    "height": 570
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bioflora 100MG (GÓI)",
+      "so_luong": "4",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.885",
+      "thanh_tien": "23.540"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bravine Inmed 125mg/5ml (Lọ 40ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "106.979",
+      "thanh_tien": "106.979"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "40.660",
+      "thanh_tien": "40.660"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Eczekalm (Tuýp 50ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "255.150",
+      "thanh_tien": "255.150"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Eucol 1,25mg/5ml (Ống 5ml)",
+      "so_luong": "5",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.280",
+      "thanh_tien": "26.400"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    }
+  ]
+}

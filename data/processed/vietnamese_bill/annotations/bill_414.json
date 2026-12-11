@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_414",
+  "sample_index": 414,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 414,
+  "source_image": "img_20251215_07h36m02s811_xr4gxr6b48f42400db46ad9124b3c9bfdd86270_0.jpg",
+  "image_size": {
+    "width": 924,
+    "height": 557
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Tavanic 500Mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "39.109",
+      "thanh_tien": "273.763"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Ornisid 500Mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.770",
+      "thanh_tien": "164.780"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Medrol 16Mg",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "16.156"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Efferalgan 500Mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.680",
+      "thanh_tien": "37.520"
+    }
+  ]
+}

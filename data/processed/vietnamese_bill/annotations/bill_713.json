@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_713",
+  "sample_index": 713,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 713,
+  "source_image": "img_20251222_16h10m41s455_a5cz9p6444e860947d4c099e9b604bb4c89bba0_0.jpg",
+  "image_size": {
+    "width": 683,
+    "height": 455
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Medrol 4mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "11.300"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bisolvon 8mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.186",
+      "thanh_tien": "21.860"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Avamys 60 dose",
+      "so_luong": "1",
+      "don_vi_tinh": "Bình",
+      "don_gia": "181.851",
+      "thanh_tien": "181.851"
+    }
+  ]
+}

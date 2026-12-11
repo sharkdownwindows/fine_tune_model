@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_180",
+  "sample_index": 180,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 180,
+  "source_image": "a5ecd69bb4e8428789258ffa4097103e0_0.jpg",
+  "image_size": {
+    "width": 803,
+    "height": 215
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Hyaluron Eye Drops 0,1%; 0,88ml",
+      "so_luong": "60",
+      "don_vi_tinh": "Ống",
+      "don_gia": "12.829",
+      "thanh_tien": "769.740"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pataday 0,2%-2,5mL",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "137.653",
+      "thanh_tien": "137.653"
+    }
+  ]
+}

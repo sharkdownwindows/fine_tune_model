@@ -1,0 +1,58 @@
+{
+  "bill_id": "bill_341",
+  "image_size": {
+    "width": 984,
+    "height": 161
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_18h50m06s729_c9v340c2f685a82dfc41ab986414de1f1eeed20_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 341,
+  "ocr_run_id": "f9072b75-22e7-4e9c-a206-0343a7cb0c7f",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        58,
+        93,
+        923,
+        135
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "350,000",
+        "350.000",
+        "1",
+        "1 Kham chuyen khoa Noi tie"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám chuyên khoa Nội tiết",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "350.000",
+        "thanh_tien": "350.000"
+      }
+    }
+  ]
+}

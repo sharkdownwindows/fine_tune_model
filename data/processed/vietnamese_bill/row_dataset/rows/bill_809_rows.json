@@ -1,0 +1,122 @@
+{
+  "bill_id": "bill_809",
+  "image_size": {
+    "width": 1027,
+    "height": 451
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_15h17m22s315_if77nz3f5162bdd10f4de09a0837b6257d701b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 809,
+  "ocr_run_id": "d9ad5f45-6674-4040-838b-4d4232afc668",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        125,
+        61,
+        912,
+        174
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.75,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1Panadol$00u-L14",
+        "1.000",
+        "14,000",
+        "14.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Panadol 500mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "1,000",
+        "thanh_tien": "14,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        122,
+        189,
+        915,
+        309
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "2Vocfor4mg-L14",
+        "119.000",
+        "119.000",
+        "8,500"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Vocfor 4mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "8,500",
+        "thanh_tien": "119,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        121,
+        324,
+        915,
+        442
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.8,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "3Gored TabletSOma-SL14",
+        "46.200",
+        "46,200",
+        "3,300"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Gored Tablet 50mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "3,300",
+        "thanh_tien": "46,200"
+      }
+    }
+  ]
+}

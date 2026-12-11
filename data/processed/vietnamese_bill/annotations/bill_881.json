@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_881",
+  "sample_index": 881,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 881,
+  "source_image": "img_20251226_08h23m01s759_qve60y2ca3a5c093564234b7c1ec1d703fa8f70_0.jpg",
+  "image_size": {
+    "width": 877,
+    "height": 168
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Đai gối có nẹp 2 bên",
+      "so_luong": "1",
+      "don_vi_tinh": "Cái",
+      "don_gia": "233,766",
+      "thanh_tien": "233.766"
+    }
+  ]
+}

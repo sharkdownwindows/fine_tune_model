@@ -1,0 +1,128 @@
+{
+  "bill_id": "bill_511",
+  "image_size": {
+    "width": 927,
+    "height": 407
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_22h13m41s481_guihd39f05e3295d894d81b2a7ac7db23c077d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 511,
+  "ocr_run_id": "06ce38ab-7c1c-4821-b26e-787c18459363",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        77,
+        901,
+        186
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.Hornol(Cytidine-5mg+Uridine-3mg-3mg+5mgVién-",
+        "SLN:250450-HD:2803/2028",
+        "165,200",
+        "x5.900",
+        "28"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Hornol(Cytidine-5mg + Uridine-3mg - 3mg+5mg)",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,900",
+        "thanh_tien": "165,200"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        181,
+        902,
+        293
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.Pantagi(Pantoprazol-40mg)Vien-SLN:051125-",
+        "HD:10/11/2027",
+        "39.200",
+        "x2.800",
+        "14"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,800",
+        "thanh_tien": "39,200"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        284,
+        902,
+        399
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.Kefentech7/10cmKetoprofen-30mg)Miéng-SLN:KE25601-",
+        "HL.106/2028",
+        "168,000",
+        "x12.000",
+        "14"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kefentech 7/10cm(Ketoprofen - 30mg)",
+        "so_luong": "14",
+        "don_vi_tinh": "Miếng",
+        "don_gia": "12,000",
+        "thanh_tien": "168,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_710",
+  "sample_index": 710,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 710,
+  "source_image": "img_20251222_14h01m06s493_lmxtmsfe41272729c4400986a50d6fead966ab0_0.jpg",
+  "image_size": {
+    "width": 601,
+    "height": 693
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRICEFIL 500mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.808",
+      "thanh_tien": "515.312"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ZEALARGY 10mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.885",
+      "thanh_tien": "82.390"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "NEO-CODION",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.944",
+      "thanh_tien": "110.432"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SINGULAIR 10mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14.447",
+      "thanh_tien": "202.258"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "NEILMED NASA MIST SALINE SPRAY ISOTONIC 75ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "113.400",
+      "thanh_tien": "113.400"
+    }
+  ]
+}

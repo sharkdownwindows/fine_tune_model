@@ -1,0 +1,75 @@
+{
+  "schema_version": "document-2.0",
+  "receipt_id": "f35b7d49-dee5-4c3a-976b-e151b0a32388",
+  "ocr_run_id": "70919e18-a1bf-40ce-9305-359d346ef0cd",
+  "pages": [
+    {
+      "page_index": 0,
+      "evidence": {
+        "schema_version": "1.3",
+        "receipt_id": "f35b7d49-dee5-4c3a-976b-e151b0a32388",
+        "ocr_run_id": "70919e18-a1bf-40ce-9305-359d346ef0cd",
+        "engine": {
+          "name": "paddleocr",
+          "version": "3.0.3"
+        },
+        "image": {
+          "width_px": 1248,
+          "height_px": 142
+        },
+        "blocks": [
+          {
+            "block_id": "p0_b000000",
+            "text": "Neidung",
+            "confidence": 0.919721,
+            "polygon": [
+              {
+                "x": 0.432692,
+                "y": 0.06338
+              },
+              {
+                "x": 0.604968,
+                "y": 0.105634
+              },
+              {
+                "x": 0.604167,
+                "y": 0.422535
+              },
+              {
+                "x": 0.431891,
+                "y": 0.380282
+              }
+            ],
+            "reading_order": 0
+          },
+          {
+            "block_id": "p0_b000001",
+            "text": "KHAMNITHAN(SO30-0.600",
+            "confidence": 0.783643,
+            "polygon": [
+              {
+                "x": 0.104167,
+                "y": 0.492958
+              },
+              {
+                "x": 0.659455,
+                "y": 0.464789
+              },
+              {
+                "x": 0.659455,
+                "y": 0.788732
+              },
+              {
+                "x": 0.104167,
+                "y": 0.809859
+              }
+            ],
+            "reading_order": 1
+          }
+        ],
+        "average_confidence": 0.851682,
+        "duration_ms": 168
+      }
+    }
+  ]
+}

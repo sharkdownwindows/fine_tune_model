@@ -1,0 +1,215 @@
+{
+  "bill_id": "bill_574",
+  "image_size": {
+    "width": 821,
+    "height": 466
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_11h10m49s971_ui9u05b9091df4ff3e42aaa7acb16026a17bfc0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 574,
+  "ocr_run_id": "e698fcf0-22bc-4503-9a16-02c2940d6369",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        94,
+        3,
+        794,
+        73
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000001",
+        "p0_b000002"
+      ],
+      "ocr_texts": [
+        "1/1.etdion[Y5mg/ml5ml",
+        "89.880ug",
+        "Ilos",
+        ".X0"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Letdion [TY] 5mg/ml; 5ml:",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "89.880",
+        "thanh_tien": "89.880"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        94,
+        81,
+        796,
+        150
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "2/Pro-AcidolPlus:",
+        "125.999dong",
+        "110x",
+        "125.999"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pro-Acidol Plus:",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "125.999",
+        "thanh_tien": "125.999"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        92,
+        157,
+        796,
+        227
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.8125,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "3/Rulantop6n/ml70ml",
+        "132.825dong",
+        "1hai132.85"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Rutantop 6mg/ml; 70ml:",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "132.825",
+        "thanh_tien": "132.825"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        90,
+        233,
+        796,
+        306
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.963,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "4/MontelukastNoron4mggranules:",
+        "?ox",
+        "89.131dong",
+        "12.733"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Montelukast Normon 4mg granules:",
+        "so_luong": "7",
+        "don_vi_tinh": "Gói",
+        "don_gia": "12.733",
+        "thanh_tien": "89.131"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        94,
+        305,
+        795,
+        382
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "5NiladES60mg+42,9mg",
+        "21Vien",
+        "12.305",
+        "258.405dong"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Niflad ES 600mg + 42,9mg:",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.305",
+        "thanh_tien": "258.405"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        89,
+        384,
+        795,
+        460
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "6/Eu-Fastmom50mcg/lieu1+01ien",
+        "110x",
+        "366.030dang",
+        "366.030"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Eu-Fastmome 50mcg/ liều; 140 liều:",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "366.030",
+        "thanh_tien": "366.030"
+      }
+    }
+  ]
+}

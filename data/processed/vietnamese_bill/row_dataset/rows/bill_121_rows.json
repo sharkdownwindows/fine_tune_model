@@ -1,0 +1,105 @@
+{
+  "bill_id": "bill_121",
+  "image_size": {
+    "width": 856,
+    "height": 354
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "754fb28d005f400d8e3f353cc2ddc5360_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 121,
+  "ocr_run_id": "b63b1fca-a651-412d-9cf1-2b61dbcce0f4",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        98,
+        840,
+        214
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "Conipa Pure",
+        "1",
+        "5%",
+        "Ong 10",
+        "4.950",
+        "49.500",
+        "S616:020825-Han dung:04/08/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Conipa Pure",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "4.950",
+        "thanh_tien": "49.500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        224,
+        839,
+        343
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Enterogermina4BCFU/5ml",
+        "2",
+        "5%",
+        "Ong 5",
+        "13.781",
+        "68.905",
+        "S616:51086-Handung:31/03/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Enterogermina 4BCFU/5ml",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "13.781",
+        "thanh_tien": "68.905"
+      }
+    }
+  ]
+}

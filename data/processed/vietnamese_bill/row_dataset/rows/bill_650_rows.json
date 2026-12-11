@@ -1,0 +1,56 @@
+{
+  "bill_id": "bill_650",
+  "image_size": {
+    "width": 1016,
+    "height": 318
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_17h44m36s274_a8d56b52616531ae6e4be5949e8c4bc54038530_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 650,
+  "ocr_run_id": "c956bf20-e62f-4a3f-9d2d-adfd4bc1479f",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        48,
+        985,
+        187
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.",
+        "HEPA TAF 25mg",
+        "Handüng19/11/2028",
+        "Lsx071125",
+        "84 Vién X 24.610 d",
+        "2.067.240d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HEPA TAF 25mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.610",
+        "thanh_tien": "2.067.240"
+      }
+    }
+  ]
+}

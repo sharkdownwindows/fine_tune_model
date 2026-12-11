@@ -1,0 +1,25 @@
+{
+  "train": {
+    "receipts": 606,
+    "field_records": 12468,
+    "decoded_pngs": 4080,
+    "alignment": {
+      "exact": 3645,
+      "spacing_only": 235,
+      "visible_index_split": 200
+    }
+  },
+  "val": {
+    "receipts": 78,
+    "field_records": 1290,
+    "decoded_pngs": 393,
+    "alignment": {
+      "exact": 369,
+      "visible_index_split": 12,
+      "spacing_only": 12
+    }
+  },
+  "cross_split_receipt_ids": 0,
+  "cross_split_source_image_hashes": 0,
+  "cross_split_identical_crop_pngs": 0
+}

@@ -1,0 +1,131 @@
+{
+  "bill_id": "bill_276",
+  "image_size": {
+    "width": 472,
+    "height": 346
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251210_21h53m44s835_tzti41c9da70330ba64e4a851f60d1cd364ae10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 276,
+  "ocr_run_id": "aaf194a9-9474-4ed1-a122-67c88f4fa161",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        12,
+        42,
+        468,
+        122
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "MOBIC75MGBOEHRINGER2X10",
+        "HSD.Tren 6thang",
+        "11.100",
+        "88.800",
+        "8Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MOBIC 7 5MG BOEHRINGER 2X10",
+        "so_luong": "8",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11,100",
+        "thanh_tien": "88,800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        9,
+        127,
+        466,
+        241
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "ESOMEPRAZOL20MGKHAPHARCO10X10Vi",
+        "NHOM",
+        "HSDTren6thiang",
+        "1,000",
+        "4.000",
+        "4Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ESOMEPRAZOL 20MG KHAPHARCO 10X10 VỈ NHÔM",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,000",
+        "thanh_tien": "4,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        7,
+        248,
+        463,
+        334
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "MYONAL50MGEISAI3X1D",
+        "HSDTren 6thang",
+        "40,240",
+        "5.030",
+        "8 Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MYONAL 50MG EISAI 3X10",
+        "so_luong": "8",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,030",
+        "thanh_tien": "40,240"
+      }
+    }
+  ]
+}

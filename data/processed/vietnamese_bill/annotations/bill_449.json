@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_449",
+  "sample_index": 449,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 449,
+  "source_image": "img_20251215_16h38m44s432_pdi8tk00cd17cec71740c587ba19d328936b800_0.jpg",
+  "image_size": {
+    "width": 742,
+    "height": 326
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "HapACOL 325 mg",
+      "so_luong": "9",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "1.971"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Kin BABY TEETHING GEL 30 g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "",
+      "thanh_tien": "139.172"
+    }
+  ]
+}

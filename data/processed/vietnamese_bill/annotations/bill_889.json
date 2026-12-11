@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_889",
+  "sample_index": 889,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 889,
+  "source_image": "img_20251226_11h08m40s314_ja55t1a9b703f52d5347978f5b35ebb568d2c40_0.jpg",
+  "image_size": {
+    "width": 577,
+    "height": 250
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ORTIZOLE 500mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.816",
+      "thanh_tien": "89.080"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "NEO PENOTRAN",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.149",
+      "thanh_tien": "71.043"
+    }
+  ]
+}

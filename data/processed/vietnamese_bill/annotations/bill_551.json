@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_551",
+  "sample_index": 551,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 551,
+  "source_image": "img_20251217_21h11m42s919_2rmffa73d07a2f064540f69d4a3db141f245480_0.jpg",
+  "image_size": {
+    "width": 583,
+    "height": 254
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Siêu âm Doppler màu phần mềm (da, tổ chức dưới da, cơ....)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "630.000"
+    },
+    {
+      "stt": "",
+      "ten_dich_vu": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch [1 phim] [Bên Trái] [TT23]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "399.000"
+    }
+  ]
+}

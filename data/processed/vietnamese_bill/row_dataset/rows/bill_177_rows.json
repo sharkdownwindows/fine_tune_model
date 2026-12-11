@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_177",
+  "image_size": {
+    "width": 1782,
+    "height": 383
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "a4961aee0c46425b8f177b2c25f206bd0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 177,
+  "ocr_run_id": "f833e6d4-bf3c-4ad5-8bbc-73fd2601d778",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        69,
+        166,
+        1657,
+        370
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9677,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "1 Lematin Pure essential female wash(M",
+        "1210.600",
+        "210.600",
+        "wchai",
+        "M"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Lematin Pure essential female wash (N",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "210.600",
+        "thanh_tien": "210.600"
+      }
+    }
+  ]
+}

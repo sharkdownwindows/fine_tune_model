@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_126",
+  "sample_index": 126,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 126,
+  "source_image": "7679b77b4c0544f29428c22a3f5395260_0.jpg",
+  "image_size": {
+    "width": 480,
+    "height": 693
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "EnteroGERMINA (2 TY BÀO TỬ/ 5ML- ỐNG 5ML)",
+      "so_luong": "14",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "7.023",
+      "thanh_tien": "98.322"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Habroxol 15mg/5ml (Ống 10ml)",
+      "so_luong": "7",
+      "don_vi_tinh": "Ống",
+      "don_gia": "3.300",
+      "thanh_tien": "23.100"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Imefed SC 250MG/62,5MG (GÓI)",
+      "so_luong": "21",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "9.095",
+      "thanh_tien": "190.995"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+      "so_luong": "28",
+      "don_vi_tinh": "Gói",
+      "don_gia": "13.375",
+      "thanh_tien": "374.500"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Pulmicort Respules 500MCG/2ML (ỐNG 2ML)",
+      "so_luong": "5",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "14.802",
+      "thanh_tien": "88.812"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+      "so_luong": "6",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "4.851",
+      "thanh_tien": "29.106"
+    }
+  ]
+}

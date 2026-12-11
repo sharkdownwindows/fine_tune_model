@@ -1,0 +1,126 @@
+{
+  "bill_id": "bill_124",
+  "image_size": {
+    "width": 729,
+    "height": 622
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "75caeec8adfc40c6b1da46669e737deb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 124,
+  "ocr_run_id": "dec99e8b-c5af-4c7b-8f99-367670897149",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        39,
+        704,
+        159
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "ENTACRON 50mg",
+        "1.",
+        "Handüng13/10/2028",
+        "LsX2510753",
+        "28 Vien X 2.356d",
+        "65.968d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ENTACRON 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.356",
+        "thanh_tien": "65.968"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        220,
+        707,
+        341
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.CETECO CYSTINE B6 500/50mg",
+        "Handung24/10/2028",
+        "LsX04/1025",
+        "112 VienX2.409d",
+        "269.808d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CETECO CYSTINE B6 500/50mg",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.409",
+        "thanh_tien": "269.808"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        403,
+        707,
+        519
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.SHIKAMIC30mg",
+        "Lsx85590",
+        "Han düng25/09/2028",
+        "56 Vien X 4.180d",
+        "234.080d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SHIKAMIC 30mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.180",
+        "thanh_tien": "234.080"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_528",
+  "sample_index": 528,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 528,
+  "source_image": "img_20251217_08h55m07s819_5564fw6b9150f8a2114fcdbc419bec41a25a280_0.jpg",
+  "image_size": {
+    "width": 542,
+    "height": 277
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SANLEIN 0.1% SANTEN 5ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "87,700",
+      "thanh_tien": "87,700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "VITAMIN A 5000IU MEKOPHAR 10X10",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "300",
+      "thanh_tien": "6,000"
+    }
+  ]
+}

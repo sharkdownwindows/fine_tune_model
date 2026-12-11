@@ -1,0 +1,165 @@
+{
+  "bill_id": "bill_602",
+  "image_size": {
+    "width": 686,
+    "height": 218
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_21h34m07s577_221qr0aee84545df544df2ac3c83bf2de056ea0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 602,
+  "ocr_run_id": "64c53582-de66-42aa-87fb-c4daeb097f92",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        12,
+        44,
+        675,
+        84
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1,000",
+        "500",
+        "Vien",
+        "C",
+        "Stadexmin"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Stadexmin",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "500",
+        "thanh_tien": "1,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        87,
+        677,
+        127
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "18,356",
+        "4589",
+        "Oug",
+        "4",
+        "Brometic 2mg/1Oml"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Brometic 2mg/10ml",
+        "so_luong": "4",
+        "don_vi_tinh": "Ống",
+        "don_gia": "4589",
+        "thanh_tien": "18,356"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        126,
+        680,
+        167
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 0.7647,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "14,568",
+        "3642",
+        "4",
+        "Ong",
+        "AT Zinc siro 10ingSul"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "AT Zinc siro 10mg/5ml",
+        "so_luong": "4",
+        "don_vi_tinh": "Ống",
+        "don_gia": "3642",
+        "thanh_tien": "14,568"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        165,
+        681,
+        208
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.8571,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "45,650",
+        "45650",
+        "Chai",
+        "1",
+        "Siro Cetlin 60nl"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Siro Ceelin 60ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "45650",
+        "thanh_tien": "45,650"
+      }
+    }
+  ]
+}

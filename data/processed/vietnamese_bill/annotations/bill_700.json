@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_700",
+  "sample_index": 700,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 700,
+  "source_image": "img_20251222_09h41m57s782_zzmhxu4f36f4d0241b4a04852d62404f3e10ce0_0.jpg",
+  "image_size": {
+    "width": 513,
+    "height": 698
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zalenka 50mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.950",
+      "thanh_tien": "238.500"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "179.760"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "VP mader 15g - Gamma",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "92.880",
+      "thanh_tien": "92.880"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Teenderma PURE 30ml - Isis",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "292.051",
+      "thanh_tien": "292.051"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "AC Gel 10ml - Nanogize",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "357.185",
+      "thanh_tien": "357.185"
+    }
+  ]
+}

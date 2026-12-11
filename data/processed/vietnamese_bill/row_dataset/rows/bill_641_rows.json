@@ -1,0 +1,314 @@
+{
+  "bill_id": "bill_641",
+  "image_size": {
+    "width": 712,
+    "height": 991
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_12h07m48s667_ovmwwo5cfad5e199ca42afa02626a84e2b99270_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 641,
+  "ocr_run_id": "1ea5e22a-b72c-42d4-a82b-0b6795017e8a",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        58,
+        45,
+        628,
+        165
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1Codintec",
+        "1L101.629101.629",
+        "100mg/5mlLo",
+        "70ml)",
+        "601325",
+        "Handung:03/10/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        58,
+        179,
+        628,
+        274
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2",
+        "1L126.000126.000",
+        "Pro-AcidoiPlus",
+        "(L050G)",
+        "L:15-25",
+        "Han dung12/10/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pro-Acidui Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        52,
+        283,
+        615,
+        441
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000015",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "2",
+        "9.437",
+        "18.874",
+        "3Fysoline",
+        "Ong",
+        "HYPERTONIC",
+        "SOLUTION(ONG",
+        "5ML)",
+        "L6:015",
+        "Han dung31/08/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+        "so_luong": "2",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9.437",
+        "thanh_tien": "18.874"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        52,
+        447,
+        615,
+        576
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "4.950",
+        "6",
+        "4",
+        "Profen",
+        "29.700",
+        "100mg/10mlOng 6ng",
+        "10ml)",
+        "L6040725",
+        "Han dung27/07/2029"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Profen 100mg/10ml (Ống 10ml)",
+        "so_luong": "6",
+        "don_vi_tinh": "Ống",
+        "don_gia": "4.950",
+        "thanh_tien": "29.700"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        86,
+        586,
+        630,
+        671
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000040",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "14",
+        "10.486",
+        "146.804",
+        "CezincoOng 5ml)",
+        "Ong",
+        "L059",
+        "Han dung:06/10/2027"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Cezinco (Ống 5ml)",
+        "so_luong": "14",
+        "don_vi_tinh": "Ống",
+        "don_gia": "10.486",
+        "thanh_tien": "146.804"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        52,
+        676,
+        615,
+        842
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000044",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000045",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000048",
+        "p0_b000049",
+        "p0_b000051",
+        "p0_b000050"
+      ],
+      "ocr_texts": [
+        "6",
+        "72.760",
+        "Prospan Cough",
+        "1",
+        "72.760",
+        "Chai",
+        "Syrup",
+        "700mg/100ml-",
+        "Chai85ml)",
+        "L:25K133A",
+        "Han düng31/08/2028"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        84,
+        849,
+        615,
+        981
+      ],
+      "anchor_block_id": "p0_b000052",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000052",
+        "p0_b000053",
+        "p0_b000054",
+        "p0_b000055",
+        "p0_b000057",
+        "p0_b000056",
+        "p0_b000058",
+        "p0_b000060",
+        "p0_b000059"
+      ],
+      "ocr_texts": [
+        "DesTACURE",
+        "1",
+        "66.854",
+        "66.854",
+        "Chai",
+        "2,5MG/5ML",
+        "CHAI60ML",
+        "LOAS240332A",
+        "Han dung:09/10/2027"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "66.854",
+        "thanh_tien": "66.854"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_647",
+  "sample_index": 647,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 647,
+  "source_image": "img_20251220_16h58m05s469_89jnq78046a29d56724cf0a87187fe695692d80_0.jpg",
+  "image_size": {
+    "width": 567,
+    "height": 458
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Enzicoba",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.390",
+      "thanh_tien": "161.700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Trixlazi",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.850",
+      "thanh_tien": "115.500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Cetecocystine B6",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.695",
+      "thanh_tien": "80.850"
+    }
+  ]
+}

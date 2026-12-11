@@ -1,0 +1,292 @@
+{
+  "bill_id": "bill_126",
+  "image_size": {
+    "width": 480,
+    "height": 693
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7679b77b4c0544f29428c22a3f5395260_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 126,
+  "ocr_run_id": "bb26bc2b-f631-419d-904c-903a4b55decf",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        92,
+        454,
+        151
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "1",
+        "500.000",
+        "[CLC] Khäm dich",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        2,
+        151,
+        454,
+        229
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "98.322",
+        "7.023",
+        ".EnteroGERMINA",
+        "14",
+        "2TYBAO TU",
+        "5ML-0NG5ML"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "EnteroGERMINA (2 TY BÀO TỬ/ 5ML- ỐNG 5ML)",
+        "so_luong": "14",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "7.023",
+        "thanh_tien": "98.322"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        3,
+        233,
+        456,
+        312
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "23.100",
+        "N",
+        "3.",
+        "Habroxol",
+        "3.300",
+        "15mg/5miOng",
+        "10ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Habroxol 15mg/5ml (Ống 10ml)",
+        "so_luong": "7",
+        "don_vi_tinh": "Ống",
+        "don_gia": "3.300",
+        "thanh_tien": "23.100"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        0,
+        316,
+        453,
+        396
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "4.ImefedSC",
+        "190.995",
+        "21",
+        "9.095",
+        "250MG/62,5MG",
+        "(GOI)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Imefed SC 250MG/62,5MG (GÓI)",
+        "so_luong": "21",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "9.095",
+        "thanh_tien": "190.995"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        5,
+        396,
+        453,
+        473
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000029",
+        "p0_b000034",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "Montelukast",
+        "28",
+        "13.375",
+        "374.500",
+        "5.",
+        "Normon 4mg",
+        "GranulesGot)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+        "so_luong": "28",
+        "don_vi_tinh": "Gói",
+        "don_gia": "13.375",
+        "thanh_tien": "374.500"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        5,
+        476,
+        451,
+        576
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000036",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000043"
+      ],
+      "ocr_texts": [
+        "Pulmicort",
+        "5",
+        "14.802",
+        "88.812",
+        "6.",
+        "Respules",
+        "500MCG/2ML",
+        "ONG2ML)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Pulmicort Respules 500MCG/2ML (ỐNG 2ML)",
+        "so_luong": "5",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "14.802",
+        "thanh_tien": "88.812"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        30,
+        576,
+        450,
+        676
+      ],
+      "anchor_block_id": "p0_b000044",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000044",
+        "p0_b000046",
+        "p0_b000045",
+        "p0_b000047",
+        "p0_b000048",
+        "p0_b000049",
+        "p0_b000050"
+      ],
+      "ocr_texts": [
+        "ZenSALBU",
+        "4.851",
+        "6",
+        "29.106",
+        "NEBULES2.5",
+        "2,5MG/2,5ML",
+        "ONG)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+        "so_luong": "6",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "4.851",
+        "thanh_tien": "29.106"
+      }
+    }
+  ]
+}

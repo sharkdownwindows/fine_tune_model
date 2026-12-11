@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_305",
+  "sample_index": 305,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 305,
+  "source_image": "img_20251211_20h59m55s393_2to9txa0ca327591af41ef9bf38bf2775f2a6b0_0.jpg",
+  "image_size": {
+    "width": 673,
+    "height": 711
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MOBIC 15mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.322",
+      "thanh_tien": "121.254"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ZINC 15mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.928",
+      "thanh_tien": "68.992"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "FOSMICIN Tablets 500mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "23.433",
+      "thanh_tien": "492.093"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "BROSAFE 100 F.I.P Units",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.383",
+      "thanh_tien": "206.724"
+    }
+  ]
+}

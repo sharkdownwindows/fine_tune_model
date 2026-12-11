@@ -1,0 +1,190 @@
+{
+  "bill_id": "bill_732",
+  "image_size": {
+    "width": 698,
+    "height": 554
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_08h53m41s349_3qa6z33518c0f7e7fe423198110d800b136f930_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 732,
+  "ocr_run_id": "2ba842a4-0a97-4c7a-b213-0e81663ae7b9",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        39,
+        73,
+        634,
+        174
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "ZELFAMOX875/12SDT",
+        "1",
+        "S0L0250658",
+        "-HanDng19/09/2027",
+        "vien",
+        "14",
+        "239.680",
+        "17.120"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ZELFAMOX 875/125 DT",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.120",
+        "thanh_tien": "239.680"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        39,
+        190,
+        634,
+        296
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "CECORTE6MG",
+        "2",
+        "S6L6011024",
+        "-",
+        "HanDung22/10/2027",
+        "Vien",
+        "7",
+        "44.191",
+        "6.313"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "CECORTE 6MG",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.313",
+        "thanh_tien": "44.191"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        37,
+        311,
+        638,
+        417
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "Enzicoba",
+        "3",
+        "S6L021025-HanDung16/1.2029",
+        "Vien",
+        "5.390",
+        "75.460",
+        "14"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Enzicoba",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.390",
+        "thanh_tien": "75.460"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        37,
+        435,
+        640,
+        540
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "Acnequidt-clai20m",
+        "4",
+        "S6L10925HanDug16/09/2028",
+        "42.800",
+        "Chai",
+        "42.800",
+        "1"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Acnequidt - chai 20ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "42.800",
+        "thanh_tien": "42.800"
+      }
+    }
+  ]
+}

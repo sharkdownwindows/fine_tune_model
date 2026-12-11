@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_941",
+  "sample_index": 941,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 941,
+  "source_image": "img_20251227_20h24m28s762_d67ad9499d4be46f7049a4b217003fefb77b7d0_0.jpg",
+  "image_size": {
+    "width": 554,
+    "height": 435
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Chụp Xquang xương cổ tay thẳng, nghiêng hoặc chếch",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "116.700",
+      "thanh_tien": "116.700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Gadacal (Ống 10ml)",
+      "so_luong": "20",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10.700",
+      "thanh_tien": "214.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Sotstop (100mg/5ml - Lọ 100ml)",
+      "so_luong": "2",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "74.365",
+      "thanh_tien": "148.730"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Usaralphar 4200 UI (Gói)",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.180",
+      "thanh_tien": "62.700"
+    }
+  ]
+}

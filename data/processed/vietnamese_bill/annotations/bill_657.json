@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_657",
+  "sample_index": 657,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 657,
+  "source_image": "img_20251220_22h12m42s199_9n9qkp8c3169eef3624712aab7882f8aa396850_0.jpg",
+  "image_size": {
+    "width": 770,
+    "height": 484
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16MG",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "28.273"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "564.960"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "204.600"
+    }
+  ]
+}

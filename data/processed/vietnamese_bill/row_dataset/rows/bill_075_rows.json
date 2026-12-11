@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_075",
+  "image_size": {
+    "width": 1047,
+    "height": 127
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "43ae3a71b4fd4505a0edea9fdb88773c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 75,
+  "ocr_run_id": "c034fe74-13a2-4f45-bb0a-1e48efc15c12",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        71,
+        70,
+        980,
+        112
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000006",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Vién",
+        "21",
+        "3.757",
+        "1 MyoNAL50mg",
+        "78.897"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MyoNAL 50mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.757",
+        "thanh_tien": "78.897"
+      }
+    }
+  ]
+}

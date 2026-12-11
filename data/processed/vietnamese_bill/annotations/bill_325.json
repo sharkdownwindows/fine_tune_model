@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_325",
+  "sample_index": 325,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 325,
+  "source_image": "img_20251212_14h09m48s191_oy1grfcf2bfc7da6734deca9d2ac39c08e117f0_0.jpg",
+  "image_size": {
+    "width": 754,
+    "height": 499
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DAFLON 1000mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.233",
+      "thanh_tien": "230.524"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DUPHALAC 10g/15ml-200ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "92.020",
+      "thanh_tien": "92.020"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "HEALIT 5g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "309.750",
+      "thanh_tien": "309.750"
+    }
+  ]
+}

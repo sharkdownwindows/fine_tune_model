@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_621",
+  "image_size": {
+    "width": 662,
+    "height": 363
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251219_16h07m28s793_2g2jmw4f15aebcc3934fca8a981b2b516f30140_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 621,
+  "ocr_run_id": "43baf9e1-f701-4800-83e1-e25fcd770d43",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        45,
+        108,
+        624,
+        181
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC]Kham dich",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        43,
+        179,
+        624,
+        214
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "132.900",
+        "132.900",
+        "1",
+        "2.Sieu am  bung"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siêu âm ổ bụng",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "132.900",
+        "thanh_tien": "132.900"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        43,
+        226,
+        624,
+        264
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "1",
+        "3.So khäm benh"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        43,
+        274,
+        624,
+        344
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "82.390",
+        "5.885",
+        "14",
+        "4.Biofiora 100MG",
+        "(GOT)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Bioflora 100MG",
+        "so_luong": "14",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "5.885",
+        "thanh_tien": "82.390"
+      }
+    }
+  ]
+}

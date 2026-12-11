@@ -1,0 +1,344 @@
+{
+  "bill_id": "bill_199",
+  "image_size": {
+    "width": 732,
+    "height": 869
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "b591b6f916f845dfa0d11af4d489f9bf0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 199,
+  "ocr_run_id": "2f812669-e0f6-410b-b988-587c6800223e",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        49,
+        660,
+        115
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1",
+        "Do hoat do AL.TGPT[Mau]",
+        "44.000",
+        "1",
+        "44.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Đo hoạt độ ALT (GPT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "44.000",
+        "thanh_tien": "44.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        28,
+        121,
+        660,
+        184
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2",
+        "Do hoatdAST(GOT[Mau]",
+        "44.000",
+        "44.00",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Đo hoạt độ AST (GOT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "44.000",
+        "thanh_tien": "44.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        32,
+        192,
+        660,
+        280
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9048,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "Do hoat d GGT(Gama Glutany!",
+        "3",
+        "TransferaseMau",
+        "40.00",
+        "40.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamyl Transferase) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "40.000",
+        "thanh_tien": "40.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        34,
+        290,
+        659,
+        374
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.9677,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "Fasciola (San la gan lenAbmien dich tu",
+        "4",
+        "dong",
+        "288.000",
+        "288.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Fasciola (Sán lá gan lớn) Ab miễn dịch tự động",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "288.000",
+        "thanh_tien": "288.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        33,
+        379,
+        659,
+        470
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 0.9677,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "Gnathostoma (Giun dau gaiAb mier dich",
+        "5",
+        "tudong",
+        "340.000",
+        "P",
+        "3-10.000"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Gnathostoma (Giun đầu gai) Ab miễn dịch tự động",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "340.000",
+        "thanh_tien": "340.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        32,
+        477,
+        666,
+        566
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 0.9143,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "Sarongyloides stercoralis(Giun luronAb",
+        "6",
+        "mien dich tudong",
+        "340.000",
+        "340.000"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Strongyloides stereoralis (Giun lươn) Ab miễn dịch tự động",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "340.000",
+        "thanh_tien": "340.000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        30,
+        577,
+        661,
+        641
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 0.9655,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000040",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "7",
+        "Taenia Solidum Ab miendich tur dong",
+        "340.000",
+        "310.000",
+        "P"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Taenia Solidum Ab miễn dịch tự động",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "340.000",
+        "thanh_tien": "340.000"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        26,
+        652,
+        660,
+        745
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000043",
+        "p0_b000044",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "Tong phan tichte baomau ngoaivibang",
+        "&",
+        "may démtong tro)",
+        "63.000",
+        "63.000"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm tổng trở)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "63.000",
+        "thanh_tien": "63.000"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        30,
+        752,
+        661,
+        852
+      ],
+      "anchor_block_id": "p0_b000047",
+      "name_prefix_similarity": 0.963,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000048",
+        "p0_b000050",
+        "p0_b000049"
+      ],
+      "ocr_texts": [
+        "Toxocara (Giun daa cho,meo Ab mien",
+        "9",
+        "dich turdong",
+        "310.00",
+        "340.000"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "Toxocara (Giun đũa chó, mèo) Ab miễn dịch tự động",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "340.000",
+        "thanh_tien": "340.000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "bill_id": "bill_035",
+  "image_size": {
+    "width": 879,
+    "height": 392
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "161c0c2321bd4da8b99ff56380704ed70_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 35,
+  "ocr_run_id": "b28bf252-1927-4790-8b98-007606eec861",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        77,
+        849,
+        178
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.Calcium boston 10mlCa Vit Lysin-1.1g+0.1g+0.5gOng",
+        "SLN:030425-HD:29/04/2025",
+        "144.000",
+        "x9,000",
+        "16"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Calcium boston 10ml(Ca Vit Lysin- 1.1g+0.1g+0.5g)",
+        "so_luong": "16",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9,000",
+        "thanh_tien": "144,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        180,
+        849,
+        282
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.Pantagi(Pantoprazol-40mgVien-SLN:051125-",
+        "HD:10/112027",
+        "22.400",
+        "x2.800",
+        "&"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+        "so_luong": "8",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,800",
+        "thanh_tien": "22,400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        4,
+        284,
+        848,
+        388
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.Kefentech7/10cmKetoprofen-30mgMing-SLN:KE25601-",
+        "HD:01/06/2028",
+        "x12,000",
+        "168.000",
+        "14"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kefentech 7/10cm(Ketoprofen - 30mg)",
+        "so_luong": "14",
+        "don_vi_tinh": "Miếng",
+        "don_gia": "12,000",
+        "thanh_tien": "168,000"
+      }
+    }
+  ]
+}

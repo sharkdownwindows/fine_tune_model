@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_081",
+  "sample_index": 81,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 81,
+  "source_image": "5227977f26854431b7e71b149c099d290_0.jpg",
+  "image_size": {
+    "width": 843,
+    "height": 687
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Iba-Mentin",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "16.403",
+      "thanh_tien": "459.284"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tavanic 500Mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "39.109",
+      "thanh_tien": "547.526"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Gastro Bisal 262.5Mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.123",
+      "thanh_tien": "115.444"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Nexipraz 40Mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.379",
+      "thanh_tien": "150.612"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Gasatum 40Mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.739",
+      "thanh_tien": "76.692"
+    }
+  ]
+}

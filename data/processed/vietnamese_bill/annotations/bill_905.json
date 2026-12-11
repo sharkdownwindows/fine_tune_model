@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_905",
+  "sample_index": 905,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 905,
+  "source_image": "img_20251226_17h08m25s496_72kq3hba06225290034f899a67f254aeb552990_0.jpg",
+  "image_size": {
+    "width": 1077,
+    "height": 342
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Silymarin 70 mg",
+      "so_luong": "56",
+      "don_vi_tinh": "",
+      "don_gia": "624",
+      "thanh_tien": "34,944"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Jardiance 25mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "30,513",
+      "thanh_tien": "427,181"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Cozaar XQ 5mg/50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "12,041",
+      "thanh_tien": "337,134"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Concor 2.5mg",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "3,776",
+      "thanh_tien": "105,739"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "bill_id": "bill_945",
+  "image_size": {
+    "width": 1150,
+    "height": 448
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_21h57m50s442_a1dojse8d422ba1db04a1eaeb876820f5e90640_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 945,
+  "ocr_run_id": "37d2648e-5364-4b64-8f44-5904536ae99d",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        51,
+        69,
+        958,
+        198
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000003",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "10",
+        "10.165",
+        "101.650",
+        "1 PtrovitOng10ml)",
+        "Ong",
+        "L:580325",
+        "Handung16/03/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Ptrovit (Ống 10ml)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "10.165",
+        "thanh_tien": "101.650"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        44,
+        217,
+        956,
+        416
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "57.780173.340",
+        "3",
+        "2Atiflapred",
+        "Chai",
+        "10mg/Sml(Chai",
+        "60ml)",
+        "L6502145",
+        "Handung05/02/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Atiflapred 10mg/5ml (Chai 60ml)",
+        "so_luong": "3",
+        "don_vi_tinh": "Chai",
+        "don_gia": "57.780",
+        "thanh_tien": "173.340"
+      }
+    }
+  ]
+}

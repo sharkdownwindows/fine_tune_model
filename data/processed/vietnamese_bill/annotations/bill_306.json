@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_306",
+  "sample_index": 306,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 306,
+  "source_image": "img_20251211_21h12m20s333_ztew9ra86ddf99e55e4ed58a4bee2eef75349f0_0.jpg",
+  "image_size": {
+    "width": 734,
+    "height": 500
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TENOTRUST 25mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.500",
+      "thanh_tien": "462.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "VIHACAPS 600mg",
+      "so_luong": "168",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.025",
+      "thanh_tien": "1.348.200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "LIVOSIL 140mg",
+      "so_luong": "168",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.831",
+      "thanh_tien": "1.147.608"
+    }
+  ]
+}

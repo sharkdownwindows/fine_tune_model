@@ -1,3 +1,4 @@
 table_ocr/dataset/** -text
+data/processed/** -text
 models/ocr/HEADER-CHECKPOINT-PRIMARY/models/vietocr-pos/*.yml -text
 *.pth binary

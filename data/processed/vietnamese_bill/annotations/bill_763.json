@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_763",
+  "sample_index": 763,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 763,
+  "source_image": "img_20251223_21h52m13s133_8rqwjx9df5a6470b37469781b6ad48b48d480b0_0.jpg",
+  "image_size": {
+    "width": 591,
+    "height": 547
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "aziZI 500 mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "8.184"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Desloratadin Sp. 40 ml 2,5 mg/5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "36.808"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Colicare Drops 15ml (40 mg; 0.005 ml; 0,0007 ml)/ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "40.660"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "neoPEPTINE LIQUID 60ml 1200mg+600mg",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "66.329"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "HAPACOL CAPLET 500 mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "2.230"
+    }
+  ]
+}

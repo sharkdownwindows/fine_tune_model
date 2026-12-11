@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_496",
+  "sample_index": 496,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 496,
+  "source_image": "img_20251216_18h01m57s779_y8l7xqa17dcbc9e5254a1eae8efcb4bcc6ac660_0.jpg",
+  "image_size": {
+    "width": 1023,
+    "height": 279
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Amalgel 500Mg [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.970",
+      "thanh_tien": "111.580"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Effer-Paralmax C [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.990",
+      "thanh_tien": "83.860"
+    }
+  ]
+}

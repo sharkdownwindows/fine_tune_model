@@ -1,0 +1,214 @@
+{
+  "bill_id": "bill_170",
+  "image_size": {
+    "width": 566,
+    "height": 623
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "9d541a58db154de88010864061fdcc760_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 170,
+  "ocr_run_id": "8b5b8f53-9a95-4f64-a806-42b7abc78c0d",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        9,
+        521,
+        105
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "00mg DHG",
+        "1.TINIDAZOL",
+        "Lsx040625A",
+        "Han dung12/06/2028",
+        "48.510",
+        "1.155",
+        "42Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TINIDAZOL 500mg DHG",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.155",
+        "thanh_tien": "48.510"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        21,
+        132,
+        522,
+        226
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "2.ULCERSEP",
+        "262.5mg",
+        "Lsx250494",
+        "Handung02/06/2028",
+        "208.824",
+        "56 Vien x",
+        "3.729"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ULCERSEP 262.5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.729",
+        "thanh_tien": "208.824"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        249,
+        522,
+        345
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "500mg MKP",
+        "S.TETRACYCLINE",
+        "LsX25004AN",
+        "Handung20/06/2027",
+        "49.896",
+        "891",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "TETRACYCLINE 500mg MKP",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "891",
+        "thanh_tien": "49.896"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        25,
+        373,
+        522,
+        463
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "4.NEXIUMMUPS",
+        "40mg",
+        "LsXZRRR",
+        "Han ding03/03/2027",
+        "672.784",
+        "24.028",
+        "28Vienx"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "NEXIUM MUPS 40mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.028",
+        "thanh_tien": "672.784"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        26,
+        493,
+        524,
+        590
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "250mg",
+        "S.NORMAGUT",
+        "Lsx532050",
+        "Hn dung18/08/2027",
+        "194.740",
+        "6.955",
+        "28Vien x"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "NORMAGUT 250mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.955",
+        "thanh_tien": "194.740"
+      }
+    }
+  ]
+}

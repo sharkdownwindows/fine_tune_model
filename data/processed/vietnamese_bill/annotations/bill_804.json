@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_804",
+  "sample_index": 804,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 804,
+  "source_image": "img_20251224_14h28m50s912_4ib9j6997cc220ab484da7b57d84c9b061ea510_0.jpg",
+  "image_size": {
+    "width": 535,
+    "height": 137
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Mắt [Phòng VIP] [B\\ Hạng 2]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "600.000"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_275",
+  "sample_index": 275,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 275,
+  "source_image": "img_20251210_21h40m23s433_yjrj294b18380a6272475892537eae597b07020_0.jpg",
+  "image_size": {
+    "width": 1005,
+    "height": 554
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "AT Desloratadin 30 ml (0,5 mg/ml)",
+      "so_luong": "1,0",
+      "don_vi_tinh": "Chai",
+      "don_gia": "23.000",
+      "thanh_tien": "23.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Zensalbu 2,5mg/2,5ml",
+      "so_luong": "6,0",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.000",
+      "thanh_tien": "30.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pulmicort 500mcg/2ml",
+      "so_luong": "3,0",
+      "don_vi_tinh": "Ống",
+      "don_gia": "17.000",
+      "thanh_tien": "51.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Montiget 4mg",
+      "so_luong": "3,0",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5.000",
+      "thanh_tien": "15.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Prospan 75ml",
+      "so_luong": "1,0",
+      "don_vi_tinh": "Chai",
+      "don_gia": "73.000",
+      "thanh_tien": "73.000"
+    }
+  ]
+}

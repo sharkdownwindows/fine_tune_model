@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_045",
+  "sample_index": 45,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 45,
+  "source_image": "2241dfc8feae4eaf9a99a61c8d884d100_0.jpg",
+  "image_size": {
+    "width": 726,
+    "height": 625
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SANLEIN EYE DROP 0.3% 5ml",
+      "so_luong": "2",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "132.300",
+      "thanh_tien": "264.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DIQUAS 3% 5ml",
+      "so_luong": "2",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "136.159",
+      "thanh_tien": "272.318"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "GILOBA 40mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.850",
+      "thanh_tien": "215.600"
+    }
+  ]
+}

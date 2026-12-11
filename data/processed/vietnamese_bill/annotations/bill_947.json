@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_947",
+  "sample_index": 947,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 947,
+  "source_image": "img_20251227_22h12m49s222_p1la6fa7fe28e54d984c40a0811d89e8b396270_0.jpg",
+  "image_size": {
+    "width": 725,
+    "height": 398
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "120.000",
+      "thanh_tien": "120.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Atiflapred 10mg/5ml (Chai 60ml)",
+      "so_luong": "5",
+      "don_vi_tinh": "Chai",
+      "don_gia": "57.780",
+      "thanh_tien": "288.900"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "53.500"
+    }
+  ]
+}

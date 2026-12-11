@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_064",
+  "sample_index": 64,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 64,
+  "source_image": "345de9034b534615b13d9418b74416ec0_0.jpg",
+  "image_size": {
+    "width": 1014,
+    "height": 670
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Vigentin 500/125 DT (VIÊN)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.222",
+      "thanh_tien": "92.220"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Baci-Subti (Gói)",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "3.190",
+      "thanh_tien": "47.850"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Kotelo 200mg/5ml (Ống 5ml)",
+      "so_luong": "30",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.170",
+      "thanh_tien": "155.100"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Boncinco (ỐNG 7,5ML)",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "13.268",
+      "thanh_tien": "132.680"
+    }
+  ]
+}

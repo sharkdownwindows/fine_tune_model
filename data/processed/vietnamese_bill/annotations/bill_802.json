@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_802",
+  "sample_index": 802,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 802,
+  "source_image": "img_20251224_14h26m05s847_4sond307a374c464a048e89eea0c79a83e7d850_0.jpg",
+  "image_size": {
+    "width": 791,
+    "height": 432
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Băng cá nhân - H/100",
+      "so_luong": "2",
+      "don_vi_tinh": "Miếng",
+      "don_gia": "474",
+      "thanh_tien": "948"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bơm tiêm 3 cc ,kim 25",
+      "so_luong": "4",
+      "don_vi_tinh": "Ông",
+      "don_gia": "796",
+      "thanh_tien": "3,184"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Kim rút thuốc số 18 ( Sterican ) 4665120 -G22 - 4660021",
+      "so_luong": "2",
+      "don_vi_tinh": "Cây",
+      "don_gia": "392",
+      "thanh_tien": "784"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Sinogel (Hyaluronat/Natri chondroitin - 24mg/ml/16mg/ml)",
+      "so_luong": "2",
+      "don_vi_tinh": "Ông",
+      "don_gia": "5,720,000",
+      "thanh_tien": "11,440,000"
+    }
+  ]
+}

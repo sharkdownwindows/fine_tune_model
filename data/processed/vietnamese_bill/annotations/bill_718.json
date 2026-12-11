@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_718",
+  "sample_index": 718,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 718,
+  "source_image": "img_20251222_18h51m54s542_inphde506d02e40fc74edc94997dfcb511edda0_0.jpg",
+  "image_size": {
+    "width": 929,
+    "height": 570
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "AUGMENTIN 1g H/14 (Amoxicillin / Clavulanate) (1056114-INTC00629)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24,200",
+      "thanh_tien": "338,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BISOLVON 8mg (Bromhexin) H/30 (1055958-01209)",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,400",
+      "thanh_tien": "50,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Zentason (Mometasone furoate monohydrate) 120 liều xịt H/1 (1054559-INTC01753)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "220,000",
+      "thanh_tien": "220,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SOLUBOSTON 20 Effer (Prednisolone 20mg) H/20 (1049150-14913)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,800",
+      "thanh_tien": "29,400"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_731",
+  "sample_index": 731,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 731,
+  "source_image": "img_20251223_08h49m31s128_9qgwo0ff18582b12554059802561f3a931b7b80_0.jpg",
+  "image_size": {
+    "width": 682,
+    "height": 501
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Vinsylat 500",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13.899",
+      "thanh_tien": "208.485"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Medaxetine 500 mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.618",
+      "thanh_tien": "186.180"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Neo-Penotran Forte L",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "30.495",
+      "thanh_tien": "304.950"
+    }
+  ]
+}

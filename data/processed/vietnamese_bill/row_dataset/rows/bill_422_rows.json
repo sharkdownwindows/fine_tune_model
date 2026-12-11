@@ -1,0 +1,103 @@
+{
+  "bill_id": "bill_422",
+  "image_size": {
+    "width": 755,
+    "height": 351
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_10h03m31s898_zy16dr72454872cc094831b6df1f12b0f6902f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 422,
+  "ocr_run_id": "ea0b6d84-b783-41ad-9219-cbc267739f4d",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        33,
+        84,
+        682,
+        178
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.8636,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Mupiicon Ointnment-tuyp Sg",
+        "1",
+        "25145",
+        "25145",
+        "1",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Mupricon Ointment - tuýp 5g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "25.145",
+        "thanh_tien": "25.145"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        196,
+        680,
+        330
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "ThaocmTacropic0,1%-tuyp",
+        "2",
+        "10g",
+        "o1952",
+        "61952",
+        "M",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Thuốc mỡ Tacropic 0,1% - tuýp 10g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "61.952",
+        "thanh_tien": "61.952"
+      }
+    }
+  ]
+}

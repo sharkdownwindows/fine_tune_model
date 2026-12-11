@@ -1,0 +1,58 @@
+{
+  "bill_id": "bill_174",
+  "image_size": {
+    "width": 979,
+    "height": 259
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "a0f49ce38e09480d8182e630fb5a91420_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 174,
+  "ocr_run_id": "42b56d5f-a2b6-4908-b1bb-4316de54aa03",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        105,
+        960,
+        245
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "FOVIRPOXIL",
+        "Vien12615,940:2,008,440",
+        "1",
+        "HD:22/04/2028",
+        "5)-G4"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "FOVIRPOXIL 300MG *(AT2025)-G4",
+        "so_luong": "126",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15,940",
+        "thanh_tien": "2,008,440"
+      }
+    }
+  ]
+}

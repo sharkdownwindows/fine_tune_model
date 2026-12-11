@@ -1,0 +1,171 @@
+{
+  "bill_id": "bill_697",
+  "image_size": {
+    "width": 652,
+    "height": 435
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_07h28m55s187_hwxsr0e957d68933244eebbf6bd792b9fe15df0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 697,
+  "ocr_run_id": "40c8fb2e-bf3e-42cb-b035-35ce78a88db9",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        98,
+        591,
+        155
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.[CLC] Khamdich",
+        "1",
+        "500.000",
+        "500.000",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        157,
+        591,
+        240
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "2.Codintec",
+        "1",
+        "101.629",
+        "101.629",
+        "100mg/5mlLo",
+        "70ml)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        245,
+        589,
+        299
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "3.ZedcalChai",
+        "1",
+        "53.500",
+        "53.500",
+        "100ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Zedcal (Chai 100ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "53.500",
+        "thanh_tien": "53.500"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        306,
+        589,
+        418
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "4.ZenSALBU",
+        "10",
+        "4.851",
+        "48.510",
+        "NEBULES2.5",
+        "2,5MG/2,5ML-",
+        "ONG)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+        "so_luong": "10",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "4.851",
+        "thanh_tien": "48.510"
+      }
+    }
+  ]
+}

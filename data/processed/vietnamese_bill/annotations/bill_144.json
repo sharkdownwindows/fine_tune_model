@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_144",
+  "sample_index": 144,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 144,
+  "source_image": "847d799581ce4b0d993a698b56b5dd030_0.jpg",
+  "image_size": {
+    "width": 1441,
+    "height": 508
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PREGVIVA (TPCN).(0128 - L5017/3)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.771",
+      "thanh_tien": "323.130"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "OBIMIN CALCIUM (TPCN).(0328 - 2504",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.020",
+      "thanh_tien": "210.600"
+    }
+  ]
+}

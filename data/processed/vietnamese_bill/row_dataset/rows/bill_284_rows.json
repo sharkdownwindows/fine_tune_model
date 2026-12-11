@@ -1,0 +1,87 @@
+{
+  "bill_id": "bill_284",
+  "image_size": {
+    "width": 1038,
+    "height": 358
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251211_10h03m52s399_sk4zad9a482e98b7c44dea9dace126ebc48e7d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 284,
+  "ocr_run_id": "0e5f44f2-3c3b-42a3-955d-ffb90d4f3dde",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        56,
+        78,
+        783,
+        223
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "4 Vien288",
+        "1.CLORPHENIRA",
+        "MIN 4 mg",
+        "HD:21/08/2027-S615:050824"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CLORPHENIRA MIN 4 mg",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "288"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        53,
+        249,
+        818,
+        339
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2 Hydrocolacyl 5 mg16 Vien1.632",
+        "H13/08/2027",
+        "S6163100824"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Hydrocolacyl 5 mg",
+        "so_luong": "16",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "1.632"
+      }
+    }
+  ]
+}

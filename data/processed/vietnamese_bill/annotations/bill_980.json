@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_980",
+  "sample_index": 980,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 980,
+  "source_image": "img_20251229_13h28m42s118_xmfqjb8b6878bf230c4d8297a54213fed4b51c0_0.jpg",
+  "image_size": {
+    "width": 737,
+    "height": 786
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Chụp X-quang Xương Cổ Chân Thẳng, Nghiêng Hoặc Chếch [số Hóa 1 Phim]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "56,700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Khám Nội Tổng Hợp",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "13,500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Định Lượng Acid Uric [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "14,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Định Lượng CRP",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "92,000",
+      "thanh_tien": "92,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Tổng Phân Tích Tế Bào Máu Ngoại Vi (bằng Máy Đếm Tổng Trở)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "26,500"
+    }
+  ]
+}

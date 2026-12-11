@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_020",
+  "image_size": {
+    "width": 527,
+    "height": 389
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "151_4__0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 20,
+  "ocr_run_id": "e7aa60f6-9092-4f5a-8e56-c441a4b1dccb",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        48,
+        17,
+        484,
+        107
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.HEPBEST25MG",
+        "Handung03/24",
+        "VIENx34.026",
+        "28",
+        "952.728"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HEPBEST 25MG",
+        "so_luong": "28",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "34.026",
+        "thanh_tien": "952.728"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        43,
+        138,
+        484,
+        253
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.URSACHOL250MG",
+        "Han dung11/22",
+        "Losx.UC02",
+        "56",
+        "VIENx.8.731",
+        "488.936",
+        "e"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "URSACHOL 250MG",
+        "so_luong": "56",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "8.731",
+        "thanh_tien": "488.936"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        45,
+        263,
+        484,
+        353
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "3.LIVOLIN-H300MG",
+        "Han dung02/23",
+        "LsX1B14B1",
+        "56",
+        "V",
+        "x2.387",
+        "133.672"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "LIVOLIN-H 300MG",
+        "so_luong": "56",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "2.387",
+        "thanh_tien": "133.672"
+      }
+    }
+  ]
+}

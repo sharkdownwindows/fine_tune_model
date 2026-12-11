@@ -1,0 +1,91 @@
+{
+  "bill_id": "bill_784",
+  "image_size": {
+    "width": 1184,
+    "height": 332
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_11h08m00s151_qw9qyhef6287ed07704e79bbc770b4731961ab0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 784,
+  "ocr_run_id": "78aa14c3-ed2c-4c22-a08c-1c6f7a19a0f2",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        97,
+        20,
+        1132,
+        159
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1/",
+        "LUMIGAN0.01%3MLD.K",
+        "2",
+        "Chai",
+        "265,000",
+        "530,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "LUMIGAN 0.01% 3ML D.K",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "265,000",
+        "thanh_tien": "530,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        67,
+        169,
+        1131,
+        311
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2/AZOPT1%5ML D.K",
+        "2",
+        "Chai",
+        "128,000",
+        "256,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "AZOPT 1% 5ML D.K",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "128,000",
+        "thanh_tien": "256,000"
+      }
+    }
+  ]
+}

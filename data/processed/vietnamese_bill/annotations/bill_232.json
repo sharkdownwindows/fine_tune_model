@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_232",
+  "sample_index": 232,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 232,
+  "source_image": "d44808f8f2f94d7dadf39532fe946fed0_0.jpg",
+  "image_size": {
+    "width": 687,
+    "height": 504
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "179.760"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Fucicort - tuýp 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "105.224",
+      "thanh_tien": "105.224"
+    }
+  ]
+}

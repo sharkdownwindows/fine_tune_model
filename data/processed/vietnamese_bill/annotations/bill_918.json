@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_918",
+  "sample_index": 918,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 918,
+  "source_image": "img_20251226_21h06m13s655_tdim78e8de389d3e924076adf0102e09f83e7b0_0.jpg",
+  "image_size": {
+    "width": 1050,
+    "height": 600
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CiproFLOXACIN 250-US (GÓI)",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "10.165",
+      "thanh_tien": "50.825"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bioflora 100MG (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5.885",
+      "thanh_tien": "58.850"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Habroxol 15mg/5ml (Ống 10ml)",
+      "so_luong": "4",
+      "don_vi_tinh": "Ống",
+      "don_gia": "3.300",
+      "thanh_tien": "13.200"
+    }
+  ]
+}

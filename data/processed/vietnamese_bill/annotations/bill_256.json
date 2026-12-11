@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_256",
+  "sample_index": 256,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 256,
+  "source_image": "e9197695775b4d8893fe5d4dc870d9f70_0.jpg",
+  "image_size": {
+    "width": 682,
+    "height": 547
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sporal 100mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.087",
+      "thanh_tien": "211.218"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Ebifanz 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.235",
+      "thanh_tien": "127.050"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "179.760"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    }
+  ]
+}

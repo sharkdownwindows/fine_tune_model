@@ -1,0 +1,171 @@
+{
+  "bill_id": "bill_362",
+  "image_size": {
+    "width": 699,
+    "height": 491
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_12h39m07s112_km9b9ia788cc2bdd8a4cfebe0203b63d37d30e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 362,
+  "ocr_run_id": "2b31b846-ac86-4b4c-b3e6-25c49c0f5f61",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        109,
+        631,
+        179
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC] Khäm dich",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        177,
+        630,
+        275
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "66.854",
+        "66.854",
+        "1",
+        "2.DesTACURE",
+        "2,5MG/5ML",
+        "CHAI60ML"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "66.854",
+        "thanh_tien": "66.854"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        21,
+        274,
+        630,
+        345
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "127.870",
+        "12.787",
+        "10",
+        "3.PezypexOng",
+        "7,5ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pezypex (Ống 7,5ml)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "12.787",
+        "thanh_tien": "127.870"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        21,
+        345,
+        630,
+        467
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "72.760",
+        "1",
+        "4.Prospan Cough",
+        "Syrup",
+        "700rng/100mi-",
+        "Chai 85ml"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    }
+  ]
+}

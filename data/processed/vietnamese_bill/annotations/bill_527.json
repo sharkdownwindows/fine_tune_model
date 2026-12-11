@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_527",
+  "sample_index": 527,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 527,
+  "source_image": "img_20251217_08h55m02s039_oad8f13fd7a9d7d0d246ab9a7dcf7ae7336f680_0.jpg",
+  "image_size": {
+    "width": 549,
+    "height": 177
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TARDYFERON B9 3X10",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,100",
+      "thanh_tien": "123,000"
+    }
+  ]
+}

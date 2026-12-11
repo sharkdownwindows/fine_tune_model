@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_590",
+  "sample_index": 590,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 590,
+  "source_image": "img_20251218_17h10m50s788_v0rto72025864ba9a04590806f4d86e61d5cf90_0.jpg",
+  "image_size": {
+    "width": 632,
+    "height": 685
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sancoba 0,02%",
+      "so_luong": "01",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "55,630",
+      "thanh_tien": "55,630"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Hyaluron Eye Drops",
+      "so_luong": "30",
+      "don_vi_tinh": "Ống",
+      "don_gia": "12,820",
+      "thanh_tien": "384,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Liposic 0,2%",
+      "so_luong": "01",
+      "don_vi_tinh": "Tube",
+      "don_gia": "69,550",
+      "thanh_tien": "69,550"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Teburap Softcap",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,160",
+      "thanh_tien": "214,800"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Dasbrain",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13,480",
+      "thanh_tien": "404,400"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_953",
+  "sample_index": 953,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 953,
+  "source_image": "img_20251228_10h29m50s140_tm0qmm0b36ff725ae543328de72aaf30494dae0_0.jpg",
+  "image_size": {
+    "width": 457,
+    "height": 437
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VITAMIN A 5000IU MEKOPHAR 10X10",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "300",
+      "thanh_tien": "8,400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ALLERPHAST 180MG MEBIPHAR 1X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,900",
+      "thanh_tien": "40,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MEDROL 16MG PFIZER 3X10",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,700",
+      "thanh_tien": "28,500"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "LIFEDOVATE CREAM 0.05% HADIPHAR 10G",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "40,300",
+      "thanh_tien": "40,300"
+    }
+  ]
+}

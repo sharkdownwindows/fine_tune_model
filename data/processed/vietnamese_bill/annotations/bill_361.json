@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_361",
+  "sample_index": 361,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 361,
+  "source_image": "img_20251213_12h11m14s300_0lp1v090b821af83c74638bcc321c0be04d39d0_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 550
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CIPROBAY 500mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14.150",
+      "thanh_tien": "396.200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MOBIC 7.5mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.761",
+      "thanh_tien": "273.308"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PHLESODIA 600mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.293",
+      "thanh_tien": "204.204"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "PARTAMOL tab 500mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "552",
+      "thanh_tien": "15.456"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "STADNEX 40 Cap",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.070",
+      "thanh_tien": "56.980"
+    }
+  ]
+}

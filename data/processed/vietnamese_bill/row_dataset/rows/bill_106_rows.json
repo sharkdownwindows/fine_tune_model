@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_106",
+  "image_size": {
+    "width": 534,
+    "height": 125
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "6815785e8a834f129a458fdfda62a5030_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 106,
+  "ocr_run_id": "72aa8347-820c-4a4b-b130-2677f6892eaa",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        65,
+        463,
+        118
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "600.000",
+        "1",
+        "Kham Nhi[ngay Chu nhat",
+        "7g30-16g30][BVHang 2]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Nhi [ngày Chủ nhật (7g30-16g30)] [BV Hạng 2]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "600.000"
+      }
+    }
+  ]
+}

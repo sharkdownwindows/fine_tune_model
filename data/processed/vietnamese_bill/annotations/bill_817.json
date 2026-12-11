@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_817",
+  "sample_index": 817,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 817,
+  "source_image": "img_20251224_16h58m20s249_j27zofc9c3e6eb353046cdbbdd7c0d5d6dc8df0_0.jpg",
+  "image_size": {
+    "width": 834,
+    "height": 126
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Hút mũi không thuốc",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "80.000"
+    }
+  ]
+}

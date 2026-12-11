@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_421",
+  "sample_index": 421,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 421,
+  "source_image": "img_20251215_09h33m30s156_kc8bc93d3d45e054504d168667e3922e5e9b0c0_0.jpg",
+  "image_size": {
+    "width": 872,
+    "height": 589
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám ngoại",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "45,000",
+      "thanh_tien": "45,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Greatcet",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "6,400",
+      "thanh_tien": "89,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Celebrex 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "12,800",
+      "thanh_tien": "179,200"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Rabeprazol Azevedos 20mg",
+      "so_luong": "7",
+      "don_vi_tinh": "",
+      "don_gia": "14,900",
+      "thanh_tien": "104,300"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Voltaren Emulgel 20g",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "68,500",
+      "thanh_tien": "68,500"
+    }
+  ]
+}

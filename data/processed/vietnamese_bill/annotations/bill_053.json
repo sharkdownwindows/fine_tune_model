@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_053",
+  "sample_index": 53,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 53,
+  "source_image": "271_3__0.jpg",
+  "image_size": {
+    "width": 738,
+    "height": 421
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "263.648"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emzine tablets 20mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "95.480"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Coderimo 0,1% Lotion - chai 30ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "249.900",
+      "thanh_tien": "249.900"
+    }
+  ]
+}

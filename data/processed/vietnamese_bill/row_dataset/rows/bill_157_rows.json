@@ -1,0 +1,113 @@
+{
+  "bill_id": "bill_157",
+  "image_size": {
+    "width": 1100,
+    "height": 411
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "94c0815cc4c94f84bfef3d33b03631bb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 157,
+  "ocr_run_id": "e9ac5b0d-be3f-44bd-9c39-b28a3798b26d",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007",
+    "p0_b000008",
+    "p0_b000009",
+    "p0_b000010"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        69,
+        131,
+        1056,
+        218
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Hapacol",
+        "G6i",
+        "1",
+        "10",
+        "2,000",
+        "20,000",
+        "250mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Hapacol 250mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "2,000",
+        "thanh_tien": "20,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        68,
+        242,
+        1066,
+        399
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "Aerius",
+        "-",
+        "2",
+        "87.000",
+        "LO",
+        "87.000",
+        "0.5mg/ml",
+        "Tong tiern:",
+        "107,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Aerius 0.5mg/ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "87,000",
+        "thanh_tien": "87,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_185",
+  "sample_index": 185,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 185,
+  "source_image": "aa4d7b886b2345eb8fe932234887ab790_0.jpg",
+  "image_size": {
+    "width": 952,
+    "height": 552
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Pricefil 500Mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.808",
+      "thanh_tien": "368.080"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Geotonik",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.820",
+      "thanh_tien": "81.480"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Partamol 500Mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "552",
+      "thanh_tien": "8.280"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Fuxicure 400",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.770",
+      "thanh_tien": "58.850"
+    }
+  ]
+}

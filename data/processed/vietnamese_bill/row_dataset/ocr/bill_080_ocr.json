@@ -1,0 +1,123 @@
+{
+  "schema_version": "document-2.0",
+  "receipt_id": "7bd02cae-a3b3-4d6a-888c-02869db55ee4",
+  "ocr_run_id": "30cc797c-a250-440e-b05d-e3a991d02e22",
+  "pages": [
+    {
+      "page_index": 0,
+      "evidence": {
+        "schema_version": "1.3",
+        "receipt_id": "7bd02cae-a3b3-4d6a-888c-02869db55ee4",
+        "ocr_run_id": "30cc797c-a250-440e-b05d-e3a991d02e22",
+        "engine": {
+          "name": "paddleocr",
+          "version": "3.0.3"
+        },
+        "image": {
+          "width_px": 1045,
+          "height_px": 146
+        },
+        "blocks": [
+          {
+            "block_id": "p0_b000000",
+            "text": "Danh myc dich vy",
+            "confidence": 0.902574,
+            "polygon": [
+              {
+                "x": 0.113876,
+                "y": 0.041096
+              },
+              {
+                "x": 0.393301,
+                "y": 0.054795
+              },
+              {
+                "x": 0.393301,
+                "y": 0.267123
+              },
+              {
+                "x": 0.113876,
+                "y": 0.253425
+              }
+            ],
+            "reading_order": 0
+          },
+          {
+            "block_id": "p0_b000001",
+            "text": "Sotien",
+            "confidence": 0.775329,
+            "polygon": [
+              {
+                "x": 0.733971,
+                "y": 0.041096
+              },
+              {
+                "x": 0.848804,
+                "y": 0.020548
+              },
+              {
+                "x": 0.849761,
+                "y": 0.239726
+              },
+              {
+                "x": 0.733971,
+                "y": 0.260274
+              }
+            ],
+            "reading_order": 1
+          },
+          {
+            "block_id": "p0_b000002",
+            "text": "1 Khäm Benh",
+            "confidence": 0.86522,
+            "polygon": [
+              {
+                "x": 0.098565,
+                "y": 0.363014
+              },
+              {
+                "x": 0.315789,
+                "y": 0.363014
+              },
+              {
+                "x": 0.315789,
+                "y": 0.582192
+              },
+              {
+                "x": 0.098565,
+                "y": 0.582192
+              }
+            ],
+            "reading_order": 2
+          },
+          {
+            "block_id": "p0_b000003",
+            "text": "150.000",
+            "confidence": 0.996531,
+            "polygon": [
+              {
+                "x": 0.755981,
+                "y": 0.691781
+              },
+              {
+                "x": 0.885167,
+                "y": 0.664384
+              },
+              {
+                "x": 0.886124,
+                "y": 0.883562
+              },
+              {
+                "x": 0.756938,
+                "y": 0.910959
+              }
+            ],
+            "reading_order": 3
+          }
+        ],
+        "average_confidence": 0.884914,
+        "duration_ms": 205
+      }
+    }
+  ]
+}

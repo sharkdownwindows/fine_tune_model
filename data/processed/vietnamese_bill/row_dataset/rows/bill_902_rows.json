@@ -1,0 +1,170 @@
+{
+  "bill_id": "bill_902",
+  "image_size": {
+    "width": 922,
+    "height": 581
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_16h47m23s257_dr2pmjc2c4fa24ea1946d4882d93eb46c24bf00_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 902,
+  "ocr_run_id": "aa1914be-836a-45ea-a72e-d88f779ba773",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        61,
+        123,
+        841,
+        234
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "#1AUGMENTIN 1g H/14(Amoxicillin/Clavulanate",
+        "(1054703-INTC00629",
+        "338,800",
+        "Vien",
+        "14",
+        "24,200"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "AUGMENTIN 1g H/14 (Amoxicillin / Clavulanate) (1054703-INTC00629)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24,200",
+        "thanh_tien": "338,800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        61,
+        244,
+        874,
+        352
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "#2Zentason(Mometasone furoate monohydrate)120",
+        "li@uxitH/1(1054559-INTC01753",
+        "440,000",
+        "Chai",
+        "2",
+        "220.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Zentason (Mometasone furoate monohydrate) 120 liều xịt H/1 (1054559-INTC01753)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "220,000",
+        "thanh_tien": "440,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        61,
+        358,
+        884,
+        436
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "#3 BISOLVON 8mg(Bromhexin) H/30(1054347-01209)",
+        "50,400",
+        "Vien",
+        "21",
+        "2,400"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BISOLVON 8mg (Bromhexin) H/30 (1054347-01209)",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,400",
+        "thanh_tien": "50,400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        61,
+        444,
+        862,
+        552
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9714,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "#4 MEDR0L16mgMetprednisolone H/301054644",
+        "INTC00384)",
+        "14,250",
+        "3",
+        "Vien",
+        "4,750"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1054644-INTC00384)",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,750",
+        "thanh_tien": "14,250"
+      }
+    }
+  ]
+}

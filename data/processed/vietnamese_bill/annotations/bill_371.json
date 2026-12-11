@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_371",
+  "sample_index": 371,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 371,
+  "source_image": "img_20251213_18h10m47s069_lz9ropb23f3f78beb04803851f25f5a51bc9040_0.jpg",
+  "image_size": {
+    "width": 693,
+    "height": 494
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "FlixoNASE 0,05% (W/W) (CHAI 60 LIỀU)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "155.322",
+      "thanh_tien": "155.322"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Suplizinc 70mg (Gói)",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5.500",
+      "thanh_tien": "27.500"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "65.163",
+      "thanh_tien": "130.326"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Zaromax 200 (200MG - GÓI)",
+      "so_luong": "5",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "1.760",
+      "thanh_tien": "8.800"
+    }
+  ]
+}

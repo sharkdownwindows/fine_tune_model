@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_842",
+  "sample_index": 842,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 842,
+  "source_image": "img_20251225_14h50m41s807_28uwbx27e7190fc8b645f79d4d5b6c4fd866a60_0.jpg",
+  "image_size": {
+    "width": 599,
+    "height": 223
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Combo 01: Kéo cột sống cổ + Kéo cột sống lưng + Điện trị liệu + Chiếu đèn hồng ngoại",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "280,000",
+      "thanh_tien": "280,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tái khám - CTCH (TB)*",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "220,000",
+      "thanh_tien": "220,000"
+    }
+  ]
+}

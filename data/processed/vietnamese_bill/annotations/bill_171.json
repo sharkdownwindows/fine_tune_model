@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_171",
+  "sample_index": 171,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 171,
+  "source_image": "9eafd92a77da4c4094a3dc5f6e51821b0_0.jpg",
+  "image_size": {
+    "width": 1228,
+    "height": 460
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MICARDIS 40mg (Telmisartan) H/30 (1050483-INTC00547)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,300",
+      "thanh_tien": "369,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CRESTOR 10mg (Rosuvastatin) H/28 (1051062-INTC00505)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13,500",
+      "thanh_tien": "405,000"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "bill_id": "bill_316",
+  "image_size": {
+    "width": 554,
+    "height": 279
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_09h22m45s378_50m1zyb1f6a566bb8f4e41840a2e458dea4ca30_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 316,
+  "ocr_run_id": "85cd5513-b4d5-4ebf-ab1a-9dff1d2db49b",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        36,
+        491,
+        92
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "3.850",
+        "115.500",
+        "V30",
+        "Nebicard-",
+        "HD0728LSXBHV9M006",
+        "2.5mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Nebicard- 2.5mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.850",
+        "thanh_tien": "115.500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        45,
+        91,
+        462,
+        135
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "9.437",
+        "283.110",
+        "V",
+        "30",
+        "Lorista100mg",
+        "HD:0327L6SXNN2824"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Lorista 100mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.437",
+        "thanh_tien": "283.110"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        41,
+        142,
+        462,
+        222
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "465.450",
+        "15.515",
+        "V30",
+        "Vasitimb",
+        "LSXDF6380",
+        "HD:0528",
+        "tablets10mg+",
+        "20mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Vasitimb tablets 10mg + 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.515",
+        "thanh_tien": "465.450"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        41,
+        222,
+        458,
+        275
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "2.739",
+        "82.170",
+        "V30",
+        "Devodil 50",
+        "HD:1027L6SX105035",
+        "50mg"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Devodil 50 50mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.739",
+        "thanh_tien": "82.170"
+      }
+    }
+  ]
+}

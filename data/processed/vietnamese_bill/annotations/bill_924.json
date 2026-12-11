@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_924",
+  "sample_index": 924,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 924,
+  "source_image": "img_20251227_00h28m22s790_8k5all5124e02ee0494c3eb2d667dc0cc339400_0.jpg",
+  "image_size": {
+    "width": 542,
+    "height": 350
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CYSTINE B6 BAILLEUL 500/50mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.390",
+      "thanh_tien": "301.840"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "VITAMIN AD Hataphar",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "689",
+      "thanh_tien": "38.584"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "WINDA 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "119.700",
+      "thanh_tien": "119.700"
+    }
+  ]
+}

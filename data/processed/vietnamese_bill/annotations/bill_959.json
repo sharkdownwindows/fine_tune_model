@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_959",
+  "sample_index": 959,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 959,
+  "source_image": "img_20251228_15h51m12s505_y9yhm96ea0d92a214e4c50992ad7e46ad9a39f0_0.jpg",
+  "image_size": {
+    "width": 875,
+    "height": 299
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Gạc vô trùng 10*10*8 - BT",
+      "so_luong": "2",
+      "don_vi_tinh": "Bịch",
+      "don_gia": "11,900",
+      "thanh_tien": "23,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Urgo Syral 2.5*5- Quầy bán",
+      "so_luong": "1",
+      "don_vi_tinh": "Cuộn",
+      "don_gia": "26,217",
+      "thanh_tien": "26,217"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_303",
+  "sample_index": 303,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 303,
+  "source_image": "img_20251211_20h16m53s525_appdgt8069273b71f34516b7b4f92eb1e4668f0_0.jpg",
+  "image_size": {
+    "width": 697,
+    "height": 542
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZALENKA-100MG",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "20.330",
+      "thanh_tien": "609.900"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tadaritin 5mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.257",
+      "thanh_tien": "157.710"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Winda - tuýp 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "124.950",
+      "thanh_tien": "124.950"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Salyzap GEL 20g - Fixderma",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "294.153",
+      "thanh_tien": "294.153"
+    }
+  ]
+}

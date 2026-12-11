@@ -1,0 +1,64 @@
+{
+  "bill_id": "bill_343",
+  "image_size": {
+    "width": 885,
+    "height": 234
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_18h56m50s753_g8ixdy7265ff9368664af9ad8d372faefcbdbc0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 343,
+  "ocr_run_id": "f82f368a-6124-44d6-b7f8-015a3e0f35f7",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        67,
+        79,
+        873,
+        205
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Vien",
+        "28.391",
+        "794.948",
+        "Jardiance 25mg",
+        "28",
+        "21/07/2027",
+        "404245"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Jardiance 25mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "28.391",
+        "thanh_tien": "794.948"
+      }
+    }
+  ]
+}

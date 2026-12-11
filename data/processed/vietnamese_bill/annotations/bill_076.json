@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_076",
+  "sample_index": 76,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 76,
+  "source_image": "4449c8326eff49388aa84d4039c17d810_0.jpg",
+  "image_size": {
+    "width": 859,
+    "height": 666
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Etoxib(Etoricoxib - 60mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,700",
+      "thanh_tien": "187,600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Materazzi(Eperison - 50mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,800",
+      "thanh_tien": "50,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,800",
+      "thanh_tien": "39,200"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Hornol(Cytidine-5mg + Uridine-3mg - 3mg+5mg)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,900",
+      "thanh_tien": "165,200"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "NEUROpentin(Gabapentin - 300mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,400",
+      "thanh_tien": "89,600"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Panadol caplets (Paracetamol - 500mg)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,000",
+      "thanh_tien": "10,000"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_039",
+  "sample_index": 39,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 39,
+  "source_image": "1817412cbd7b4da1903dc10b195eb2c40_0.jpg",
+  "image_size": {
+    "width": 1178,
+    "height": 419
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fogin 111 gold (Gói 3g)",
+      "so_luong": "60",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.304",
+      "thanh_tien": "378.240"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "New peg (Gói)",
+      "so_luong": "30",
+      "don_vi_tinh": "Gói",
+      "don_gia": "10.700",
+      "thanh_tien": "321.000"
+    }
+  ]
+}

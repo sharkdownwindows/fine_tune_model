@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_058",
+  "sample_index": 58,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 58,
+  "source_image": "311_6__0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 185
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Công khám - Khám lâm sàng chung, khám chuyên khoa (NG)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120 000",
+      "thanh_tien": "120.000"
+    }
+  ]
+}

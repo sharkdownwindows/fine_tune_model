@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_433",
+  "sample_index": 433,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 433,
+  "source_image": "img_20251215_11h47m53s908_h660gjfa2d7eae8b0a4b069793eedb782438630_0.jpg",
+  "image_size": {
+    "width": 996,
+    "height": 439
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Artrodar(Diacerein - 50mg)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14,000",
+      "thanh_tien": "98,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Mongor(Glucosamin - 750mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,300",
+      "thanh_tien": "74,200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Dicarbo(Calcium Citrate - 750mg + 400UI)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,300",
+      "thanh_tien": "74,200"
+    }
+  ]
+}

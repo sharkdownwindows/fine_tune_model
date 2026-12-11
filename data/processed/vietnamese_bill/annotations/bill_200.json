@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_200",
+  "sample_index": 200,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 200,
+  "source_image": "b91f8a8ec4574c3491ce7cd3de0a00380_0.jpg",
+  "image_size": {
+    "width": 862,
+    "height": 643
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cezinco 5 ml",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "62.916"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BERZTIN DT 20 mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "15.840"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "AziCINE VIÊN 250 mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "23.760"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SINGULAIR VIÊN 10 mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "43.341"
+    }
+  ]
+}

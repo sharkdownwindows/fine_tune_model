@@ -1,0 +1,109 @@
+{
+  "bill_id": "bill_509",
+  "image_size": {
+    "width": 751,
+    "height": 443
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_21h32m11s865_j0k32nf1fbe1bea75143a29971561bc4c91b350_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 509,
+  "ocr_run_id": "a15a76ab-1e80-41b4-abf9-509c8568ab9b",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        88,
+        689,
+        247
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.92,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Body LOTIONnourishing40Omi-",
+        "1",
+        "Ziaja",
+        "S616:S.$000134-Handung:31/03/2027",
+        "446.902",
+        "1",
+        "Chai",
+        "44c.902"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Body LOTION nourishing 400ml - Ziaja",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "446.902",
+        "thanh_tien": "446.902"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        267,
+        689,
+        429
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 0.9524,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Secalia Ato SHOWER cieam",
+        "2",
+        "200mi-Isis",
+        "S61o24F030-fandung:30/06/2029",
+        "314.113",
+        "314.113",
+        "1",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Secalia Ato SHOWER cream 200ml - Isis",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "314.113",
+        "thanh_tien": "314.113"
+      }
+    }
+  ]
+}

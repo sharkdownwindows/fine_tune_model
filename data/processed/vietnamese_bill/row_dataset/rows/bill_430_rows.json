@@ -1,0 +1,102 @@
+{
+  "bill_id": "bill_430",
+  "image_size": {
+    "width": 1081,
+    "height": 334
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_11h18m59s653_dok4um4a10585ce3584a05b3c81423b961b8d80_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 430,
+  "ocr_run_id": "4b56af82-7076-49d7-aad3-a096e61b728c",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        120,
+        152,
+        1059,
+        230
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.8571,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "PHJ KHAM",
+        "VNDI",
+        "1100,000",
+        "000,000",
+        "BENII"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PHÍ KHÁM BỆNH",
+        "so_luong": "1",
+        "don_vi_tinh": "VNĐ",
+        "don_gia": "100,000",
+        "thanh_tien": "100,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        54,
+        239,
+        1063,
+        317
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "SO KHAM",
+        "VNDI",
+        "5,000",
+        "5,000",
+        "2",
+        "O",
+        "BENH"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SỔ KHÁM BỆNH",
+        "so_luong": "1",
+        "don_vi_tinh": "VNĐ",
+        "don_gia": "5,000",
+        "thanh_tien": "5,000"
+      }
+    }
+  ]
+}

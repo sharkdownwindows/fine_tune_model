@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_416",
+  "sample_index": 416,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 416,
+  "source_image": "img_20251215_08h22m23s980_zywzwv5e44b6d84fbe45c9a2f06142ac7aefc10_0.jpg",
+  "image_size": {
+    "width": 681,
+    "height": 672
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "EXFORGE 5/80mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.686",
+      "thanh_tien": "598.416"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GON SA ATZETI 10/10mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.972",
+      "thanh_tien": "278.432"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BETALOC ZOK 25mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.828",
+      "thanh_tien": "270.368"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "DOGRELSAVI 75mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "788",
+      "thanh_tien": "44.128"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "AVODART 0.5mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.465",
+      "thanh_tien": "1.034.040"
+    }
+  ]
+}

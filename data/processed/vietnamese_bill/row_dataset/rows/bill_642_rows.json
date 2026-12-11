@@ -1,0 +1,270 @@
+{
+  "bill_id": "bill_642",
+  "image_size": {
+    "width": 794,
+    "height": 965
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_12h27m39s016_3lj8sz31f7250ff0674355a6f0cbc93034b5510_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 642,
+  "ocr_run_id": "8189b2e7-722d-44b4-803e-de2130f39ed0",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        40,
+        41,
+        669,
+        153
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1126.000126.000",
+        "1Pro-AcidolPlus",
+        "(L050G)",
+        "L615-25",
+        "Han dung:12/10/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        159,
+        664,
+        302
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "20",
+        "228.340",
+        "11.417",
+        "2 Augmentin",
+        "G6i",
+        "250MG/31,25MG",
+        "(G61)",
+        "L:9J7C",
+        "Han düng25/11/2026"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Augmentin 250MG/31,25MG (GÓI)",
+        "so_luong": "20",
+        "don_vi_tinh": "Gói",
+        "don_gia": "11.417",
+        "thanh_tien": "228.340"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        311,
+        646,
+        486
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000018",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "9.437",
+        "5",
+        "47.185",
+        "3 Fysoline",
+        "Ong",
+        "HYPERTONIC",
+        "SOLUTION(ONG",
+        "5ML)",
+        "L6015",
+        "Han dung:31/08/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9.437",
+        "thanh_tien": "47.185"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        33,
+        489,
+        647,
+        639
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "143.166",
+        "71.583",
+        "4 AzogetSuspension 2",
+        "Chai",
+        "200mg/5mi(Chai",
+        "15ml)",
+        "Han dung:13/08/2027",
+        "LO:978004"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Azoget Suspension 200mg/5ml (Chai 15ml)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "71.583",
+        "thanh_tien": "143.166"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        33,
+        645,
+        624,
+        825
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000044",
+        "p0_b000043"
+      ],
+      "ocr_texts": [
+        "2",
+        "19.47338.946",
+        "5 SaraFOR",
+        "Chai",
+        "CHILDREN",
+        "250MG/5ML",
+        "CHAI60ML",
+        "L60120524",
+        "Han dung:17/05/2029"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Sara FOR CHILDREN (250MG/5ML - CHAI 60ML)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "19.473",
+        "thanh_tien": "38.946"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        33,
+        835,
+        620,
+        948
+      ],
+      "anchor_block_id": "p0_b000045",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000045",
+        "p0_b000049",
+        "p0_b000048",
+        "p0_b000051",
+        "p0_b000050"
+      ],
+      "ocr_texts": [
+        "55.64055.640",
+        "1",
+        "6OleXON SCHAI",
+        "Chai",
+        "90ML)",
+        "L6030525",
+        "Handung:15/05/2027"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "OleXON S (CHAI 90ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "55.640",
+        "thanh_tien": "55.640"
+      }
+    }
+  ]
+}

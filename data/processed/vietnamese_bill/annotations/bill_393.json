@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_393",
+  "sample_index": 393,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 393,
+  "source_image": "img_20251214_14h47m29s920_zae69aa2e82d3852ea45ca89e2231f80a28a820_0.jpg",
+  "image_size": {
+    "width": 838,
+    "height": 117
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Chôn chỉ (cấy chỉ)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "850.000",
+      "thanh_tien": "850.000"
+    }
+  ]
+}

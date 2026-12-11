@@ -1,0 +1,208 @@
+{
+  "bill_id": "bill_312",
+  "image_size": {
+    "width": 673,
+    "height": 507
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_07h32m17s168_xt864y24cb20b7b2324fb592de7281a20eeac50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 312,
+  "ocr_run_id": "932686e0-c27e-4433-9453-458f2796ff79",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        98,
+        617,
+        156
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.[CLC]Kham dich",
+        "1",
+        "500.000",
+        "500.000",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        162,
+        617,
+        272
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "2.Amoxicillin/Acid",
+        "166.365",
+        "15",
+        "11.091",
+        "Ciavulanic 250",
+        "Mg/31,25Mg",
+        "(G6i)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Amoxicillin/ Acid Clavulanic 250 Mg/ 31,25 Mg (Gói)",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "11.091",
+        "thanh_tien": "166.365"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        23,
+        277,
+        617,
+        362
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "3.Bufeco!100 Susp",
+        "7.437",
+        "37.185",
+        "5",
+        "200mg/10mi",
+        "Ong 10ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ống 10ml)",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "7.437",
+        "thanh_tien": "37.185"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        24,
+        364,
+        615,
+        424
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "105.224",
+        "105.224",
+        "4.FuciCORTTuyp",
+        "1",
+        "15g)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "FuciCORT (Tuýp 15g)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "105.224",
+        "thanh_tien": "105.224"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        26,
+        424,
+        615,
+        484
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "RectiofarOng",
+        "2.374",
+        "7.122",
+        "5.",
+        "3",
+        "3ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Rectiofar (Ống 3ml)",
+        "so_luong": "3",
+        "don_vi_tinh": "Ống",
+        "don_gia": "2.374",
+        "thanh_tien": "7.122"
+      }
+    }
+  ]
+}

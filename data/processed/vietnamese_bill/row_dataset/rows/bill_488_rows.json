@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_488",
+  "image_size": {
+    "width": 823,
+    "height": 489
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_15h19m28s618_690sap5bc15482ba874d1085a327292a55af700_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 488,
+  "ocr_run_id": "ce471e8d-bb9f-4a21-87a5-ea7edcfd93fb",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        29,
+        46,
+        795,
+        174
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "PAIN TAVIC 500mg",
+        "1.",
+        "Lsx412N4",
+        "Han düng:28/11/2027",
+        "203.280d",
+        "84 Vien X 2.420d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PAIN TAVIC 500mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.420",
+        "thanh_tien": "203.280"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        29,
+        245,
+        795,
+        372
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "BETASERC 24mg",
+        "2.",
+        "Han düng31/03/2028",
+        "LsX730663",
+        "56 Vien X 6.379d",
+        "357.224d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BETASERC 24mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.379",
+        "thanh_tien": "357.224"
+      }
+    }
+  ]
+}

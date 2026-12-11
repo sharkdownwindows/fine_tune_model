@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_887",
+  "sample_index": 887,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 887,
+  "source_image": "img_20251226_10h48m42s179_al1v8j098d3cd2d4ee45ce9ea659c6ea1be7050_0.jpg",
+  "image_size": {
+    "width": 517,
+    "height": 852
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRICEFIL 500mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "36.808",
+      "thanh_tien": "736.160"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEDROL 16mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "20.195"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "NEO-CODION",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.944",
+      "thanh_tien": "78.880"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ZEALARGY 10mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.885",
+      "thanh_tien": "117.700"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "DORITHRICIN",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.168",
+      "thanh_tien": "95.040"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "FLIXONE 50mcg/liều x 60 liều",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.115",
+      "thanh_tien": "101.115"
+    }
+  ]
+}

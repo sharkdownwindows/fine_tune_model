@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_060",
+  "image_size": {
+    "width": 677,
+    "height": 510
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "312926f6c84149a182948bbcfb7ec4930_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 60,
+  "ocr_run_id": "1a4367c3-de6e-4b33-9bab-d956851a4414",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        11,
+        617,
+        125
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1 ROSEPIRE3/0.02mg",
+        "L65xLF42195B",
+        "Han dung3/03/2027",
+        "5.117",
+        "429.828",
+        "8ienx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ROSEPIRE 3/0.02mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.117",
+        "thanh_tien": "429.828"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        34,
+        167,
+        617,
+        277
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.NEO PENOTRAN",
+        "Han dng1111/2027",
+        "Ls.205o",
+        "101.490",
+        "10.149",
+        "10Vinx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "NEO PENOTRAN",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.149",
+        "thanh_tien": "101.490"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        30,
+        311,
+        619,
+        462
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3 BETADINE VAGINALDOUCHE10%",
+        "125ml",
+        "1.0sx2-0388K5",
+        "Hadune03/07/2027",
+        "45.367",
+        "45.367",
+        "1Chai x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BETADINE VAGINAL DOUCHE 10% 125ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "45.367",
+        "thanh_tien": "45.367"
+      }
+    }
+  ]
+}

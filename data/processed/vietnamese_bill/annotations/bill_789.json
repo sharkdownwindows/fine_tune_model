@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_789",
+  "sample_index": 789,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 789,
+  "source_image": "img_20251224_11h38m36s238_left0868d8e7219fc943f2993c8a5ac4ab9fb20_0.jpg",
+  "image_size": {
+    "width": 976,
+    "height": 278
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám bệnh",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "13.156"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Xét nghiệm",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "8.960"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Chẩn đoán hình ảnh",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "346.480"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Thuốc",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "69.330"
+    }
+  ]
+}

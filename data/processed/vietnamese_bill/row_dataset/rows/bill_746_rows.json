@@ -1,0 +1,204 @@
+{
+  "bill_id": "bill_746",
+  "image_size": {
+    "width": 670,
+    "height": 714
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_13h48m15s498_41emm102e7655d587f4b33ac4018ed344d8c470_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 746,
+  "ocr_run_id": "501f7d08-6781-4bfa-b3eb-3cf5b6484390",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        17,
+        589,
+        113
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.IMECEFZOL.250mg",
+        "LsxC61D001",
+        "Handung10/03/2027",
+        "524.300",
+        "18.725",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "IMECEFZOL 250mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18.725",
+        "thanh_tien": "524.300"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        142,
+        587,
+        245
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.ELPERTONE300mg",
+        "Lsx4102504",
+        "Handung13/02/2028",
+        "154.000",
+        "5.500",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ELPERTONE 300mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.500",
+        "thanh_tien": "154.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        274,
+        581,
+        379
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.ZEALARGY 10mg",
+        "LosXET915E5013",
+        "Handung:14/09/2027",
+        "82.390",
+        "5.885",
+        "14 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ZEALARGY 10mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.885",
+        "thanh_tien": "82.390"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        408,
+        592,
+        516
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "4.ZINC 15mg",
+        "Handüng19/11/2028",
+        "Lsx0640",
+        "4.928",
+        "28 G6i x",
+        "137.984"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ZINC 15mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.928",
+        "thanh_tien": "137.984"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        544,
+        594,
+        663
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "5.XYPENAT75ml",
+        "Han dung06/06/2028",
+        "L6sx0040625",
+        "38.841",
+        "1 Chai x",
+        "38.841"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "XYPENAT 75ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "38.841",
+        "thanh_tien": "38.841"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_281",
+  "sample_index": 281,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 281,
+  "source_image": "img_20251211_08h51m33s907_vcdvcz41a6183fcced4e45a3dd1a997e2099f70_0.jpg",
+  "image_size": {
+    "width": 724,
+    "height": 534
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "[Cổng Xông - Dịch vụ] Vinsalmol + Pulmicort + NaCl",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "119.200",
+      "thanh_tien": "119.200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Augmentin 250MG/31,25MG (GÓI)",
+      "so_luong": "9",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "11.417",
+      "thanh_tien": "102.753"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Bioflora 100MG (GÓI)",
+      "so_luong": "6",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.885",
+      "thanh_tien": "35.310"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Breezol 2mg/5ml (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "41.730",
+      "thanh_tien": "41.730"
+    }
+  ]
+}

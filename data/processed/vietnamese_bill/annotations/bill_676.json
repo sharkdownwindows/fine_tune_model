@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_676",
+  "sample_index": 676,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 676,
+  "source_image": "img_20251221_16h00m30s958_w7lumudda74d1ca10c4670a8332b15cd042d080_0.jpg",
+  "image_size": {
+    "width": 761,
+    "height": 347
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Spulit 100mg (1227 - 0065)",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.622",
+      "thanh_tien": "93.732"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Meclon (0327 - B247381)",
+      "so_luong": "10",
+      "don_vi_tinh": "viên",
+      "don_gia": "26.215",
+      "thanh_tien": "262.150"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Abbon health daily feminine wash [MP]",
+      "so_luong": "1",
+      "don_vi_tinh": "chai",
+      "don_gia": "270.000",
+      "thanh_tien": "270.000"
+    }
+  ]
+}

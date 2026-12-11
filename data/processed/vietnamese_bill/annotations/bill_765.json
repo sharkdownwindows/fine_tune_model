@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_765",
+  "sample_index": 765,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 765,
+  "source_image": "img_20251223_23h41m52s766_w60e4k201a1ec457ca486fa87e66f30e1df15c0_0.jpg",
+  "image_size": {
+    "width": 919,
+    "height": 619
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Celebrex (Celecoxib - 200mg)",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14,000",
+      "thanh_tien": "84,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Efferalgan(Paracetamol - 500mg)",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,200",
+      "thanh_tien": "19,200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Materazzi(Eperison - 50mg)",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,800",
+      "thanh_tien": "10,800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Ostocare (Calcigluconat/Calcitriol - 500mg 250UI)",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,100",
+      "thanh_tien": "24,600"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,800",
+      "thanh_tien": "8,400"
+    }
+  ]
+}

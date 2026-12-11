@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_446",
+  "sample_index": 446,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 446,
+  "source_image": "img_20251215_15h14m42s200_hmeunsd74bc8f7823345cc90ee15ceff782f480_0.jpg",
+  "image_size": {
+    "width": 687,
+    "height": 129
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Metaxidox [KDNT] 500mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.426",
+      "thanh_tien": "445.560"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Livernin-DH [KDNT] 500mg/5ml",
+      "so_luong": "30",
+      "don_vi_tinh": "Ống",
+      "don_gia": "6.741",
+      "thanh_tien": "202.230"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "bill_id": "bill_462",
+  "image_size": {
+    "width": 1118,
+    "height": 471
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_21h34m02s112_a4hywcafa760687c344185ba02547235562bde0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 462,
+  "ocr_run_id": "91d33615-6955-40f9-b21b-853595c525ab",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        72,
+        47,
+        934,
+        169
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.7895,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1Pro-acidolplusL0 1L241.500241.500",
+        "100G)",
+        "L621-25",
+        "Handüng:24/08/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Pro-acidol plus (LỌ 100G)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "241.500",
+        "thanh_tien": "241.500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        70,
+        173,
+        909,
+        296
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000007",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "23.100",
+        "DecoLIC24MG",
+        "10",
+        "2.310",
+        "2",
+        "Goi",
+        "(G61)",
+        "16:002125",
+        "Handung:21/08/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DecoLIC 24MG (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "2.310",
+        "thanh_tien": "23.100"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        68,
+        303,
+        909,
+        462
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "52.800",
+        "10",
+        "5.280",
+        "Atisyrup Zinc",
+        "3",
+        "Ong",
+        "OMG/5ML-ONG",
+        "SML)",
+        "L6:5519",
+        "Han düng:22/07/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Atisyrup Zinc (10MG/5ML - ỐNG 5ML)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.280",
+        "thanh_tien": "52.800"
+      }
+    }
+  ]
+}

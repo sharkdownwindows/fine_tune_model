@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_093",
+  "sample_index": 93,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 93,
+  "source_image": "62e13ec572914dfaa55b5860c81f79920_0.jpg",
+  "image_size": {
+    "width": 766,
+    "height": 423
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Siêu âm Doppler u tuyến, hạch vùng cổ",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "250.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng FT4 (Free Thyroxine) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "125.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Định lượng TSH (Thyroid Stimulating hormone) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "125.000"
+    }
+  ]
+}

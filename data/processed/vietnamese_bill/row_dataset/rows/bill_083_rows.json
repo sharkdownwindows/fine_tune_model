@@ -1,0 +1,213 @@
+{
+  "bill_id": "bill_083",
+  "image_size": {
+    "width": 598,
+    "height": 534
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "549410e1fe2f4ecd9a75cd24be73d4160_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 83,
+  "ocr_run_id": "c3fbbc19-7a79-4ab7-a57e-b28b78f999cb",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        13,
+        72,
+        554,
+        143
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Attom",
+        "1",
+        "143.500",
+        "4.950",
+        "Vien",
+        "30"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Attom",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.950",
+        "thanh_tien": "148.500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        156,
+        556,
+        236
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "BV Lastin 20mg",
+        "2",
+        "752-10",
+        "2.508",
+        "Vien",
+        "30"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BV Lastin 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.508",
+        "thanh_tien": "75.240"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        4,
+        250,
+        557,
+        330
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "Aithax120mg",
+        "3",
+        "85.005",
+        "5.071",
+        "Vien",
+        "15"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Althax 120mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.671",
+        "thanh_tien": "85.065"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        8,
+        347,
+        557,
+        425
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000028",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "Neutasol-tuyp30g",
+        "4",
+        "25.953",
+        "25.953",
+        "1",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Neutasol - tuýp 30g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "25.953",
+        "thanh_tien": "25.953"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        8,
+        438,
+        557,
+        521
+      ],
+      "anchor_block_id": "p0_b000033",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000035",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "Balm200ml-Neutraderm",
+        "5",
+        "399.202",
+        "399.202",
+        "Tuyp",
+        "1"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Balm 200ml - Neutraderm",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "399.202",
+        "thanh_tien": "399.202"
+      }
+    }
+  ]
+}

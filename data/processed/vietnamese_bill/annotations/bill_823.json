@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_823",
+  "sample_index": 823,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 823,
+  "source_image": "img_20251224_22h38m06s324_gnjho3792b1c83be2b4d0b96e02665790cae960_0.jpg",
+  "image_size": {
+    "width": 638,
+    "height": 513
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Nội soi tai",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "180.000",
+      "thanh_tien": "180.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "66.854",
+      "thanh_tien": "66.854"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Fosmitic 30mg/Ml (Lọ 10ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "94.160",
+      "thanh_tien": "94.160"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Quincef 125mg/5ml (Chai 50ml)",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "79.715",
+      "thanh_tien": "159.430"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_237",
+  "sample_index": 237,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 237,
+  "source_image": "d9a3375e92ca414390f60a30d39f5cc00_0.jpg",
+  "image_size": {
+    "width": 1038,
+    "height": 400
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Estor 40mg (Esomeprazol) (H/28) (1051050-30452)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18,000",
+      "thanh_tien": "540,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DAFLON H/60 (450 Diosmin / 50 Hesperidin) (1051039-INTC00172)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,300",
+      "thanh_tien": "53,000"
+    }
+  ]
+}

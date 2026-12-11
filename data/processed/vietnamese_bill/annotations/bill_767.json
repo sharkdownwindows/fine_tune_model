@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_767",
+  "sample_index": 767,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 767,
+  "source_image": "img_20251224_05h21m28s737_u866gt2c78569417c545fc938217f1cfb74f740_0.jpg",
+  "image_size": {
+    "width": 621,
+    "height": 272
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Siêu âm Doppler tim, van tim",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "240,000",
+      "thanh_tien": "240,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siêu âm ổ bụng (gan, mật, tuỵ, lách, thận, bàng quang)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "120,000",
+      "thanh_tien": "120,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Điện tim thường",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "45,000",
+      "thanh_tien": "45,000"
+    }
+  ]
+}

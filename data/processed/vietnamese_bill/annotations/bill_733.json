@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_733",
+  "sample_index": 733,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 733,
+  "source_image": "img_20251223_08h59m03s887_cj2s3za4e1c7ed24e545fe937898aafad2d6da0_0.jpg",
+  "image_size": {
+    "width": 1133,
+    "height": 502
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "GroWell",
+      "so_luong": "2,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.500",
+      "thanh_tien": "9.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Enterogermina Gut Restore 4 B/5ml",
+      "so_luong": "1,0",
+      "don_vi_tinh": "Ống",
+      "don_gia": "15.000",
+      "thanh_tien": "15.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nospa 40mg",
+      "so_luong": "2,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.000",
+      "thanh_tien": "2.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Esolona 40 mg",
+      "so_luong": "1,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.800",
+      "thanh_tien": "2.800"
+    }
+  ]
+}

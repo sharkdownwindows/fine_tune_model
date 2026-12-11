@@ -1,0 +1,91 @@
+{
+  "bill_id": "bill_111",
+  "image_size": {
+    "width": 780,
+    "height": 460
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7075e40bda2d4f15be3d22b75ab047620_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 111,
+  "ocr_run_id": "7fa359ea-1a50-4531-9917-a37789c19f59",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        41,
+        755,
+        161
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "HEPA TAF 25mg",
+        "1.",
+        "Losx020225",
+        "Handüng20/02/2028",
+        "2.067.240d",
+        "84Vien X 24.610 d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HEPA TAF 25mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.610",
+        "thanh_tien": "2.067.240"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        227,
+        755,
+        350
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.PITATOR TABLETS 2mg",
+        "LsXP121016",
+        "Handüng31/08/2028",
+        "84Vien X12.819d",
+        "1.076.796d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PITATOR TABLETS 2mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.819",
+        "thanh_tien": "1.076.796"
+      }
+    }
+  ]
+}

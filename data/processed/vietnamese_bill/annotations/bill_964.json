@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_964",
+  "sample_index": 964,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 964,
+  "source_image": "img_20251228_22h07m50s053_kas0yybffcb6905fd0477b8581b23ca42b433f0_0.jpg",
+  "image_size": {
+    "width": 829,
+    "height": 620
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "COVERSYL PLUS ARGININE 5/1.25mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "194.740"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CONCOR COR 2.5mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.462",
+      "thanh_tien": "48.468"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SULPIRID 50mg Danapha",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "403",
+      "thanh_tien": "11.284"
+    }
+  ]
+}

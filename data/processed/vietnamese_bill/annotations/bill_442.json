@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_442",
+  "sample_index": 442,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 442,
+  "source_image": "img_20251215_14h26m52s359_qg1jr982e5783e7f5c4b15aba36e65417089960_0.jpg",
+  "image_size": {
+    "width": 632,
+    "height": 398
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ARCOXIA 90MG ORGANON 3X10",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "21,200",
+      "thanh_tien": "212,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MYONAL 50MG EISAI 3X10",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,030",
+      "thanh_tien": "100,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "STADNEX 20MG STELLA CAP 4X7",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,830",
+      "thanh_tien": "48,300"
+    }
+  ]
+}

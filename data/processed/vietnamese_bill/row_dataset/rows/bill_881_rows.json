@@ -1,0 +1,56 @@
+{
+  "bill_id": "bill_881",
+  "image_size": {
+    "width": 877,
+    "height": 168
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_08h23m01s759_qve60y2ca3a5c093564234b7c1ec1d703fa8f70_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 881,
+  "ocr_run_id": "5050a07c-7c0c-461c-acce-e47054a02235",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        76,
+        847,
+        142
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.Dai goi conep2ben.-Cai-SLN.",
+        "233.766",
+        "x233.766",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Đai gối có nẹp 2 bên",
+        "so_luong": "1",
+        "don_vi_tinh": "Cái",
+        "don_gia": "233,766",
+        "thanh_tien": "233.766"
+      }
+    }
+  ]
+}

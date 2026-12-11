@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_382",
+  "sample_index": 382,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 382,
+  "source_image": "img_20251214_09h16m29s119_tojhre1d2838513b944efeb4f84b372f7389750_0.jpg",
+  "image_size": {
+    "width": 612,
+    "height": 559
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "IMECELFZOL 250mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.725",
+      "thanh_tien": "786.450"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEDROL 4mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "47.460"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BLUECEZINE 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.168",
+      "thanh_tien": "116.704"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NEO-CODION",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.944",
+      "thanh_tien": "165.648"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "ELPERTONE 300mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.500",
+      "thanh_tien": "154.000"
+    }
+  ]
+}

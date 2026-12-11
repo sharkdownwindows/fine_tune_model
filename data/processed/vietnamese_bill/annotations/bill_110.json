@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_110",
+  "sample_index": 110,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 110,
+  "source_image": "7010b05d1172418088ef3127d6915adf0_0.jpg",
+  "image_size": {
+    "width": 497,
+    "height": 610
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MINAXEN 50mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "20.865",
+      "thanh_tien": "292.110"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ITRACONAZOLE 100mg hard capsules Liconsa",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14.017",
+      "thanh_tien": "280.340"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BILAZIN 20mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.309",
+      "thanh_tien": "260.652"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ZINC 15mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.928",
+      "thanh_tien": "137.984"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "A.T KETOCONAZOLE 2% 10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "4.532",
+      "thanh_tien": "4.532"
+    }
+  ]
+}

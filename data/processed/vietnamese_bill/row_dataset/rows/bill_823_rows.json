@@ -1,0 +1,235 @@
+{
+  "bill_id": "bill_823",
+  "image_size": {
+    "width": 638,
+    "height": 513
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_22h38m06s324_gnjho3792b1c83be2b4d0b96e02665790cae960_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 823,
+  "ocr_run_id": "f7ea3307-a24c-426e-9d87-2e3ddf6fdc7a",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        103,
+        613,
+        164
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.[CLC]Kham dich",
+        "1",
+        "500.000",
+        "500.000",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        166,
+        611,
+        204
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2.Ni soi tai",
+        "180.000",
+        "+",
+        "180.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Nội soi tai",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "180.000",
+        "thanh_tien": "180.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        39,
+        210,
+        611,
+        245
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.skhäm benh",
+        "1",
+        "5.000",
+        "5.000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        39,
+        254,
+        609,
+        341
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "4.DesTACURE",
+        "1",
+        "66.854",
+        "66.854",
+        "2,5MG/5ML-",
+        "CHAI60ML)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "66.854",
+        "thanh_tien": "66.854"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        40,
+        348,
+        609,
+        404
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "5.Fosmitic30mg/Ml",
+        "94.160",
+        "1",
+        "94.160",
+        "Lo10ml"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Fosmitic 30mg/Ml (Lọ 10ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "94.160",
+        "thanh_tien": "94.160"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        40,
+        409,
+        608,
+        498
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "6.Quincef",
+        "2",
+        "79.715",
+        "159.430",
+        "125mg/5mlChal",
+        "50ml)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Quincef 125mg/5ml (Chai 50ml)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "79.715",
+        "thanh_tien": "159.430"
+      }
+    }
+  ]
+}

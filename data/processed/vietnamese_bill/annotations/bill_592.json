@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_592",
+  "sample_index": 592,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 592,
+  "source_image": "img_20251218_17h28m57s950_cuaalya8b77107f03e40cda12a78b741e23b130_0.jpg",
+  "image_size": {
+    "width": 755,
+    "height": 378
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BLUECEZINE 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.168",
+      "thanh_tien": "116.704"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MONITAZONE NASAL SPRAY 50mcg/nhát xịt 140 nhát xịt",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "175.235",
+      "thanh_tien": "175.235"
+    }
+  ]
+}

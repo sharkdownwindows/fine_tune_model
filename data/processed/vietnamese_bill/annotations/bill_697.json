@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_697",
+  "sample_index": 697,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 697,
+  "source_image": "img_20251222_07h28m55s187_hwxsr0e957d68933244eebbf6bd792b9fe15df0_0.jpg",
+  "image_size": {
+    "width": 652,
+    "height": 435
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.629",
+      "thanh_tien": "101.629"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "53.500"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+      "so_luong": "10",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "4.851",
+      "thanh_tien": "48.510"
+    }
+  ]
+}

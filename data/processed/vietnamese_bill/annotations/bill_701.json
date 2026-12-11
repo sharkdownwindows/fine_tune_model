@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_701",
+  "sample_index": 701,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 701,
+  "source_image": "img_20251222_09h51m03s876_2y6e3o6f741c45ba7d42b5b06229e184f2e1710_0.jpg",
+  "image_size": {
+    "width": 683,
+    "height": 815
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESPACOX 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.523",
+      "thanh_tien": "133.322"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SCOLANZO 30mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.112",
+      "thanh_tien": "141.568"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PHARMACLOFEN 10mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.860",
+      "thanh_tien": "160.160"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "CALCIUMZINDO 500mg/200IU",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "221.760"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "TEBANTIN 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.500",
+      "thanh_tien": "308.000"
+    }
+  ]
+}

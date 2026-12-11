@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_920",
+  "sample_index": 920,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 920,
+  "source_image": "img_20251226_22h16m03s248_breasua6e8c2bab3474604a31ae786c7d4196d0_0.jpg",
+  "image_size": {
+    "width": 628,
+    "height": 311
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BETADIN VAGINAL SOL 125ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "64,000",
+      "thanh_tien": "64,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "FLUOMIZIN 10MG",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "23,000",
+      "thanh_tien": "138,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MYCORIL 500MG",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "69,400",
+      "thanh_tien": "138,800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "DIFLUCAN 150MG",
+      "so_luong": "1",
+      "don_vi_tinh": "Viên",
+      "don_gia": "175,000",
+      "thanh_tien": "175,000"
+    }
+  ]
+}

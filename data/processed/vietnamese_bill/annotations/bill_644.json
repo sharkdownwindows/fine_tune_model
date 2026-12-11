@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_644",
+  "sample_index": 644,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 644,
+  "source_image": "img_20251220_13h22m28s559_m3kd8b702b0c6b88214f27874c3ff3cef8cd7f0_0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 330
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Atersin (Ống 5ml)",
+      "so_luong": "3",
+      "don_vi_tinh": "Ống",
+      "don_gia": "3.520",
+      "thanh_tien": "10.560"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Hidrasec 10MG INFANTS (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.383",
+      "thanh_tien": "53.830"
+    }
+  ]
+}

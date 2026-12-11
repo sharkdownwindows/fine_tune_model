@@ -1,0 +1,104 @@
+{
+  "bill_id": "bill_446",
+  "image_size": {
+    "width": 687,
+    "height": 129
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_15h14m42s200_hmeunsd74bc8f7823345cc90ee15ceff782f480_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 446,
+  "ocr_run_id": "6c9e1a60-3c38-47e7-925b-f2550a2e1de0",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        46,
+        33,
+        676,
+        79
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "7.426",
+        "60",
+        "Vien",
+        "Metaxidox[KDNT]",
+        "445.560",
+        "9H.",
+        "500mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Metaxidox [KDNT] 500mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.426",
+        "thanh_tien": "445.560"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        77,
+        676,
+        124
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "6.741",
+        "Ong",
+        "30",
+        "2",
+        "Livermin-DH [KDNT]",
+        "202.230",
+        "500mg/5ml"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Livernin-DH [KDNT] 500mg/5ml",
+        "so_luong": "30",
+        "don_vi_tinh": "Ống",
+        "don_gia": "6.741",
+        "thanh_tien": "202.230"
+      }
+    }
+  ]
+}

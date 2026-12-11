@@ -1,0 +1,107 @@
+{
+  "bill_id": "bill_614",
+  "image_size": {
+    "width": 734,
+    "height": 424
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251219_10h14m23s544_oj7e0mdd9d1442faa64985af29aa2096d059820_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 614,
+  "ocr_run_id": "3c3afa87-2b5e-451f-90b8-83b6b175de94",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        34,
+        99,
+        682,
+        217
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "ZELFAMOX875/125DT",
+        "1",
+        "S616:250658-Handung:19/09/2027",
+        "10",
+        "Vien",
+        "17.120",
+        "171.200"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ZELFAMOX 875/125 DT",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.120",
+        "thanh_tien": "171.200"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        30,
+        240,
+        684,
+        406
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "USARALPHAR8400UI-GOI",
+        "2",
+        "1G",
+        "S616:7351025-Handung:23/07/2027",
+        "Goi",
+        "8.560",
+        "10",
+        "85.600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "USARALPHAR 8400 UI - GÓI 1G",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "8.560",
+        "thanh_tien": "85.600"
+      }
+    }
+  ]
+}

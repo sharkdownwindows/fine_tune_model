@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_325",
+  "image_size": {
+    "width": 754,
+    "height": 499
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_14h09m48s191_oy1grfcf2bfc7da6734deca9d2ac39c08e117f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 325,
+  "ocr_run_id": "dc3ba4c3-d94c-4966-913b-ed0a7d2a5653",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        17,
+        658,
+        130
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.DAFLON1000mg",
+        "L6sx6116628",
+        "Han dung01/02/2029",
+        "230.524",
+        "8.233",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "DAFLON 1000mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.233",
+        "thanh_tien": "230.524"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        23,
+        162,
+        658,
+        288
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "10g/15ml200ml",
+        "2.DURHALAC",
+        "L.0577853",
+        "Han ding.",
+        "92.020",
+        "92.020",
+        "1Chai x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DUPHALAC 10g/15ml-200ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "92.020",
+        "thanh_tien": "92.020"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        24,
+        322,
+        659,
+        444
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3.HEALIT 5g",
+        "sxV090525",
+        "Han dung31/05/2028",
+        "309.750",
+        "309.750",
+        "1Tuyp x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "HEALIT 5g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "309.750",
+        "thanh_tien": "309.750"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_352",
+  "sample_index": 352,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 352,
+  "source_image": "img_20251213_08h27m04s384_wz3yczd9ab2372f14149feb33b060096bc05630_0.jpg",
+  "image_size": {
+    "width": 643,
+    "height": 652
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VINOCYCLIN 100MG",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.836",
+      "thanh_tien": "332.556"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "251.664"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "197.736"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Skarfix TX cream 15g - Fixderma",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "273.142",
+      "thanh_tien": "273.142"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Aqua Sun Serum SPF50/PA 70ml - Tenamyd",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "536.093",
+      "thanh_tien": "536.093"
+    }
+  ]
+}

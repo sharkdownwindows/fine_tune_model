@@ -1,0 +1,59 @@
+{
+  "bill_id": "bill_139",
+  "image_size": {
+    "width": 846,
+    "height": 173
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7f4863156e664c10a9b88173194338c50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 139,
+  "ocr_run_id": "6263af85-31cf-4164-969f-747bf902e9a5",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        94,
+        74,
+        814,
+        156
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1UTROGESTAN200MG.(0827-244921",
+        "158.870",
+        "15.887",
+        "10",
+        "vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "UTROGESTAN 200MG.(0827 - 244921)",
+        "so_luong": "10",
+        "don_vi_tinh": "viên",
+        "don_gia": "15.887",
+        "thanh_tien": "158.870"
+      }
+    }
+  ]
+}

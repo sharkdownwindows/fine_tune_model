@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_231",
+  "image_size": {
+    "width": 528,
+    "height": 132
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d43a4a19c7ef4d4bb01263972b5d16530_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 231,
+  "ocr_run_id": "a6c08db1-921c-4c5c-a6cb-aa90c1de6d87",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        50,
+        9,
+        482,
+        78
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "343.000",
+        "14Vien",
+        "1",
+        "Augmentin 1gvien",
+        "Amoxicillin 875mgAcid",
+        "clavulanic125mg"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 1g (viên)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "343,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        42,
+        73,
+        482,
+        129
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "93.345",
+        "7Vien",
+        "2.Aerius5mg",
+        "Desioratadin 5ing"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Aerius 5mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "93,345"
+      }
+    }
+  ]
+}

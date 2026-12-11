@@ -1,0 +1,64 @@
+{
+  "bill_id": "bill_850",
+  "image_size": {
+    "width": 933,
+    "height": 296
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_15h50m18s832_vs5sz4c1d1a608fdf64d778bb555418f406bcf0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 850,
+  "ocr_run_id": "41cc147b-d4ad-46f9-ac4e-22eeaa125b88",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        142,
+        919,
+        281
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Crestor20mg",
+        "1",
+        "478.380",
+        "5%",
+        "15.946",
+        "Vien 30",
+        "S616Sv645-Handung19/02/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Crestor 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.946",
+        "thanh_tien": "478.380"
+      }
+    }
+  ]
+}

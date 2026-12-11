@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_510",
+  "sample_index": 510,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 510,
+  "source_image": "img_20251216_21h40m09s300_rg3d56e7edfaee521b4d23b5ab1a501fe8ad5f0_0.jpg",
+  "image_size": {
+    "width": 947,
+    "height": 599
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1053150-INTC00384)",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,750",
+      "thanh_tien": "23,750"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TELFAST HD 180mg (Fexofenadin hydroclorid) H/30 (1053282-INTC01103)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.250",
+      "thanh_tien": "78,750"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Dexipharm 15mg (Dextromethorphan ) (H/100) (1048952-30331)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "800",
+      "thanh_tien": "24,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NASONEX 60 Sprays (Mometasone 0,05%) (1053003-INTC00411)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "242.500",
+      "thanh_tien": "242,500"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_288",
+  "sample_index": 288,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 288,
+  "source_image": "img_20251211_10h23m34s227_5ip8pv3e138d111ed847c1aa1cac33482b69180_0.jpg",
+  "image_size": {
+    "width": 782,
+    "height": 217
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CANDID EAR DROPS 15ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Hop",
+      "don_gia": "46,000",
+      "thanh_tien": "46,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PMC TAM BONG TRE EM",
+      "so_luong": "1",
+      "don_vi_tinh": "Goi",
+      "don_gia": "22,000",
+      "thanh_tien": "22,000"
+    }
+  ]
+}

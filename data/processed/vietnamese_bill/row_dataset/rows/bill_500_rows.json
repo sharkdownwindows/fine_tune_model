@@ -1,0 +1,198 @@
+{
+  "bill_id": "bill_500",
+  "image_size": {
+    "width": 685,
+    "height": 807
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_20h16m36s382_3afvfybc6565dac9944f41bb8a5da5df449b410_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 500,
+  "ocr_run_id": "bf7b9309-87d9-42ee-9e48-e75fb247e8cb",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        29,
+        666,
+        126
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.PHLEBODIA600mg",
+        "Handüng30/04/2030",
+        "LsX73168",
+        "42 Vien X7.293d",
+        "306.306d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PHLEBODIA 600mg",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.293",
+        "thanh_tien": "306.306"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        175,
+        666,
+        274
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "GIKORCEN 120mg",
+        "2.",
+        "Handüng26/05/2028",
+        "LsX5662506",
+        "28VienX6.420d",
+        "179.760d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "GIKORCEN 120mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.420",
+        "thanh_tien": "179.760"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        324,
+        663,
+        420
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "GRAZYME",
+        "3.",
+        "Handüng08/10/2027",
+        "LsXAC250195A",
+        "28 Vien X 3.740d",
+        "104.720d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GRAZYME",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.740",
+        "thanh_tien": "104.720"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        470,
+        666,
+        570
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4.VINSALAMIN 500mg",
+        "Handüng14/09/2028",
+        "LsX259005",
+        "28Vien X7.383d",
+        "206.724d"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "VINSALAMIN 500mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.383",
+        "thanh_tien": "206.724"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        618,
+        666,
+        719
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "5.HEALIT5g",
+        "Handung31/05/2028",
+        "LsxV090525",
+        "1 TuypX309.750d",
+        "309.750d"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "HEALIT 5g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "309.750",
+        "thanh_tien": "309.750"
+      }
+    }
+  ]
+}

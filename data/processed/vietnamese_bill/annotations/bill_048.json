@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_048",
+  "sample_index": 48,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 48,
+  "source_image": "2460c9acda9744a286b1499a855764280_0.jpg",
+  "image_size": {
+    "width": 1163,
+    "height": 473
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Augmentin 250mg",
+      "so_luong": "6,0",
+      "don_vi_tinh": "Gói",
+      "don_gia": "12.500",
+      "thanh_tien": "75.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Alpha Chymotrypsin choay",
+      "so_luong": "6,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.500",
+      "thanh_tien": "15.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Prospan 75ml",
+      "so_luong": "1,0",
+      "don_vi_tinh": "Chai",
+      "don_gia": "73.000",
+      "thanh_tien": "73.000"
+    }
+  ]
+}

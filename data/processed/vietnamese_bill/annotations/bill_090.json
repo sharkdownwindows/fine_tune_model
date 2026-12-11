@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_090",
+  "sample_index": 90,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 90,
+  "source_image": "611a0e973fdc4f46803aece8d2433d610_0.jpg",
+  "image_size": {
+    "width": 937,
+    "height": 309
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Nội hô hấp",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "129.400"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Dengue NS1 Ag test nhanh. [ không chỉ định đồng thời Dengue IgM/ IgG]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "76.500"
+    },
+    {
+      "stt": "1",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi bằng máy đếm Laser",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "45.300"
+    }
+  ]
+}

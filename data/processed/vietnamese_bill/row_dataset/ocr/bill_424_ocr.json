@@ -1,0 +1,315 @@
+{
+  "schema_version": "document-2.0",
+  "receipt_id": "bcfd2315-9511-409f-b9d2-5c0ba1c2fcf7",
+  "ocr_run_id": "ef62ce7c-2ccd-45ec-9fdb-736c154d1e49",
+  "pages": [
+    {
+      "page_index": 0,
+      "evidence": {
+        "schema_version": "1.3",
+        "receipt_id": "bcfd2315-9511-409f-b9d2-5c0ba1c2fcf7",
+        "ocr_run_id": "ef62ce7c-2ccd-45ec-9fdb-736c154d1e49",
+        "engine": {
+          "name": "paddleocr",
+          "version": "3.0.3"
+        },
+        "image": {
+          "width_px": 887,
+          "height_px": 509
+        },
+        "blocks": [
+          {
+            "block_id": "p0_b000000",
+            "text": "Noi dung",
+            "confidence": 0.924465,
+            "polygon": [
+              {
+                "x": 0.443067,
+                "y": 0.017682
+              },
+              {
+                "x": 0.609921,
+                "y": 0.02554
+              },
+              {
+                "x": 0.608794,
+                "y": 0.094303
+              },
+              {
+                "x": 0.441939,
+                "y": 0.084479
+              }
+            ],
+            "reading_order": 0
+          },
+          {
+            "block_id": "p0_b000001",
+            "text": "Calcium Hasan 250mg150mg+1470mg",
+            "confidence": 0.940239,
+            "polygon": [
+              {
+                "x": 0.118377,
+                "y": 0.113949
+              },
+              {
+                "x": 0.684329,
+                "y": 0.11002
+              },
+              {
+                "x": 0.684329,
+                "y": 0.168959
+              },
+              {
+                "x": 0.118377,
+                "y": 0.174853
+              }
+            ],
+            "reading_order": 1
+          },
+          {
+            "block_id": "p0_b000002",
+            "text": "(Hasan-dermapharm,VN-9.996",
+            "confidence": 0.939464,
+            "polygon": [
+              {
+                "x": 0.120631,
+                "y": 0.19057
+              },
+              {
+                "x": 0.577227,
+                "y": 0.170923
+              },
+              {
+                "x": 0.578354,
+                "y": 0.223969
+              },
+              {
+                "x": 0.120631,
+                "y": 0.24165
+              }
+            ],
+            "reading_order": 2
+          },
+          {
+            "block_id": "p0_b000003",
+            "text": "Dinh luong FT3(Free Triiodothyronine[Mau]-13,460",
+            "confidence": 0.925761,
+            "polygon": [
+              {
+                "x": 0.116122,
+                "y": 0.255403
+              },
+              {
+                "x": 0.910936,
+                "y": 0.24165
+              },
+              {
+                "x": 0.910936,
+                "y": 0.302554
+              },
+              {
+                "x": 0.116122,
+                "y": 0.316306
+              }
+            ],
+            "reading_order": 3
+          },
+          {
+            "block_id": "p0_b000004",
+            "text": "Dinh luong FT4(FreeThyroxine)[Mau]-13,460",
+            "confidence": 0.931413,
+            "polygon": [
+              {
+                "x": 0.116122,
+                "y": 0.347741
+              },
+              {
+                "x": 0.81398,
+                "y": 0.335953
+              },
+              {
+                "x": 0.815107,
+                "y": 0.400786
+              },
+              {
+                "x": 0.116122,
+                "y": 0.412574
+              }
+            ],
+            "reading_order": 4
+          },
+          {
+            "block_id": "p0_b000005",
+            "text": "Dinh lugng TSH(Thyroid Stimulating hormone[Mau]",
+            "confidence": 0.947341,
+            "polygon": [
+              {
+                "x": 0.117249,
+                "y": 0.436149
+              },
+              {
+                "x": 0.897407,
+                "y": 0.436149
+              },
+              {
+                "x": 0.897407,
+                "y": 0.499018
+              },
+              {
+                "x": 0.117249,
+                "y": 0.499018
+              }
+            ],
+            "reading_order": 5
+          },
+          {
+            "block_id": "p0_b000006",
+            "text": "12.340",
+            "confidence": 0.950418,
+            "polygon": [
+              {
+                "x": 0.119504,
+                "y": 0.506876
+              },
+              {
+                "x": 0.219842,
+                "y": 0.506876
+              },
+              {
+                "x": 0.219842,
+                "y": 0.555992
+              },
+              {
+                "x": 0.119504,
+                "y": 0.555992
+              }
+            ],
+            "reading_order": 6
+          },
+          {
+            "block_id": "p0_b000007",
+            "text": "KHAMNQITIET(S6310)-10,120",
+            "confidence": 0.896131,
+            "polygon": [
+              {
+                "x": 0.114994,
+                "y": 0.561886
+              },
+              {
+                "x": 0.643743,
+                "y": 0.56778
+              },
+              {
+                "x": 0.643743,
+                "y": 0.634578
+              },
+              {
+                "x": 0.114994,
+                "y": 0.628684
+              }
+            ],
+            "reading_order": 7
+          },
+          {
+            "block_id": "p0_b000008",
+            "text": "Levothyrox75mcgMerck,Duc)-8,109",
+            "confidence": 0.945266,
+            "polygon": [
+              {
+                "x": 0.119504,
+                "y": 0.671906
+              },
+              {
+                "x": 0.676437,
+                "y": 0.669941
+              },
+              {
+                "x": 0.676437,
+                "y": 0.722986
+              },
+              {
+                "x": 0.119504,
+                "y": 0.724951
+              }
+            ],
+            "reading_order": 8
+          },
+          {
+            "block_id": "p0_b000009",
+            "text": "SaVi Losartan 100100mg(Savipharm.VN)-16.800",
+            "confidence": 0.912368,
+            "polygon": [
+              {
+                "x": 0.120631,
+                "y": 0.766208
+              },
+              {
+                "x": 0.847802,
+                "y": 0.766208
+              },
+              {
+                "x": 0.847802,
+                "y": 0.811395
+              },
+              {
+                "x": 0.120631,
+                "y": 0.811395
+              }
+            ],
+            "reading_order": 9
+          },
+          {
+            "block_id": "p0_b000010",
+            "text": "Stavacor 2OmgCong ty TNHH Sinh duqc pham Hera,VN",
+            "confidence": 0.905978,
+            "polygon": [
+              {
+                "x": 0.114994,
+                "y": 0.852652
+              },
+              {
+                "x": 0.941375,
+                "y": 0.850688
+              },
+              {
+                "x": 0.941375,
+                "y": 0.909627
+              },
+              {
+                "x": 0.114994,
+                "y": 0.911591
+              }
+            ],
+            "reading_order": 10
+          },
+          {
+            "block_id": "p0_b000011",
+            "text": "-35,560",
+            "confidence": 0.952199,
+            "polygon": [
+              {
+                "x": 0.118377,
+                "y": 0.915521
+              },
+              {
+                "x": 0.239008,
+                "y": 0.923379
+              },
+              {
+                "x": 0.23788,
+                "y": 0.978389
+              },
+              {
+                "x": 0.117249,
+                "y": 0.972495
+              }
+            ],
+            "reading_order": 11
+          }
+        ],
+        "average_confidence": 0.93092,
+        "duration_ms": 1255
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "bill_id": "bill_344",
+  "image_size": {
+    "width": 722,
+    "height": 192
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_19h29m37s325_kromhbd67935c1df9a4872b8e92cb274e61be20_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 344,
+  "ocr_run_id": "a25c58e0-93de-4ea2-b1e5-182fadc1f7e3",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        11,
+        645,
+        132
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.MEDORAL0.2%250ml",
+        "Lsx0691125",
+        "Han dung03/11/2027",
+        "95.230",
+        "95.230",
+        "1 Chai x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MEDORAL 0.2% 250ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "95.230",
+        "thanh_tien": "95.230"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_484",
+  "sample_index": 484,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 484,
+  "source_image": "img_20251216_14h09m51s746_6m5rmmc56d74fbdefe4cc28e69bb68733c47d50_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 833
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Nasargum 6mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.010",
+      "thanh_tien": "154.140"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Attom",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "148.500"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Sagamome - tuýp 20g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "56.710",
+      "thanh_tien": "56.710"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Kem bôi điều trị bệnh chàm và kích ứng da (Dexem Cream)",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "310.300",
+      "thanh_tien": "310.300"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Avacne SERUM 30ml - Auvi",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "624.024",
+      "thanh_tien": "624.024"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Dermacos anti-acne SPOT GEL 15ml - Farmona",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "229.019",
+      "thanh_tien": "229.019"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_646",
+  "sample_index": 646,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 646,
+  "source_image": "img_20251220_16h33m17s586_0uw3a6309c6946e5c343f0bc6f1afde78403c10_0.jpg",
+  "image_size": {
+    "width": 950,
+    "height": 530
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Leolen (Cytidine-5mg + Uridine-3mg - 5mg+3mg)",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,900",
+      "thanh_tien": "548,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "NEUROpentin(Gabapentin - 300mg)",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,400",
+      "thanh_tien": "716,800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Moriamin(Acid amin 8 loại và vit - )",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,300",
+      "thanh_tien": "481,600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Etoxib(Etoricoxib - 60mg)",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,700",
+      "thanh_tien": "375,200"
+    }
+  ]
+}

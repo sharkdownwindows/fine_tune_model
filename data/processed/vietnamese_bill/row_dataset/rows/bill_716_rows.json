@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_716",
+  "image_size": {
+    "width": 730,
+    "height": 461
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_17h52m50s849_uomm8d54043c806a95498eb4c595b3c852b08c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 716,
+  "ocr_run_id": "6857b3d6-da5c-42ef-bfb6-0cc588e3d1c1",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        10,
+        645,
+        142
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.PARACETAMOL500mg Danapha",
+        "Losx210825",
+        "Handing04/08/2028",
+        "4.140",
+        "207",
+        "20Vian x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PARACETAMOL 500mg Danapha",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "207",
+        "thanh_tien": "4.140"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        13,
+        183,
+        642,
+        303
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2 MIRENZINE",
+        "75mg",
+        "35.420",
+        "1.265",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MIRENZINE 5mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.265",
+        "thanh_tien": "35.420"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        338,
+        644,
+        442
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "80mg",
+        "BILOBAN",
+        "3",
+        "L6sx.X2061081X",
+        "Handung30/06/2027",
+        "377.496",
+        "6.741",
+        "56inx"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BILOBAN 80mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.741",
+        "thanh_tien": "377.496"
+      }
+    }
+  ]
+}

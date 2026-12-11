@@ -1,0 +1,142 @@
+{
+  "bill_id": "bill_548",
+  "image_size": {
+    "width": 733,
+    "height": 326
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_18h51m41s321_5r9x0h31208fcb4901427781307b7032a5390e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 548,
+  "ocr_run_id": "82cf6c89-0c9d-4f8a-b781-70e4104ff121",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        47,
+        714,
+        79
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000002"
+      ],
+      "ocr_texts": [
+        "13.156",
+        "Kham banh"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám bệnh",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "13.156"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        8,
+        96,
+        718,
+        139
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "9.940",
+        "Xetnghiem"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Xét nghiệm",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "9.940"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        11,
+        152,
+        717,
+        192
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "28.458",
+        "Thuóc"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Thuốc",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "28.458"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        14,
+        208,
+        717,
+        306
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "26.380",
+        "Chan doän hinh anh",
+        "77.934",
+        "Cong tien hang hoa dich vy"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Chẩn đoán hình ảnh",
+        "so_luong": "",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "26.380"
+      }
+    }
+  ]
+}

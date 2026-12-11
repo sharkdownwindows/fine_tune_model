@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_665",
+  "sample_index": 665,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 665,
+  "source_image": "img_20251221_09h10m26s214_9lfvqb0f863a5cf31746d2bbf25cba9d5e79860_0.jpg",
+  "image_size": {
+    "width": 613,
+    "height": 436
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "AziPHAR 200MG/5ML (CHAI 15G)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "73.830",
+      "thanh_tien": "73.830"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "OleXON S (CHAI 90ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "55.640",
+      "thanh_tien": "55.640"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+      "so_luong": "1",
+      "don_vi_tinh": "LỌ",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Quincef 125mg/5ml (Chai 50ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "79.715",
+      "thanh_tien": "79.715"
+    }
+  ]
+}

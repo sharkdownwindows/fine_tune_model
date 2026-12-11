@@ -1,0 +1,97 @@
+{
+  "bill_id": "bill_842",
+  "image_size": {
+    "width": 599,
+    "height": 223
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_14h50m41s807_28uwbx27e7190fc8b645f79d4d5b6c4fd866a60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 842,
+  "ocr_run_id": "6e4e6a17-bd93-466f-8c3d-7e9799394627",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        71,
+        591,
+        149
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9024,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "1.Combo 01Ko ct song co+Kco cot song lumg+Dien tri liu+",
+        "Vat ly tri lieu",
+        "Chieu den hong ngoai",
+        "280.000",
+        "x280.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Combo 01: Kéo cột sống cổ + Kéo cột sống lưng + Điện trị liệu + Chiếu đèn hồng ngoại",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "280,000",
+        "thanh_tien": "280,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        150,
+        579,
+        201
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "Kham benh",
+        "2.Taikham-CTCHTB*",
+        "220.000",
+        "x220.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Tái khám - CTCH (TB)*",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "220,000",
+        "thanh_tien": "220,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "bill_id": "bill_520",
+  "image_size": {
+    "width": 771,
+    "height": 185
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_07h41m31s563_e3wopm3de88993089f44c3829be45f4320d5920_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 520,
+  "ocr_run_id": "6bdf204e-443d-4d79-a691-f0d003b34db5",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        16,
+        69,
+        759,
+        111
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "Khäm Nói tong hop",
+        "1",
+        "70,000",
+        "70,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Nội tổng hợp",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "70,000",
+        "thanh_tien": "70,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        123,
+        759,
+        166
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "sökhäm benh",
+        "1",
+        "5,000",
+        "5,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5,000",
+        "thanh_tien": "5,000"
+      }
+    }
+  ]
+}

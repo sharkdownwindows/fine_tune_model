@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_490",
+  "sample_index": 490,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 490,
+  "source_image": "img_20251216_15h39m36s139_9c7kouf726370e04e04036b7e39d0ef00f48ff0_0.jpg",
+  "image_size": {
+    "width": 742,
+    "height": 456
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "A.t Zinc SIRO (20MG/10ML-ỐNG 10ML)",
+      "so_luong": "7",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "9.470",
+      "thanh_tien": "66.290"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Lexvotene-S Oral Solution 5mg/10ml (Gói 10ml)",
+      "so_luong": "7",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.313",
+      "thanh_tien": "44.191"
+    }
+  ]
+}

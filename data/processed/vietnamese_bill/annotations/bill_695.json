@@ -1,0 +1,109 @@
+{
+  "bill_id": "bill_695",
+  "sample_index": 695,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 695,
+  "source_image": "img_20251221_23h53m35s510_eagwjr04a439a9cefd49afaaf6689bdc287c9e0_0.jpg",
+  "image_size": {
+    "width": 798,
+    "height": 768
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "AST (SGOT)",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "20,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ALT (SGPT)",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "20,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "LDLC",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "25,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Creatinine/máu (eGFR)",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "20,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Triglycerides",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "25,000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "NFS (C.B.C)",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "80,000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "GGT",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "25,000"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Iron",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "40,000"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "ColonFlag",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "0"
+    },
+    {
+      "stt": "10",
+      "ten_dich_vu": "Tái khám Tổng Quát",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "100,000"
+    },
+    {
+      "stt": "11",
+      "ten_dich_vu": "SIÊU ÂM HỆ ĐỘNG MẠCH CẢNH",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "300,000"
+    },
+    {
+      "stt": "12",
+      "ten_dich_vu": "Siêu Âm Vùng Cổ",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "300,000"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_169",
+  "sample_index": 169,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 169,
+  "source_image": "9cfd7a118d5b40f4a28c702b089874d70_0.jpg",
+  "image_size": {
+    "width": 797,
+    "height": 292
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Voltaren SR 75mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "8,500",
+      "thanh_tien": "119,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Myonal 50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "4,500",
+      "thanh_tien": "126,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Ultracet",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "11,000",
+      "thanh_tien": "308,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Biocalcium",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "1,000",
+      "thanh_tien": "14,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Ameprazol 40",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "5,000",
+      "thanh_tien": "70,000"
+    }
+  ]
+}

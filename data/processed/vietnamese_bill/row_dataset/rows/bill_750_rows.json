@@ -1,0 +1,144 @@
+{
+  "bill_id": "bill_750",
+  "image_size": {
+    "width": 763,
+    "height": 500
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_15h45m19s278_oz7qsf0cd8445f5bff4320b87fe12b4b8904670_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 750,
+  "ocr_run_id": "0efef5f8-7b40-493f-9f0b-53850cf8bc95",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        43,
+        95,
+        697,
+        209
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Cystinice 500mg",
+        "1",
+        "S616250704-Handung01/072028",
+        "164.940",
+        "1.749",
+        "60",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Cystinice 500mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.749",
+        "thanh_tien": "164.940"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        232,
+        699,
+        346
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "Emvinc tablets 20mg",
+        "2",
+        "S16E16kB25o03-Handung15052027",
+        "204.000",
+        "3.110",
+        "Vien",
+        "60"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Emzinc tablets 20mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.410",
+        "thanh_tien": "204.600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        42,
+        368,
+        702,
+        484
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Biosoft 10mg",
+        "3",
+        "So1011025-Handung07042028",
+        "4.389",
+        "203.3.10",
+        "60",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Biosoft 10mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.389",
+        "thanh_tien": "263.340"
+      }
+    }
+  ]
+}

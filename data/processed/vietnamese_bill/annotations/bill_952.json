@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_952",
+  "sample_index": 952,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 952,
+  "source_image": "img_20251228_09h00m43s367_fql5fq99494e7f249a49c4a1783979ea0e783f0_0.jpg",
+  "image_size": {
+    "width": 536,
+    "height": 466
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "GALVUS MET 50/850mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.923",
+      "thanh_tien": "277.844"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SAVI VALSARTAN 160mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.715",
+      "thanh_tien": "66.010"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "CONCOR COR 2.5mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.462",
+      "thanh_tien": "48.468"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "PITATOR TABLETS 2mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.819",
+      "thanh_tien": "358.932"
+    }
+  ]
+}

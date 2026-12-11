@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_486",
+  "sample_index": 486,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 486,
+  "source_image": "img_20251216_15h14m45s085_liraid9e91c9f4c1c243a7b2bc0460b7033ec30_0.jpg",
+  "image_size": {
+    "width": 589,
+    "height": 630
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fluconazole Stella 150mg",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.843",
+      "thanh_tien": "39.372"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "204.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Eumovate cream - tuýp 5g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "21.688",
+      "thanh_tien": "21.688"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Femina balance 150ml - Perfecta",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "176.491",
+      "thanh_tien": "176.491"
+    }
+  ]
+}

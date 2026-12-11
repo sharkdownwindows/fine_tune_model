@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_961",
+  "sample_index": 961,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 961,
+  "source_image": "img_20251228_19h53m25s409_rnhqix474bfd960d4c47818a46974cbe6ca4f20_0.jpg",
+  "image_size": {
+    "width": 563,
+    "height": 278
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SÚC MIỆNG HỌNG MEDORAL MERAP 250ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "120,000",
+      "thanh_tien": "120,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "KATRYPSIN FORT 8400IU KH 10X10",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,700",
+      "thanh_tien": "17,000"
+    }
+  ]
+}

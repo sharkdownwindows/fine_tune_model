@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_762",
+  "sample_index": 762,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 762,
+  "source_image": "img_20251223_21h01m49s919_gtwedlf2a6680e7d544e3a996582d75281ec340_0.jpg",
+  "image_size": {
+    "width": 631,
+    "height": 700
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.629",
+      "thanh_tien": "101.629"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Kotelo 200mg/5ml (Ống 5ml)",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.170",
+      "thanh_tien": "51.700"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "13.375",
+      "thanh_tien": "133.750"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "SoluBOSTON 20 (VIÊN)",
+      "so_luong": "5",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "5.225",
+      "thanh_tien": "26.125"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Vimed spray (Chai 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "28.088",
+      "thanh_tien": "28.088"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+      "so_luong": "5",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "8.988",
+      "thanh_tien": "44.940"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "ZenSONID (0,5MG/2ML-ỐNG)",
+      "so_luong": "10",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "12.733",
+      "thanh_tien": "127.330"
+    }
+  ]
+}

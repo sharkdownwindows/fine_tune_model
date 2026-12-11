@@ -1,0 +1,172 @@
+{
+  "bill_id": "bill_754",
+  "image_size": {
+    "width": 1003,
+    "height": 632
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_16h37m29s290_gmlxqx51acc8acb5564ab98e501568271c0bc40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 754,
+  "ocr_run_id": "5cb645e9-e2a6-4f77-aa1e-31d23d0577f9",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        86,
+        125,
+        927,
+        231
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "#1 ksdb CRAVIT 500mg(Levofloxacin) H/51055743-",
+        "INTC00349",
+        "688,600",
+        "11",
+        "Vien",
+        "62,600"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ksdb CRAVIT 500mg (Levofloxacin) H/5 (1055743-INTC00349)",
+        "so_luong": "11",
+        "don_vi_tinh": "Viên",
+        "don_gia": "62,600",
+        "thanh_tien": "688,600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        86,
+        246,
+        969,
+        352
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "#2 TELFAST HD 180mgFexofenadin hydroclorid) H/30",
+        "(1054950-INTC01103",
+        "78,750",
+        "Vien",
+        "7",
+        "11.250"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "TELFAST HD 180mg (Fexofenadin hydroclorid) H/30 (1054950-INTC01103)",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11,250",
+        "thanh_tien": "78,750"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        85,
+        366,
+        925,
+        474
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "#3MEDROL16mgMetprednisolone)H/301055730-",
+        "INTC00384",
+        "14,250",
+        "Vién",
+        "3",
+        "4,750"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1055730-INTC00384)",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,750",
+        "thanh_tien": "14,250"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        85,
+        489,
+        937,
+        593
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000027",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "#4 Zentason(Mometasonefuroate monohyclrate)120",
+        "liéuxitH/11054559-INTC01753)",
+        "220,000",
+        "220,000",
+        "Chai",
+        "1"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Zentason (Mometasone furoate monohydrate) 120 liều xịt H/1 (1054559-INTC01753)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "220,000",
+        "thanh_tien": "220,000"
+      }
+    }
+  ]
+}

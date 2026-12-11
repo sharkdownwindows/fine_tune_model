@@ -1,0 +1,179 @@
+{
+  "bill_id": "bill_239",
+  "image_size": {
+    "width": 684,
+    "height": 517
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "da4612a939d2480cb5724a57e32debdd0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 239,
+  "ocr_run_id": "23315f81-fd73-40be-a090-7d6541f0b8aa",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        65,
+        43,
+        598,
+        162
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1 Codintec",
+        "1Lg101.629101.629",
+        "100mg/5ml(Lo",
+        "70ml)",
+        "L:00925",
+        "Handung:12/05/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        59,
+        174,
+        602,
+        266
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "10",
+        "2BoncincoONG",
+        "13.268132.680",
+        "Ong",
+        "7,5ML)",
+        "L020425",
+        "Han dung:01/04/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Boncinco (ỐNG 7,5ML)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "13.268",
+        "thanh_tien": "132.680"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        60,
+        279,
+        587,
+        368
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "1",
+        "3Pectol TeChai",
+        "51.36051.360",
+        "Chai",
+        "90ml)",
+        "L0030925",
+        "Han dung17/09/2028"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pectol Te (Chai 90ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "51.360",
+        "thanh_tien": "51.360"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        61,
+        381,
+        587,
+        502
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "1",
+        "4A.t Fexofenadin",
+        "65.27065.270",
+        "Chai",
+        "30mg/5ml-Chai",
+        "60ml)",
+        "L:503107",
+        "Han düng:28/02/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "A.t Fexofenadin (30mg/5ml - Chai 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "65.270",
+        "thanh_tien": "65.270"
+      }
+    }
+  ]
+}

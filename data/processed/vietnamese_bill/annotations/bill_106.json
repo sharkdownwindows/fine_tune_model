@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_106",
+  "sample_index": 106,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 106,
+  "source_image": "6815785e8a834f129a458fdfda62a5030_0.jpg",
+  "image_size": {
+    "width": 534,
+    "height": 125
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Nhi [ngày Chủ nhật (7g30-16g30)] [BV Hạng 2]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "600.000"
+    }
+  ]
+}

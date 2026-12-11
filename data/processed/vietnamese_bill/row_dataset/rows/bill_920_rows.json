@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_920",
+  "image_size": {
+    "width": 628,
+    "height": 311
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_22h16m03s248_breasua6e8c2bab3474604a31ae786c7d4196d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 920,
+  "ocr_run_id": "5a64169d-2d41-4527-b43f-f5c8ca9a0a10",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        5,
+        45,
+        622,
+        107
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "BETADIN VAGINAL SOL 125ML",
+        "€4000",
+        "64000",
+        "1",
+        "IA",
+        "605545332"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BETADIN VAGINAL SOL 125ML",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "64,000",
+        "thanh_tien": "64,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        6,
+        113,
+        620,
+        169
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "10MG",
+        "FLUOMIZIN",
+        "23,000",
+        "138,000",
+        "vien",
+        "605544617"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "FLUOMIZIN 10MG",
+        "so_luong": "6",
+        "don_vi_tinh": "Viên",
+        "don_gia": "23,000",
+        "thanh_tien": "138,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        6,
+        179,
+        620,
+        233
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "MYCORIL500MG",
+        "69,400",
+        "138,800",
+        "vien",
+        "605545136"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MYCORIL 500MG",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "69,400",
+        "thanh_tien": "138,800"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        6,
+        241,
+        620,
+        296
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "DIFLUCAN 15OMG",
+        "175,000",
+        "175,000",
+        "vien",
+        "605545395"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "DIFLUCAN 150MG",
+        "so_luong": "1",
+        "don_vi_tinh": "Viên",
+        "don_gia": "175,000",
+        "thanh_tien": "175,000"
+      }
+    }
+  ]
+}

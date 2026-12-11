@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_576",
+  "sample_index": 576,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 576,
+  "source_image": "img_20251218_13h17m47s488_l758e35cbbeafbc49549a6b5b7f4af0f1d70a80_0.jpg",
+  "image_size": {
+    "width": 420,
+    "height": 716
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ACEMUC KIDS 200 SANOFI 30 GÓI",
+      "so_luong": "21",
+      "don_vi_tinh": "Gói",
+      "don_gia": "3,820",
+      "thanh_tien": "80,220"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AUGMENTIN 1G GSK 2X7",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "23,000",
+      "thanh_tien": "322,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PROSPAN ENGELHARD 100ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "107,400",
+      "thanh_tien": "107,400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MESECA 60 LIỀU MERAP",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "128,000",
+      "thanh_tien": "128,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "SÚC MIỆNG HỌNG MEDORAL MERAP 250ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "120,000",
+      "thanh_tien": "120,000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "KATRYPSIN FORT 8400IU KH 10X10",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,700",
+      "thanh_tien": "35,700"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "TELFAST 180MG SANOFI 3X10",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11,000",
+      "thanh_tien": "77,000"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "LECIFEX 500MG ABBOTT 2X10",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,500",
+      "thanh_tien": "59,500"
+    }
+  ]
+}

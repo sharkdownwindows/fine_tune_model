@@ -1,0 +1,282 @@
+{
+  "bill_id": "bill_403",
+  "image_size": {
+    "width": 628,
+    "height": 885
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_19h36m19s332_e4d9vk2f110afca7374f05ac2c2f11c1951e0c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 403,
+  "ocr_run_id": "b40ba32b-4cc9-4cbb-aee1-cfd0c1908451",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        7,
+        555,
+        93
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.MEDROL4mg",
+        "LosxL74924",
+        "Handang01/10/2027",
+        "15.820",
+        "1.130",
+        "14ien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MEDROL 4mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.130",
+        "thanh_tien": "15.820"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        115,
+        556,
+        209
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2BILAZIN 20mg",
+        "L.sx14025",
+        "Han dung09/10/2028",
+        "521.304",
+        "9.309",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BILAZIN 20mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.309",
+        "thanh_tien": "521.304"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        19,
+        235,
+        556,
+        323
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.ZINC 15mg",
+        "Lsx0630",
+        "Handng14/11/2028",
+        "275.968",
+        "4.928",
+        "56 Goi x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ZINC 15mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.928",
+        "thanh_tien": "275.968"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        344,
+        558,
+        435
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4.MEYERTHITiC300mg",
+        "LsX.0240",
+        "Han dung23/10/2028",
+        "389.480",
+        "6.955",
+        "56 Vien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MEYERTHITIC 300mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.955",
+        "thanh_tien": "389.480"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        19,
+        461,
+        556,
+        554
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "ASOSALiC30g",
+        "1sX.0714",
+        "Handung31/03/2028",
+        "100.580",
+        "100.580",
+        "1Tuypx"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "ASOSALIC 30g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "100.580",
+        "thanh_tien": "100.580"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        17,
+        570,
+        558,
+        700
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000036",
+        "p0_b000035",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "6 EUCERIN OMEGA PLUS EXTRA",
+        "ATO-CALMING40mI63174",
+        "Lsx51544676",
+        "Han dung 0704/2028",
+        "398.034",
+        "398.034",
+        "1Hopx"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "EUCERIN OMEGA PLUS EXTRA ATO-CALMING 40ml 63174",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "398.034",
+        "thanh_tien": "398.034"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        20,
+        720,
+        558,
+        847
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000043",
+        "p0_b000041",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "7.CETAPHILPROADDERMAWASH",
+        "295ml",
+        "Losx419342",
+        "Handung31/01/2028",
+        "367.208",
+        "1 Chai x",
+        "367.208"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "CETAPHIL PRO AD DERMA WASH 295ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "367.208",
+        "thanh_tien": "367.208"
+      }
+    }
+  ]
+}

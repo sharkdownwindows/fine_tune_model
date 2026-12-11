@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_403",
+  "sample_index": 403,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 403,
+  "source_image": "img_20251214_19h36m19s332_e4d9vk2f110afca7374f05ac2c2f11c1951e0c0_0.jpg",
+  "image_size": {
+    "width": 628,
+    "height": 885
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 4mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "15.820"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BILAZIN 20mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.309",
+      "thanh_tien": "521.304"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ZINC 15mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4.928",
+      "thanh_tien": "275.968"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MEYERTHITIC 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "389.480"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "ASOSALIC 30g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "100.580",
+      "thanh_tien": "100.580"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "EUCERIN OMEGA PLUS EXTRA ATO-CALMING 40ml 63174",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "398.034",
+      "thanh_tien": "398.034"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "CETAPHIL PRO AD DERMA WASH 295ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "367.208",
+      "thanh_tien": "367.208"
+    }
+  ]
+}

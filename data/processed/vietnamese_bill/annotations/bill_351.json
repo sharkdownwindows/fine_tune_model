@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_351",
+  "sample_index": 351,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 351,
+  "source_image": "img_20251213_07h45m55s418_ubvmtid62b86c34ee149159ce23bd8db9451ec0_0.jpg",
+  "image_size": {
+    "width": 565,
+    "height": 77
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Nội",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "100,000"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_751",
+  "sample_index": 751,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 751,
+  "source_image": "img_20251223_15h51m14s556_ud10araa2d5cc8c10d4230af6e24e46d3b6d600_0.jpg",
+  "image_size": {
+    "width": 933,
+    "height": 165
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám VIP [Thai]",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "500.000"
+    }
+  ]
+}

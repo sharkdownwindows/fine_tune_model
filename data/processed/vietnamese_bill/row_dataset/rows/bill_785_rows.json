@@ -1,0 +1,59 @@
+{
+  "bill_id": "bill_785",
+  "image_size": {
+    "width": 1069,
+    "height": 219
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_11h13m05s990_ewtkmg0dc59f6046c9498ba2644ed5287b71c10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 785,
+  "ocr_run_id": "ed924902-c4c8-457d-ad5d-1900e131eb13",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        101,
+        98,
+        1017,
+        200
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1 Bio Sprenatal(TPCN).0328-27C325)",
+        "30",
+        "388.740",
+        "12.958",
+        "vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Bio Sprenatal (TPCN) (0328 - 27C325)",
+        "so_luong": "30",
+        "don_vi_tinh": "viên",
+        "don_gia": "12.958",
+        "thanh_tien": "388.740"
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "bill_id": "bill_414",
+  "image_size": {
+    "width": 924,
+    "height": 557
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_07h36m02s811_xr4gxr6b48f42400db46ad9124b3c9bfdd86270_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 414,
+  "ocr_run_id": "7fda3216-f156-4622-a6aa-f7b7c2ed57d8",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        63,
+        62,
+        854,
+        155
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "39.109",
+        "273.763",
+        "V",
+        "7",
+        "Tavanic 500Mg",
+        "SOLO.",
+        "4RK9A",
+        "HD:",
+        "09/27"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tavanic 500Mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "39.109",
+        "thanh_tien": "273.763"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        63,
+        186,
+        853,
+        278
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000013",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "164.780",
+        "11.770",
+        "V",
+        "14",
+        "Ornisid 500Mg",
+        "010325",
+        "5L6:",
+        "HD:",
+        "04/28"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Ornisid 500Mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.770",
+        "thanh_tien": "164.780"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        63,
+        310,
+        853,
+        401
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000030",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "16.156",
+        "4.039",
+        "V",
+        "4",
+        "Medroi16Mg",
+        "LJ2942",
+        "05/27",
+        "SOLO:",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Medrol 16Mg",
+        "so_luong": "4",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.039",
+        "thanh_tien": "16.156"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        63,
+        436,
+        857,
+        531
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "2.680",
+        "37.520",
+        "14",
+        "Efferalgan500Mg",
+        "SOLO:",
+        "B6862",
+        "11/27",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Efferalgan 500Mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.680",
+        "thanh_tien": "37.520"
+      }
+    }
+  ]
+}

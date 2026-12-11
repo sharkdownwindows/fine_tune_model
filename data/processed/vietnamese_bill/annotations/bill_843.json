@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_843",
+  "sample_index": 843,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 843,
+  "source_image": "img_20251225_14h54m51s449_ehr1soad22aea0107747208628b62e204ad45b0_0.jpg",
+  "image_size": {
+    "width": 1160,
+    "height": 315
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "A.T Calci Plus",
+      "so_luong": "30",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.414",
+      "thanh_tien": "162.420"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_696",
+  "sample_index": 696,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 696,
+  "source_image": "img_20251222_06h35m19s483_4x1r7re51956d1f0f147368ad6db51ae339bee0_0.jpg",
+  "image_size": {
+    "width": 777,
+    "height": 676
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Vanober",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "21,935",
+      "thanh_tien": "219,350"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Gla",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,081",
+      "thanh_tien": "362,430"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Canxi Nano Fuji",
+      "so_luong": "18",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,298",
+      "thanh_tien": "113,364"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Canxi Nano Fuji",
+      "so_luong": "12",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,298",
+      "thanh_tien": "75,576"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Norgy",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "84,530",
+      "thanh_tien": "84,530"
+    }
+  ]
+}

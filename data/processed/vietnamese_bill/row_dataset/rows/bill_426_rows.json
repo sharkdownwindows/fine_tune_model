@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_426",
+  "image_size": {
+    "width": 925,
+    "height": 414
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_10h35m17s560_4uolm8218662afed864344bc91f232b006821c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 426,
+  "ocr_run_id": "59942215-269a-4947-b5f1-b23115d0f776",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        98,
+        10,
+        864,
+        127
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "Azopt1%-5ml",
+        "122.534",
+        "122.534",
+        "1",
+        "LC",
+        "L6SX12XU4Handung19/08/27"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Azopt 1%-5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "122.534",
+        "thanh_tien": "122.534"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        94,
+        139,
+        867,
+        262
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2Bronuck0,1%-5ml",
+        "1",
+        "134.399",
+        "134.399",
+        "L.C.",
+        "L6XH585.Handung07/10/26"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bronuck 0,1%-5mL",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "134.399",
+        "thanh_tien": "134.399"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        96,
+        276,
+        877,
+        397
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9048,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000013",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3Afenemi 0,18%0,5mi0.9mg/0.5n",
+        "30",
+        "8.560",
+        "256.800",
+        "Ong",
+        "L6SX080325,Handung07/08/28"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Afenemi 0,18%; 0,5ml (0.9 mg/0.5m",
+        "so_luong": "30",
+        "don_vi_tinh": "Ống",
+        "don_gia": "8.560",
+        "thanh_tien": "256.800"
+      }
+    }
+  ]
+}

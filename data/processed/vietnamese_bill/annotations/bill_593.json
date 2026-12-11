@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_593",
+  "sample_index": 593,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 593,
+  "source_image": "img_20251218_17h33m04s227_sdtaiq260ae79e4c974f97b3d45d6c29ee42c10_0.jpg",
+  "image_size": {
+    "width": 510,
+    "height": 331
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Crestor Tab 10mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.589",
+      "thanh_tien": "158.835"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Nuflam 500mg/250mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.984",
+      "thanh_tien": "359.520"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "LYRICA Cap 75mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.923",
+      "thanh_tien": "189.230"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Myonal 50mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.758",
+      "thanh_tien": "75.160"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Mobic 15mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.322",
+      "thanh_tien": "86.610"
+    }
+  ]
+}

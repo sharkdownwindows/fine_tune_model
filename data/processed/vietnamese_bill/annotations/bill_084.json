@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_084",
+  "sample_index": 84,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 84,
+  "source_image": "578c085ff5a84447a982bf261611ac2d0_0.jpg",
+  "image_size": {
+    "width": 812,
+    "height": 457
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Pm Kiddieca! [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.410",
+      "thanh_tien": "263.480"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Betadolac [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.020",
+      "thanh_tien": "224.560"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Soldexbu [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.450",
+      "thanh_tien": "152.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Ofemii 40Mg/1.1G [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.510",
+      "thanh_tien": "133.140"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Pregabakern 100Mg [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.950",
+      "thanh_tien": "223.300"
+    }
+  ]
+}

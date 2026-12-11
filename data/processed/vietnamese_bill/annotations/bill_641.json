@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_641",
+  "sample_index": 641,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 641,
+  "source_image": "img_20251220_12h07m48s667_ovmwwo5cfad5e199ca42afa02626a84e2b99270_0.jpg",
+  "image_size": {
+    "width": 712,
+    "height": 991
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.629",
+      "thanh_tien": "101.629"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pro-Acidui Plus (LỌ 50G)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+      "so_luong": "2",
+      "don_vi_tinh": "Ống",
+      "don_gia": "9.437",
+      "thanh_tien": "18.874"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Profen 100mg/10ml (Ống 10ml)",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "4.950",
+      "thanh_tien": "29.700"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Cezinco (Ống 5ml)",
+      "so_luong": "14",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10.486",
+      "thanh_tien": "146.804"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "DesTACURE (2,5MG/5ML - CHAI 60ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "66.854",
+      "thanh_tien": "66.854"
+    }
+  ]
+}

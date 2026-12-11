@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_091",
+  "sample_index": 91,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 91,
+  "source_image": "61da237078f6472cb820edc2bf894b680_0.jpg",
+  "image_size": {
+    "width": 804,
+    "height": 436
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Amifull [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.480",
+      "thanh_tien": "293.440"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Nasargum [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.690",
+      "thanh_tien": "149.660"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "344.400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Pregabakern 25 Mg [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.310",
+      "thanh_tien": "265.020"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Rabicad 20 [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.550",
+      "thanh_tien": "119.700"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_588",
+  "image_size": {
+    "width": 607,
+    "height": 318
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_16h52m50s677_bginlyc89b90420dc244358635d990a7048add0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 588,
+  "ocr_run_id": "0b1ae6b0-f9d3-4c1b-ac26-9fc32c7bd881",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        50,
+        594,
+        97
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1.AescinEscinum-20mg)Vien-SLN:0010825-HD:19/082028",
+        "42",
+        "x3.500",
+        "147.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Aescin(Escinum - 20mg)",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,500",
+        "thanh_tien": "147,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        111,
+        592,
+        181
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.Pantagi(Pantoprazol-40mg)Vien-SLN:051125.",
+        "HD:10/11/2027",
+        "7",
+        "x2.800",
+        "19,600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,800",
+        "thanh_tien": "19,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        177,
+        590,
+        248
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3.Voltaren SR FTC(Diclofenac-75mgVien-SLN:TNJW7-",
+        "HD:31/05/2028",
+        "14",
+        "x7,200",
+        "100.800"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Voltaren SR FTC (Diclofenac - 75mg)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7,200",
+        "thanh_tien": "100,800"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        24,
+        243,
+        594,
+        314
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "4.NovadolParacetamol+Tramadol-325mg/37.5mgVien-",
+        "SLN:2435801-HD:28/02/2027",
+        "14",
+        "95.816",
+        "X6.844"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Novadol(Paracetamol + Tramadol - 325mg/37.5mg)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,844",
+        "thanh_tien": "95,816"
+      }
+    }
+  ]
+}

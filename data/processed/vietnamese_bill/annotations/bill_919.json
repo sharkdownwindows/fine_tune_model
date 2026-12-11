@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_919",
+  "sample_index": 919,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 919,
+  "source_image": "img_20251226_22h02m04s685_qfzpbe0a76f60a79674033991820b49701a42f0_0.jpg",
+  "image_size": {
+    "width": 1056,
+    "height": 341
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Taromentin 457mg/5ml:",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "230.160",
+      "thanh_tien": "230.160"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siro Snapeef 8mg/5ml; 10ml:",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "9.619",
+      "thanh_tien": "96.190"
+    }
+  ]
+}

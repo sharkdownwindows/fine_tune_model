@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_009",
+  "sample_index": 9,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 9,
+  "source_image": "0f72c6d292c14867afeb3b741bd4bfce0_0.jpg",
+  "image_size": {
+    "width": 713,
+    "height": 623
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "STTOMET 1000mg + 50mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.390",
+      "thanh_tien": "301.840"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "JARDIANCE DUO 12.5mg + 1000mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.976",
+      "thanh_tien": "1.006.656"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Atovze* 20mg+10mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.409",
+      "thanh_tien": "358.921"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SADAPRON 300mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.750",
+      "thanh_tien": "77.000"
+    }
+  ]
+}

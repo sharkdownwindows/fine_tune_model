@@ -1,0 +1,124 @@
+{
+  "bill_id": "bill_326",
+  "image_size": {
+    "width": 821,
+    "height": 473
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_14h22m41s095_q3lb9sb1f55094d7d3408abab22c7cfcec58340_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 326,
+  "ocr_run_id": "308c8aed-d930-418d-8a91-022d45b02354",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        43,
+        10,
+        701,
+        140
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.PROLANDEX 60MG",
+        "513,600.0",
+        "30 Vien X17,120.0",
+        "L6060725",
+        "HSD:15/07/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PROLANDEX 60MG",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17,120.0",
+        "thanh_tien": "513,600.0"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        43,
+        163,
+        701,
+        297
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.AMISEA167MG",
+        "568.170.0",
+        "90Vién X6.313.0",
+        "L6:125825",
+        "HSD:08/09/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "AMISEA 167MG",
+        "so_luong": "90",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,313.0",
+        "thanh_tien": "568,170.0"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        42,
+        320,
+        704,
+        453
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.THYROBERG100MCG",
+        "51,210.0",
+        "90Vien X569.0",
+        "L0AR4058A",
+        "HSD30/11/2026"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "THYROBERG 100MCG",
+        "so_luong": "90",
+        "don_vi_tinh": "Viên",
+        "don_gia": "569.0",
+        "thanh_tien": "51,210.0"
+      }
+    }
+  ]
+}

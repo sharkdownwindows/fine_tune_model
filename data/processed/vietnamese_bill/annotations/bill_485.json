@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_485",
+  "sample_index": 485,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 485,
+  "source_image": "img_20251216_14h43m35s451_aheho99638af451c3a46faa2e4b5624a005af40_0.jpg",
+  "image_size": {
+    "width": 483,
+    "height": 368
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DUSPATALIN 200MG ABBOTT 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,300",
+      "thanh_tien": "130,200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ENTEROGRAN BIOPHARCO 20 GÓI X 1G",
+      "so_luong": "14",
+      "don_vi_tinh": "Gói",
+      "don_gia": "3,960",
+      "thanh_tien": "55,440"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "DEVODIL 50MG 2X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,400",
+      "thanh_tien": "61,600"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "bill_id": "bill_927",
+  "image_size": {
+    "width": 974,
+    "height": 461
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_08h53m30s694_rwna8o1ed6950419fa49e19747f41c69ec644d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 927,
+  "ocr_run_id": "c2bccd1f-8d55-4726-939a-9de50c7d03b6",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        63,
+        152,
+        937,
+        265
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "77.000",
+        "2.750",
+        "28",
+        "Viell",
+        "Biseptol480",
+        "HSD:28/01/2029",
+        "S61613484751"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Biseptol 480",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.750",
+        "thanh_tien": "77.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        61,
+        299,
+        937,
+        440
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "Usaralphar",
+        "171.200",
+        "8.560",
+        "20",
+        "G6i",
+        "8400UI",
+        "HSD:22/10/2027",
+        "S6167351325"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Usaralphar 8400UI",
+        "so_luong": "20",
+        "don_vi_tinh": "Gói",
+        "don_gia": "8.560",
+        "thanh_tien": "171.200"
+      }
+    }
+  ]
+}

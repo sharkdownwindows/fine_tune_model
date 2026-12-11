@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_193",
+  "sample_index": 193,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 193,
+  "source_image": "b1085206fca24200bbda377b0939d8240_0.jpg",
+  "image_size": {
+    "width": 473,
+    "height": 369
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Compacin 250 mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "80.850"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "atiSYRUP ZINC GÓI - 10ml 20 mg",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "42.535"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "69.550"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "YSP Biotase 30/5/10 mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "83.460"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Dizzo airX 15 ml 20 mg/0,3 ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "16.906"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "bill_id": "bill_805",
+  "image_size": {
+    "width": 868,
+    "height": 213
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_14h30m55s547_7qtdh4919bf193340746b0806b68364af54a6c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 805,
+  "ocr_run_id": "e06e3a84-dfe7-4fb3-bd56-816687be75c2",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        57,
+        75,
+        863,
+        191
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Vien",
+        "176.550",
+        "5.885",
+        "30",
+        "Ferrola",
+        "21/01/2027",
+        "2501412"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Ferrola",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.885",
+        "thanh_tien": "176.550"
+      }
+    }
+  ]
+}

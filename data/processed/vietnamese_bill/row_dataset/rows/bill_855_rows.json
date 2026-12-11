@@ -1,0 +1,342 @@
+{
+  "bill_id": "bill_855",
+  "image_size": {
+    "width": 575,
+    "height": 670
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_16h41m41s109_hvbn5y7eef3dcc06f84271a1fdcfd987bf2b920_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 855,
+  "ocr_run_id": "672ece44-5a36-454e-959d-a8523b5d207c",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        8,
+        91,
+        514,
+        144
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.Kham dich vu",
+        "1",
+        "150.000",
+        "150.000",
+        "theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        7,
+        148,
+        514,
+        203
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "2.Asthmastop 5",
+        "10",
+        "4.422",
+        "44.220",
+        "(Vien)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Asthmastop 5 (Viên)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.422",
+        "thanh_tien": "44.220"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        7,
+        202,
+        514,
+        241
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "3.G-xtil 500Vien",
+        "10",
+        "6.399",
+        "63.990"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "G-xtil 500 (Viên)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.399",
+        "thanh_tien": "63.990"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        7,
+        243,
+        513,
+        321
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.Pallas 250MG",
+        "10",
+        "5.778",
+        "57.780",
+        "500MG/10ML",
+        "ONG10ML)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Pallas 250MG (500MG/10ML - ỐNG 10ML)",
+        "so_luong": "10",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "5.778",
+        "thanh_tien": "57.780"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        8,
+        323,
+        512,
+        376
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "5.Pm KIDDIECAL",
+        "30",
+        "9.416",
+        "282.480",
+        "(Vien)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Pm KIDDIECAL (Viên)",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.416",
+        "thanh_tien": "282.480"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        7,
+        379,
+        513,
+        430
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "6.Prospan Cough",
+        "72.760",
+        "72.760",
+        "Syrupchai 85ml)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Prospan Cough Syrup (chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        7,
+        431,
+        513,
+        488
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "10",
+        "7.Solu KIDS 20MG",
+        "3.408",
+        "34.080",
+        "(VIEN)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Solu KIDS 20MG (VIÊN)",
+        "so_luong": "10",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "3.408",
+        "thanh_tien": "34.080"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        7,
+        491,
+        514,
+        596
+      ],
+      "anchor_block_id": "p0_b000039",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000044",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "8.ZenSALBU",
+        "15",
+        "8.988",
+        "134.820",
+        "NEBULES5.0",
+        "5MG/2,5ML-",
+        "ONG)"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+        "so_luong": "15",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "8.986",
+        "thanh_tien": "134.820"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        7,
+        597,
+        514,
+        648
+      ],
+      "anchor_block_id": "p0_b000046",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000046",
+        "p0_b000047",
+        "p0_b000048",
+        "p0_b000049",
+        "p0_b000050"
+      ],
+      "ocr_texts": [
+        "9.ZenSONID",
+        "15",
+        "12.733",
+        "190.995",
+        "(0,5MG/2ML-ONG)"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "ZenSONID (0,5MG/2ML-ỐNG)",
+        "so_luong": "15",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "12.733",
+        "thanh_tien": "190.995"
+      }
+    }
+  ]
+}

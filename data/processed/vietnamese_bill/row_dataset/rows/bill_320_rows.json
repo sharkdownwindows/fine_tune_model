@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_320",
+  "image_size": {
+    "width": 815,
+    "height": 463
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_11h02m00s962_gqw5ya84999a7e5f684ef3b0005e0b12c014700_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 320,
+  "ocr_run_id": "22cceaf3-a482-43ae-afff-ba2a2f25c75b",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        38,
+        789,
+        164
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.AVODART 0.5mg",
+        "LsXE8Y8",
+        "Handung05/06/2029",
+        "1.551.060d",
+        "84VienX18.465d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "AVODART 0.5mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18.465",
+        "thanh_tien": "1.551.060"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        24,
+        233,
+        790,
+        356
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "2.ALANBOSS XL10mg",
+        "LsX01425",
+        "Handüng:10/10/2028",
+        "583.212",
+        "84 Vien X 6.943d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ALANBOSS XL 10mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.943",
+        "thanh_tien": "583.212"
+      }
+    }
+  ]
+}

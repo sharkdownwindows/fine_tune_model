@@ -1,0 +1,171 @@
+{
+  "schema_version": "document-2.0",
+  "receipt_id": "6cd78823-7b70-4aba-a6b2-1e0c8f78d59a",
+  "ocr_run_id": "d127c9f7-bc13-448b-bc18-245fe4c613fd",
+  "pages": [
+    {
+      "page_index": 0,
+      "evidence": {
+        "schema_version": "1.3",
+        "receipt_id": "6cd78823-7b70-4aba-a6b2-1e0c8f78d59a",
+        "ocr_run_id": "d127c9f7-bc13-448b-bc18-245fe4c613fd",
+        "engine": {
+          "name": "paddleocr",
+          "version": "3.0.3"
+        },
+        "image": {
+          "width_px": 593,
+          "height_px": 143
+        },
+        "blocks": [
+          {
+            "block_id": "p0_b000000",
+            "text": "Ten hang hoa,dich vy",
+            "confidence": 0.880256,
+            "polygon": [
+              {
+                "x": 0.062395,
+                "y": 0.062937
+              },
+              {
+                "x": 0.568297,
+                "y": 0.06993
+              },
+              {
+                "x": 0.568297,
+                "y": 0.258741
+              },
+              {
+                "x": 0.062395,
+                "y": 0.251748
+              }
+            ],
+            "reading_order": 0
+          },
+          {
+            "block_id": "p0_b000001",
+            "text": "Thanh tién",
+            "confidence": 0.873407,
+            "polygon": [
+              {
+                "x": 0.676223,
+                "y": 0.062937
+              },
+              {
+                "x": 0.924115,
+                "y": 0.048951
+              },
+              {
+                "x": 0.924115,
+                "y": 0.230769
+              },
+              {
+                "x": 0.676223,
+                "y": 0.251748
+              }
+            ],
+            "reading_order": 1
+          },
+          {
+            "block_id": "p0_b000002",
+            "text": "Chandaan hinhanh",
+            "confidence": 0.928337,
+            "polygon": [
+              {
+                "x": 0.01855,
+                "y": 0.321678
+              },
+              {
+                "x": 0.453626,
+                "y": 0.286713
+              },
+              {
+                "x": 0.453626,
+                "y": 0.475524
+              },
+              {
+                "x": 0.01855,
+                "y": 0.51049
+              }
+            ],
+            "reading_order": 2
+          },
+          {
+            "block_id": "p0_b000003",
+            "text": "73.300",
+            "confidence": 0.998973,
+            "polygon": [
+              {
+                "x": 0.82968,
+                "y": 0.293706
+              },
+              {
+                "x": 0.978078,
+                "y": 0.293706
+              },
+              {
+                "x": 0.978078,
+                "y": 0.48951
+              },
+              {
+                "x": 0.82968,
+                "y": 0.48951
+              }
+            ],
+            "reading_order": 3
+          },
+          {
+            "block_id": "p0_b000004",
+            "text": "Cong tien hang hoa dich vu",
+            "confidence": 0.910675,
+            "polygon": [
+              {
+                "x": 0.016863,
+                "y": 0.643357
+              },
+              {
+                "x": 0.610455,
+                "y": 0.629371
+              },
+              {
+                "x": 0.610455,
+                "y": 0.853147
+              },
+              {
+                "x": 0.016863,
+                "y": 0.86014
+              }
+            ],
+            "reading_order": 4
+          },
+          {
+            "block_id": "p0_b000005",
+            "text": "73.300",
+            "confidence": 0.997987,
+            "polygon": [
+              {
+                "x": 0.82968,
+                "y": 0.622378
+              },
+              {
+                "x": 0.98145,
+                "y": 0.622378
+              },
+              {
+                "x": 0.98145,
+                "y": 0.818182
+              },
+              {
+                "x": 0.82968,
+                "y": 0.818182
+              }
+            ],
+            "reading_order": 5
+          }
+        ],
+        "average_confidence": 0.931606,
+        "duration_ms": 321
+      }
+    }
+  ]
+}

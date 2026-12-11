@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_800",
+  "sample_index": 800,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 800,
+  "source_image": "img_20251224_13h41m12s490_ebymhv5dbc169339fe4a65836921c180109f210_0.jpg",
+  "image_size": {
+    "width": 803,
+    "height": 528
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "bioCEMET DT 562,5 (Viên nén phân tán) (500/62,5 mg)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "101.120"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Profen 100 mg/10ml",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "49.500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pezypex 7,5 ml",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "127.870"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Cezinco 5 ml",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "104.860"
+    }
+  ]
+}

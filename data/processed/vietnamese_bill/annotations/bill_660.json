@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_660",
+  "sample_index": 660,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 660,
+  "source_image": "img_20251220_23h14m20s744_scf86oe558393884c34066bc6e897e76f485450_0.jpg",
+  "image_size": {
+    "width": 566,
+    "height": 256
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ELTHON 50MG ABBOTT 2X10",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,610",
+      "thanh_tien": "159,810"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "STADNEX 40MG CAP STELLA 4X7",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,385",
+      "thanh_tien": "65,695"
+    }
+  ]
+}

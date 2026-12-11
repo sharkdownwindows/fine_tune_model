@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_865",
+  "sample_index": 865,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 865,
+  "source_image": "img_20251225_19h43m01s278_sj2hxg098323f814d54256ab7a4eec8b4de96b0_0.jpg",
+  "image_size": {
+    "width": 906,
+    "height": 408
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Dizzo airX 15 ml 20 mg/0,3 ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "16.906"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "YSPBiotase 30/5/10 mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "83.460"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "69.550"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_344",
+  "sample_index": 344,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 344,
+  "source_image": "img_20251212_19h29m37s325_kromhbd67935c1df9a4872b8e92cb274e61be20_0.jpg",
+  "image_size": {
+    "width": 722,
+    "height": 192
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDORAL 0.2% 250ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "95.230",
+      "thanh_tien": "95.230"
+    }
+  ]
+}

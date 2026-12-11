@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_851",
+  "sample_index": 851,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 851,
+  "source_image": "img_20251225_15h51m40s550_815pviff7d9b9ecab741e29c1bb932a6dedd070_0.jpg",
+  "image_size": {
+    "width": 774,
+    "height": 191
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PHLEBODIA 600mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.293",
+      "thanh_tien": "204.204"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_967",
+  "sample_index": 967,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 967,
+  "source_image": "img_20251228_22h24m01s919_3e22gp56157eb7e70f443db7ee26d7f687da0a0_0.jpg",
+  "image_size": {
+    "width": 638,
+    "height": 795
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESPACOX 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.523",
+      "thanh_tien": "133.322"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CALCIUMZINDO 500mg/200IU",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "110.880"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SEACAMINFORT 1500mcg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "46.200"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "LEOLEN FORTE",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.070",
+      "thanh_tien": "113.960"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "STADNEX 40 Cap",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.070",
+      "thanh_tien": "56.980"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "DOBUTANE SPRAY 1% 60ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "183.750",
+      "thanh_tien": "183.750"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_884",
+  "sample_index": 884,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 884,
+  "source_image": "img_20251226_09h11m25s893_lgcue618e19aa575404429bb6dd7b37ab287bc0_0.jpg",
+  "image_size": {
+    "width": 1099,
+    "height": 401
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DEDROGYL 15mg/100ml 10ml (1047541-15424)",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "398,000",
+      "thanh_tien": "398,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SINGULAIR 4mg (Montelukast) H/28 (1054458-INTC00403)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "16,200",
+      "thanh_tien": "113,400"
+    }
+  ]
+}

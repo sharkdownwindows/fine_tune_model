@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_224",
+  "sample_index": 224,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 224,
+  "source_image": "cb47a712e10a457da0fc552d5cc54aec0_0.jpg",
+  "image_size": {
+    "width": 553,
+    "height": 447
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "LEVODHG 750MG DHG 2X7",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,900",
+      "thanh_tien": "62,300"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "HAPACOL 650MG DHG 10X5",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "660",
+      "thanh_tien": "9,240"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "TELFAST BD 60MG SANOFI 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,110",
+      "thanh_tien": "71,540"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "TRIMOXTAL 500/500 MINH HẢI 2X7",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "19,500",
+      "thanh_tien": "273,000"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_631",
+  "sample_index": 631,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 631,
+  "source_image": "img_20251219_21h48m25s400_wv7lgx0c61884ed2f84141928334cd281028650_0.jpg",
+  "image_size": {
+    "width": 916,
+    "height": 432
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Nasargum [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.690",
+      "thanh_tien": "320.700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Effer-Paralmax C [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.990",
+      "thanh_tien": "179.700"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Rabicad 20 [02]",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.550",
+      "thanh_tien": "128.250"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Javelin 300 [02]",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.260",
+      "thanh_tien": "307.800"
+    }
+  ]
+}

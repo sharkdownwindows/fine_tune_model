@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_047",
+  "sample_index": 47,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 47,
+  "source_image": "245a17b9edfc44d5824327ecdf67b24f0_0.jpg",
+  "image_size": {
+    "width": 465,
+    "height": 632
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16MG PFIZER 3X10",
+      "so_luong": "1",
+      "don_vi_tinh": "Vỉ",
+      "don_gia": "40,000",
+      "thanh_tien": "40,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ACEMUC 200 SANOFI 3X10",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,700",
+      "thanh_tien": "113,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "AUGMENTIN 1G GSK 2X7",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "20,429",
+      "thanh_tien": "572,012"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ALLERPHAST 180MG MEBIPHAR 1X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,500",
+      "thanh_tien": "35,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "GLOTADOL 650 ABBOTT 200V",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "650",
+      "thanh_tien": "13,000"
+    }
+  ]
+}

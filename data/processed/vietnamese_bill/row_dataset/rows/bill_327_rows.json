@@ -1,0 +1,112 @@
+{
+  "bill_id": "bill_327",
+  "image_size": {
+    "width": 905,
+    "height": 388
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_15h38m00s648_ry3spq5afa91c94c224efd859850bce45095fe0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 327,
+  "ocr_run_id": "c5cac01f-f6af-47c7-ae33-2fb7502e08cc",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        46,
+        21,
+        891,
+        113
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.92,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001"
+      ],
+      "ocr_texts": [
+        "01.Augmentin250mg(250mg/31.25mg)",
+        "140.000",
+        "10G6ix14.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 250mg (250mg/31.25mg)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "14,000",
+        "thanh_tien": "140,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        135,
+        893,
+        238
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.8462,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "o2.Bioflora100mg",
+        "80,000",
+        "10G6ix8,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bioflora 100mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "8,000",
+        "thanh_tien": "80,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        38,
+        260,
+        892,
+        363
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.8,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "03.Ofloyid 0.3%(Nho Mat)",
+        "70,000",
+        "l Hop x 70,000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Oflovid 0.3% (Nhỏ Mắt)",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "70,000",
+        "thanh_tien": "70,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "bill_id": "bill_228",
+  "image_size": {
+    "width": 788,
+    "height": 215
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d04da829699b417eb8b4fb49ced82d330_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 228,
+  "ocr_run_id": "4d9cac96-a692-49b7-85ac-6c68d212243c",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        56,
+        16,
+        725,
+        149
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "600mg",
+        "1.VIHACAPS",
+        "Losx1050525",
+        "Handung29/05/2027",
+        "449.400",
+        "8.025",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "VIHACAPS 600mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.025",
+        "thanh_tien": "449.400"
+      }
+    }
+  ]
+}

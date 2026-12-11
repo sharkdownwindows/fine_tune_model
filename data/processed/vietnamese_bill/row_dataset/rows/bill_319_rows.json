@@ -1,0 +1,89 @@
+{
+  "bill_id": "bill_319",
+  "image_size": {
+    "width": 996,
+    "height": 189
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_10h11m35s971_4qi7rrfa2caabeb7f047f7bc83691495d392fa0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 319,
+  "ocr_run_id": "7cd0bef5-8735-4100-b961-657b06a6cf86",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        121,
+        79,
+        891,
+        121
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "Khäm benh",
+        "1",
+        "1",
+        "110.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "110.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        118,
+        136,
+        891,
+        178
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2",
+        "Acid Uric",
+        "1",
+        "55.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Acid Uric",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "55.000"
+      }
+    }
+  ]
+}

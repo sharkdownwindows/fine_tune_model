@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_844",
+  "image_size": {
+    "width": 712,
+    "height": 509
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_14h58m38s471_qj4tyc06fc8b0146a9411994b2c7b627fe64f10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 844,
+  "ocr_run_id": "31105fc4-c7e2-4fdd-92f9-cb725ce484e4",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        40,
+        4,
+        652,
+        139
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.BRONUCK0.1%5m",
+        "Handung07/10/2026",
+        "L6sxH585",
+        "1 Chai x",
+        "134.399",
+        "134.399"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BRONUCK 0.1% 5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "134.399",
+        "thanh_tien": "134.399"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        36,
+        160,
+        656,
+        291
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.DIQUAS3%5ml",
+        "Han dung11/07/2c26",
+        "Losx.MS2767",
+        "1Lo x",
+        "136.159",
+        "136.159"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DIQUAS 3% 5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "136.159",
+        "thanh_tien": "136.159"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        36,
+        295,
+        654,
+        453
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.GILOBA40rmg",
+        "OOAHOOOIOYG",
+        "Hn dung05/12/2",
+        "28Vien x",
+        "3.8",
+        "107.800"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GILOBA 40mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.850",
+        "thanh_tien": "107.800"
+      }
+    }
+  ]
+}

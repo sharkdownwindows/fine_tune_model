@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_512",
+  "sample_index": 512,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 512,
+  "source_image": "img_20251216_22h23m52s570_5dtbpvd06a55bd878f4c24bb16afd8bab14f7a0_0.jpg",
+  "image_size": {
+    "width": 719,
+    "height": 261
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Anaferon",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5,450",
+      "thanh_tien": "109,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Elferalgan 150mg (Gói)",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "3,000",
+      "thanh_tien": "15,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Hydrite gói",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "2,700",
+      "thanh_tien": "13,500"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_780",
+  "sample_index": 780,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 780,
+  "source_image": "img_20251224_09h59m46s766_vkt9jib6493becfbb54d99b9379962bd29ebd50_0.jpg",
+  "image_size": {
+    "width": 533,
+    "height": 536
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PIMOINT 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.851",
+      "thanh_tien": "67.914"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SCOLANZO 30mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.112",
+      "thanh_tien": "141.568"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "GON SA ATZETI 10/10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.972",
+      "thanh_tien": "139.216"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "VIHACAPS 600mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.025",
+      "thanh_tien": "449.400"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "PM KIDDIECAL",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.560",
+      "thanh_tien": "479.360"
+    }
+  ]
+}

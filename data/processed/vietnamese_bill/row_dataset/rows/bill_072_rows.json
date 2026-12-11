@@ -1,0 +1,56 @@
+{
+  "bill_id": "bill_072",
+  "image_size": {
+    "width": 1003,
+    "height": 316
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "426b8c6f809e494281a72806bf45915a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 72,
+  "ocr_run_id": "e1756a09-e211-4684-a486-5dccc8bff676",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        26,
+        55,
+        973,
+        194
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "PITATOR TABLETS 2mg",
+        "1.",
+        "LsXP121016",
+        "Han düng: 31/08/2028",
+        "358.932d",
+        "28 Vién X 12.819d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PITATOR TABLETS 2mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.819",
+        "thanh_tien": "358.932"
+      }
+    }
+  ]
+}

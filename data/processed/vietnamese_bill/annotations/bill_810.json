@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_810",
+  "sample_index": 810,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 810,
+  "source_image": "img_20251224_15h32m33s448_5x85x60e68ade438124eb4bc7525f7b5b2fb6d0_0.jpg",
+  "image_size": {
+    "width": 623,
+    "height": 587
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zealargy 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.087",
+      "thanh_tien": "182.610"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Menzag - tuýp 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "89.525",
+      "thanh_tien": "89.525"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Dalibour - chai 60ml",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "12.285",
+      "thanh_tien": "24.570"
+    }
+  ]
+}

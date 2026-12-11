@@ -1,0 +1,212 @@
+{
+  "bill_id": "bill_912",
+  "image_size": {
+    "width": 549,
+    "height": 647
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_18h50m31s248_r3wcg1289afdcfc06d4109ab079b12c37e8e360_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 912,
+  "ocr_run_id": "8e122bf9-0caf-4dbd-b982-e53f28c61468",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        20,
+        13,
+        489,
+        105
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.ERXIB",
+        "90mg",
+        "Losx2510005",
+        "Han dung18/10/2028",
+        "4.400",
+        "61.600",
+        "14Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ERXIB 90mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.400",
+        "thanh_tien": "61.600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        137,
+        491,
+        231
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2STADNEX20CAP",
+        "LosX400825",
+        "Han dung26/08/2028",
+        "2.915",
+        "40.810",
+        "14Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "STADNEX 20 CAP",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.915",
+        "thanh_tien": "40.810"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        260,
+        489,
+        353
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "10mg",
+        "3 BAMIFEN",
+        "Losx120172",
+        "Han dung30/11/2029",
+        "2.860",
+        "28Vienx",
+        "80.080"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BAMIFEN 10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.860",
+        "thanh_tien": "80.080"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        18,
+        378,
+        491,
+        476
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "5mg",
+        "4.MIRENZINE",
+        "Losx.050725",
+        "Han dung03/07/2028",
+        "1.265",
+        "14Vien x",
+        "17.710"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MIRENZINE 5mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.265",
+        "thanh_tien": "17.710"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        505,
+        489,
+        599
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "80mg",
+        "5.BILOBAN",
+        "Han dung30/06/2027",
+        "Lsx32061084X",
+        "28Vien x",
+        "6.741",
+        "188.748"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "BILOBAN 80mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.741",
+        "thanh_tien": "188.748"
+      }
+    }
+  ]
+}

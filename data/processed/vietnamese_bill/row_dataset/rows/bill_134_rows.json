@@ -1,0 +1,214 @@
+{
+  "bill_id": "bill_134",
+  "image_size": {
+    "width": 613,
+    "height": 614
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "7aaca00db05e4adfb0c01c5dabe04d9d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 134,
+  "ocr_run_id": "79dbad5a-683b-4862-8c7d-75c539dca803",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        61,
+        561,
+        152
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "Oxacilina arena 500mg capsules",
+        "1",
+        "28",
+        "5.498",
+        "153.944",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Oxacilina arena 500mg capsules",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.498",
+        "thanh_tien": "153.944"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        27,
+        162,
+        564,
+        256
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "MEDROL16MG",
+        "2",
+        "4.039",
+        "14",
+        "56.546",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDROL 16MG",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.039",
+        "thanh_tien": "56.546"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        260,
+        566,
+        360
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "Zynadex 40mg",
+        "3",
+        "8.988",
+        "21",
+        "Vien",
+        "188.748"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Zynadex 40mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.988",
+        "thanh_tien": "188.748"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        31,
+        368,
+        567,
+        466
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "Bisufat",
+        "+",
+        "4.950",
+        "14",
+        "Vién",
+        "69.300"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Bisufat",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.950",
+        "thanh_tien": "69.300"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        24,
+        475,
+        567,
+        607
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000036",
+        "p0_b000034",
+        "p0_b000037",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "BACTEROCIN OINT-TUYP",
+        "5",
+        "15G",
+        "110.250",
+        "1",
+        "110.250",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "BACTEROCIN OINT - TUÝP 15G",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "110.250",
+        "thanh_tien": "110.250"
+      }
+    }
+  ]
+}

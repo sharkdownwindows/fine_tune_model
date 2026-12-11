@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_537",
+  "sample_index": 537,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 537,
+  "source_image": "img_20251217_13h55m28s076_o7nmev08f8768b421741f5b1087f4f3f17b0c80_0.jpg",
+  "image_size": {
+    "width": 808,
+    "height": 302
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Redlip (Fenofibrate 145mg)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,490",
+      "thanh_tien": "194,700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Livosil (Silymarin 140mg)",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,480",
+      "thanh_tien": "448,800"
+    }
+  ]
+}

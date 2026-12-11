@@ -1,0 +1,95 @@
+{
+  "bill_id": "bill_615",
+  "image_size": {
+    "width": 886,
+    "height": 425
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251219_11h00m56s936_ez07vt750f5a90ca404e32a7e87e701b30076a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 615,
+  "ocr_run_id": "8f39802f-64c3-4279-9238-72db5574de67",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        28,
+        51,
+        855,
+        184
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "HCQ 200mg",
+        "1.",
+        "L sxG500286",
+        "Han düng05/02/2028",
+        "137.984",
+        "28 Vién X 4.928d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HCQ 200mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.928",
+        "thanh_tien": "137.984"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        28,
+        262,
+        857,
+        400
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "HORNOL",
+        "2.",
+        "L sx250895",
+        "Han düng:27/05/2028",
+        "258.720d",
+        "4.620 d",
+        "56 Vien X"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "HORNOL",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.620",
+        "thanh_tien": "258.720"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "document-2.0",
+  "receipt_id": "19df66e6-975d-4841-8fb1-63d532d5e796",
+  "ocr_run_id": "d398ef3a-6a56-453f-b305-a76cd0df8892",
+  "pages": [
+    {
+      "page_index": 0,
+      "evidence": {
+        "schema_version": "1.3",
+        "receipt_id": "19df66e6-975d-4841-8fb1-63d532d5e796",
+        "ocr_run_id": "d398ef3a-6a56-453f-b305-a76cd0df8892",
+        "engine": {
+          "name": "paddleocr",
+          "version": "3.0.3"
+        },
+        "image": {
+          "width_px": 750,
+          "height_px": 113
+        },
+        "blocks": [
+          {
+            "block_id": "p0_b000000",
+            "text": "Zham Y hoc co truyen",
+            "confidence": 0.821787,
+            "polygon": [
+              {
+                "x": 0.046667,
+                "y": 0.088496
+              },
+              {
+                "x": 0.416,
+                "y": 0.115044
+              },
+              {
+                "x": 0.416,
+                "y": 0.353982
+              },
+              {
+                "x": 0.046667,
+                "y": 0.327434
+              }
+            ],
+            "reading_order": 0
+          },
+          {
+            "block_id": "p0_b000001",
+            "text": "150.000",
+            "confidence": 0.969502,
+            "polygon": [
+              {
+                "x": 0.04,
+                "y": 0.557522
+              },
+              {
+                "x": 0.18,
+                "y": 0.539823
+              },
+              {
+                "x": 0.181333,
+                "y": 0.787611
+              },
+              {
+                "x": 0.041333,
+                "y": 0.80531
+              }
+            ],
+            "reading_order": 1
+          },
+          {
+            "block_id": "p0_b000002",
+            "text": "150.000",
+            "confidence": 0.995619,
+            "polygon": [
+              {
+                "x": 0.768,
+                "y": 0.530973
+              },
+              {
+                "x": 0.912,
+                "y": 0.548673
+              },
+              {
+                "x": 0.910667,
+                "y": 0.778761
+              },
+              {
+                "x": 0.768,
+                "y": 0.752212
+              }
+            ],
+            "reading_order": 2
+          }
+        ],
+        "average_confidence": 0.928969,
+        "duration_ms": 157
+      }
+    }
+  ]
+}

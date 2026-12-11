@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_366",
+  "sample_index": 366,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 366,
+  "source_image": "img_20251213_15h28m24s311_0197y25d2be59f52c3434e9e165c7728b9faaf0_0.jpg",
+  "image_size": {
+    "width": 772,
+    "height": 364
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BETASERC 24mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.379",
+      "thanh_tien": "178.612"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TANGANIL 500mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.073",
+      "thanh_tien": "142.044"
+    }
+  ]
+}

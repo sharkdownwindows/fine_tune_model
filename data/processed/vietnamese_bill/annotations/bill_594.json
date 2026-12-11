@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_594",
+  "sample_index": 594,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 594,
+  "source_image": "img_20251218_18h06m56s940_muve01a761ebc0b0f4406588dc57690dc0fec80_0.jpg",
+  "image_size": {
+    "width": 685,
+    "height": 515
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Silygamma 150mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.428",
+      "thanh_tien": "325.680"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Melopower 300mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.740",
+      "thanh_tien": "224.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Lipanthyl 200mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.547",
+      "thanh_tien": "226.410"
+    }
+  ]
+}

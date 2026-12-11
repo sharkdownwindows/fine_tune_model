@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_203",
+  "sample_index": 203,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 203,
+  "source_image": "ba9de33ecf944880903f5189c6fde8460_0.jpg",
+  "image_size": {
+    "width": 734,
+    "height": 552
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Revole 40Mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.484",
+      "thanh_tien": "307.104"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Amoxicillin 500Mg (Ireland)",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.310",
+      "thanh_tien": "129.360"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Tavanic 500Mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "39.109",
+      "thanh_tien": "547.526"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Abzodims 300Mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.857",
+      "thanh_tien": "327.992"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Ibutop 50",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "221.760"
+    }
+  ]
+}

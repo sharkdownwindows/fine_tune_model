@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_373",
+  "sample_index": 373,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 373,
+  "source_image": "img_20251213_21h13m06s088_d2vuq77dcd2925aa4b41208ca52fd7a6f5b05f0_0.jpg",
+  "image_size": {
+    "width": 380,
+    "height": 275
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Oratane 5mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.305",
+      "thanh_tien": "738.300"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "359.520"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bisufat",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "297.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Cicaplast BAUME B5+ 40ml - La roche",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "312.535",
+      "thanh_tien": "312.535"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Sensitive skin cleanser 250ml - Auvi",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "346.680",
+      "thanh_tien": "346.680"
+    }
+  ]
+}

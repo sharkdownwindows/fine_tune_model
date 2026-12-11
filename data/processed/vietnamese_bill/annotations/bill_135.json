@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_135",
+  "sample_index": 135,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 135,
+  "source_image": "7c42ce94ce8649468930b042c4a991690_0.jpg",
+  "image_size": {
+    "width": 732,
+    "height": 675
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Rotalzon 50mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "6,960",
+      "thanh_tien": "208,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Zebacef 300mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "23,540",
+      "thanh_tien": "329,560"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Cenex Cap 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "8,050",
+      "thanh_tien": "112,700"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Litopau Tab 50mg",
+      "so_luong": "90",
+      "don_vi_tinh": "",
+      "don_gia": "4,800",
+      "thanh_tien": "432,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Normodipine 5mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "4,650",
+      "thanh_tien": "139,500"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Banitase",
+      "so_luong": "90",
+      "don_vi_tinh": "",
+      "don_gia": "8,000",
+      "thanh_tien": "720,000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Pawentik 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "6,955",
+      "thanh_tien": "417,300"
+    }
+  ]
+}

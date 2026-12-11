@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_760",
+  "sample_index": 760,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 760,
+  "source_image": "img_20251223_20h27m46s441_9g5mid64cde6f0a83444c19d5675889e57bc160_0.jpg",
+  "image_size": {
+    "width": 822,
+    "height": 244
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SYMBICORT TUR 120 dose 160/4.5mcg",
+      "so_luong": "1",
+      "don_vi_tinh": "Ống",
+      "don_gia": "455.700",
+      "thanh_tien": "455.700"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_621",
+  "sample_index": 621,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 621,
+  "source_image": "img_20251219_16h07m28s793_2g2jmw4f15aebcc3934fca8a981b2b516f30140_0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 363
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siêu âm ổ bụng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "132.900",
+      "thanh_tien": "132.900"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Bioflora 100MG",
+      "so_luong": "14",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "5.885",
+      "thanh_tien": "82.390"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_215",
+  "image_size": {
+    "width": 930,
+    "height": 239
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "c668e506409247769cbcbc44e2912f990_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 215,
+  "ocr_run_id": "4f5f6bd5-d9dc-4368-a6b6-1cc39afbca02",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        65,
+        916,
+        104
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "Enterogermina Sml",
+        "Ong",
+        "8883",
+        "71,064",
+        "8"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Enterogermina 5ml",
+        "so_luong": "8",
+        "don_vi_tinh": "Ông",
+        "don_gia": "8883",
+        "thanh_tien": "71,064"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        118,
+        919,
+        163
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Ong",
+        "Oralegic 5nl",
+        "9020",
+        "4",
+        "36,080"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Oralegic 5ml",
+        "so_luong": "4",
+        "don_vi_tinh": "Ông",
+        "don_gia": "9020",
+        "thanh_tien": "36,080"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        179,
+        919,
+        216
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "Chai",
+        "SterimarBaby",
+        "115000",
+        "1",
+        "115,000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Sterimar Baby",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "115000",
+        "thanh_tien": "115,000"
+      }
+    }
+  ]
+}

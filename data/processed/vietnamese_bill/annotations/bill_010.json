@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_010",
+  "sample_index": 10,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 10,
+  "source_image": "109f64df5c49447db13a5ed4695af9080_0.jpg",
+  "image_size": {
+    "width": 910,
+    "height": 440
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Constipass",
+      "so_luong": "6",
+      "don_vi_tinh": "Gói",
+      "don_gia": "29.700",
+      "thanh_tien": "178.200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Eli Hestabon",
+      "so_luong": "6",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.136",
+      "thanh_tien": "36.816"
+    }
+  ]
+}

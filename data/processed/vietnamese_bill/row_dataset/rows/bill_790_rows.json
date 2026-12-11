@@ -1,0 +1,123 @@
+{
+  "bill_id": "bill_790",
+  "image_size": {
+    "width": 1006,
+    "height": 233
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_12h24m25s102_0y3xo55826297d4ea94c6b858a5d66c2c32aba0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 790,
+  "ocr_run_id": "b536bfde-c474-4c35-8c3e-1eb1709e822d",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        79,
+        66,
+        889,
+        107
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "418.880",
+        "56V",
+        "7.480",
+        "Mimelin [02]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Mimelin [02]",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.480",
+        "thanh_tien": "418.880"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        80,
+        124,
+        889,
+        164
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "718.480",
+        "56V",
+        "12.830",
+        "Paincerin 02"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Paincerin [02]",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.830",
+        "thanh_tien": "718.480"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        79,
+        177,
+        890,
+        226
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "28V",
+        "344.400",
+        "12.300",
+        "My-Rise[02]"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "My-Rise [02]",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.300",
+        "thanh_tien": "344.400"
+      }
+    }
+  ]
+}

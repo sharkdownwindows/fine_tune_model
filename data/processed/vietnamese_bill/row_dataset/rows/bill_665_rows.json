@@ -1,0 +1,239 @@
+{
+  "bill_id": "bill_665",
+  "image_size": {
+    "width": 613,
+    "height": 436
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_09h10m26s214_9lfvqb0f863a5cf31746d2bbf25cba9d5e79860_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 665,
+  "ocr_run_id": "be2d95a8-b930-4231-9356-a0accd8cece9",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        39,
+        74,
+        572,
+        127
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC]Khäm dich",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        37,
+        124,
+        573,
+        156
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "1",
+        "2.S6khäm benh"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        39,
+        160,
+        573,
+        241
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "73.830",
+        "73.830",
+        "1",
+        "3.AziPHAR",
+        "200MG/5ML(CHAI",
+        "15G)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "AziPHAR 200MG/5ML (CHAI 15G)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "73.830",
+        "thanh_tien": "73.830"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        40,
+        237,
+        573,
+        291
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "55.640",
+        "55.640",
+        "1",
+        "OleXON SCHAI",
+        "4.",
+        "90ML)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "OleXON S (CHAI 90ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "55.640",
+        "thanh_tien": "55.640"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        40,
+        290,
+        573,
+        348
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "126.000",
+        "126.000",
+        "1",
+        "5.Pro-Acidol Plus",
+        "LQ50G"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+        "so_luong": "1",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        39,
+        342,
+        573,
+        426
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000035",
+        "p0_b000036"
+      ],
+      "ocr_texts": [
+        "79.715",
+        "79.715",
+        "1",
+        "6.Quincef",
+        "125mg/5mlChai",
+        "50ml)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Quincef 125mg/5ml (Chai 50ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "79.715",
+        "thanh_tien": "79.715"
+      }
+    }
+  ]
+}

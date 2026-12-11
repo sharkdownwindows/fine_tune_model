@@ -1,0 +1,228 @@
+{
+  "bill_id": "bill_892",
+  "image_size": {
+    "width": 614,
+    "height": 630
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_12h55m44s280_3ws5vgbc8dde373cb446e4a47ee6b051f1a55e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 892,
+  "ocr_run_id": "0ba664ed-5b52-4d7e-abf2-34f00a64e3ce",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        36,
+        587,
+        159
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Cadigrel",
+        "792,000",
+        "60 Vien",
+        "13,200",
+        "(Clopidogrel",
+        "75mg)",
+        "HanSD31/05/2028",
+        "L6SXET0245002A"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Cadigrel (Clopidogrel 75mg)",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "13,200",
+        "thanh_tien": "792,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        25,
+        163,
+        590,
+        255
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "Telroto 40mg",
+        "257,400",
+        "30vien",
+        "8,580",
+        "(Telmisartan)",
+        "HanSD30/04/2028",
+        "LSXBNB9M04"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Telroto 40mg (Telmisartan)",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8,580",
+        "thanh_tien": "257,400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        27,
+        259,
+        593,
+        378
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "Feelnor",
+        "317,400",
+        "120Vien",
+        "2,645",
+        "3Trimetazidine",
+        "20mg)",
+        "HanSD30/04/2030",
+        "LSX25002"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Feelnor (Trimetazidine 20mg)",
+        "so_luong": "120",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,645",
+        "thanh_tien": "317,400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        28,
+        384,
+        596,
+        498
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "Assovas",
+        "313,500",
+        "10,450",
+        "30Vien",
+        "4Atorvastatin",
+        "20mg)",
+        "Han SD31/03/2027",
+        "LSXB7942"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Assovas (Atorvastatin 20mg)",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10,450",
+        "thanh_tien": "313,500"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        28,
+        503,
+        599,
+        624
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000041",
+        "p0_b000043",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "Hemoral",
+        "455,400",
+        "3,795",
+        "120Vien",
+        "5 (Diosmin,",
+        "hesperidin)",
+        "HanSD:28/02/2027",
+        "L6SX25b0313"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Hemoral (Diosmin, hesperidin)",
+        "so_luong": "120",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,795",
+        "thanh_tien": "455,400"
+      }
+    }
+  ]
+}

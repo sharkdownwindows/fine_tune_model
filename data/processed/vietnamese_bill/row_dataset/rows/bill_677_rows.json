@@ -1,0 +1,200 @@
+{
+  "bill_id": "bill_677",
+  "image_size": {
+    "width": 607,
+    "height": 414
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_16h26m17s917_abxik545def19d8b7e442ab2507261669493690_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 677,
+  "ocr_run_id": "eb6e0691-ce35-4cff-ac02-4efbbb27c9d9",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        84,
+        572,
+        151
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC] Khäm dich",
+        "vu theo yéu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        143,
+        572,
+        181
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "63.000",
+        "63.000",
+        "2.Tap cac kieu tho",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Tập các kiểu thở",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "63.000",
+        "thanh_tien": "63.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        42,
+        185,
+        572,
+        221
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "63.000",
+        "63.000",
+        "1",
+        "3.Tap ho có tro giup"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Tập ho có trợ giúp",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "63.000",
+        "thanh_tien": "63.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        42,
+        230,
+        572,
+        343
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "47.185",
+        "9.437",
+        "5",
+        "4.Fysoline",
+        "HYPERTONIC",
+        "SOLUTION(ONG",
+        "5ML)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+        "so_luong": "5",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "9.437",
+        "thanh_tien": "47.185"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        42,
+        340,
+        570,
+        397
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "22.550",
+        "4.510",
+        "5",
+        "S.SirHedera",
+        "0,035G/5MLG6I"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Sirô Hedera 0,035G/5ML (GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "4.510",
+        "thanh_tien": "22.550"
+      }
+    }
+  ]
+}

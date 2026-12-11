@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_313",
+  "sample_index": 313,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 313,
+  "source_image": "img_20251212_08h01m00s075_p60nsb770ad3933f224fc2850afa63665878980_0.jpg",
+  "image_size": {
+    "width": 704,
+    "height": 457
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ALPHACHOAY SANOFI H/30V",
+      "so_luong": "28",
+      "don_vi_tinh": "Vien",
+      "don_gia": "2,199",
+      "thanh_tien": "61,572"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MONTIGET 4MG H/14G",
+      "so_luong": "14",
+      "don_vi_tinh": "GOI",
+      "don_gia": "4,400",
+      "thanh_tien": "61,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "KM BINH NUOC TRUNG SON 700ML",
+      "so_luong": "1",
+      "don_vi_tinh": "BINH",
+      "don_gia": "0",
+      "thanh_tien": "0"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "PULMICORT 500/2 H/20TEP",
+      "so_luong": "28",
+      "don_vi_tinh": "TEP",
+      "don_gia": "15,000",
+      "thanh_tien": "420,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "ZENSALBU 2,5 H/10A",
+      "so_luong": "28",
+      "don_vi_tinh": "ONG",
+      "don_gia": "4,900",
+      "thanh_tien": "137,200"
+    }
+  ]
+}

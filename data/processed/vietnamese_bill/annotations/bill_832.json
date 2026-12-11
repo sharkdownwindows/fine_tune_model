@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_832",
+  "sample_index": 832,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 832,
+  "source_image": "img_20251225_10h49m36s338_snrw8y915cdfd9e2b74fd2b3f9e766306ff4b60_0.jpg",
+  "image_size": {
+    "width": 508,
+    "height": 139
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Forxiga 10mg-h/28",
+      "so_luong": "28,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "19.361,90",
+      "thanh_tien": "542.133,20"
+    }
+  ]
+}

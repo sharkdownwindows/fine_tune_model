@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_556",
+  "sample_index": 556,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 556,
+  "source_image": "img_20251217_22h36m17s894_llmi9t43414e8145ed4a45a0dd8edfebb1cc3d0_0.jpg",
+  "image_size": {
+    "width": 537,
+    "height": 163
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Điều trị bằng từ trường xuyên sọ [Không bao gồm mũ đánh dấu]",
+      "so_luong": "5",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "2.375.000"
+    }
+  ]
+}

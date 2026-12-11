@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_517",
+  "sample_index": 517,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 517,
+  "source_image": "img_20251217_01h14m03s402_iu8b7j139e0c263134426b82d524b87580d2210_1.jpg",
+  "image_size": {
+    "width": 593,
+    "height": 577
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "zensalbu nebules 2,5mg/2,5ml",
+      "so_luong": "9",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "43.659"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+      "so_luong": "3",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "13.530"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Berztin DT 5 mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "6.558"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "41.730"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Elumast 4 mg",
+      "so_luong": "2",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "25.616"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Elumast 4 mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "358.624"
+    }
+  ]
+}

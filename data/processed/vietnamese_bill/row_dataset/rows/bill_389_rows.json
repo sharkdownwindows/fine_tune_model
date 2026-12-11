@@ -1,0 +1,98 @@
+{
+  "bill_id": "bill_389",
+  "image_size": {
+    "width": 1192,
+    "height": 451
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_11h23m28s055_ocw1ex5f96452c9c2f4589a6e6ab16e10300a90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 389,
+  "ocr_run_id": "dbf3ae59-a68a-47f3-9ebb-35748f21f244",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        82,
+        138,
+        1187,
+        272
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "#1 HAPACOL 325mg H/100 (Acetaminophen) (1047001",
+        "INTC00003",
+        "4,000",
+        "Vien",
+        "10",
+        "400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HAPACOL 325mg H/100 (Acetaminophen) (1047001-INTC00003)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "400",
+        "thanh_tien": "4,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        82,
+        284,
+        1120,
+        412
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "#2 DESLORATADINE/GENEPHARM (Desloratadine)",
+        "(H/30)(1049696-30373",
+        "50,000",
+        "Vien",
+        "5",
+        "10,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DESLORATADINE/GENEPHARM (Desloratadine) (H/30) (1049696-30373)",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10,000",
+        "thanh_tien": "50,000"
+      }
+    }
+  ]
+}

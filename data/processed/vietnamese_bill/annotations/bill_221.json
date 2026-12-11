@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_221",
+  "sample_index": 221,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 221,
+  "source_image": "c787e3728a1141cf97e93d6b656624750_0.jpg",
+  "image_size": {
+    "width": 763,
+    "height": 496
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Vinsylat 500",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13.899",
+      "thanh_tien": "83.394"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Biflufen 100mg",
+      "so_luong": "4",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.235",
+      "thanh_tien": "44.940"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Duphaston 10mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.510",
+      "thanh_tien": "95.100"
+    }
+  ]
+}

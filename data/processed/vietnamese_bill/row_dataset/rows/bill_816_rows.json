@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_816",
+  "image_size": {
+    "width": 709,
+    "height": 547
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_16h25m05s813_0arkthce9bc6ee01da4ebc80d903f7ea8be83e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 816,
+  "ocr_run_id": "e8656e39-c71a-4417-a0ce-0b630827f230",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        18,
+        6,
+        618,
+        111
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.ESTOR40mg",
+        "L6sXPR9889",
+        "Handung31/12/2026",
+        "28 Vien x",
+        "238.728",
+        "8.526"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ESTOR 40mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.526",
+        "thanh_tien": "238.728"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        141,
+        618,
+        240
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.8333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.1BUTOP",
+        "50mg",
+        "Handung:12/11/2028",
+        "Lsx250969",
+        "84 Vien x",
+        "332.640",
+        "3.960"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "IBUTOP 50mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.960",
+        "thanh_tien": "332.640"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        20,
+        269,
+        618,
+        366
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "3.GRAZYME",
+        "Handung:09/10/2027",
+        "LsXAC250196A",
+        "3.740",
+        "84 Vien x",
+        "314.160"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GRAZYME",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.740",
+        "thanh_tien": "314.160"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        392,
+        703,
+        541
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.EVALDEZ50mg",
+        "Handung03/09/2028",
+        "L6sX251757",
+        "3.630",
+        "28Vien x",
+        "DAGIAO"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "EVALDEZ 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.630",
+        "thanh_tien": "101.640"
+      }
+    }
+  ]
+}

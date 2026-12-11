@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_391",
+  "sample_index": 391,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 391,
+  "source_image": "img_20251214_14h11m43s415_r3a95v7e85e91d5f9a49b5bba289fa3f01ee690_0.jpg",
+  "image_size": {
+    "width": 845,
+    "height": 216
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Y học cổ truyền - NG",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "120.000",
+      "thanh_tien": "120.000"
+    }
+  ]
+}

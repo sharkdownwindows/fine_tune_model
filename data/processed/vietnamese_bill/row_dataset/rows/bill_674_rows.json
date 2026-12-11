@@ -1,0 +1,56 @@
+{
+  "bill_id": "bill_674",
+  "image_size": {
+    "width": 727,
+    "height": 192
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_15h09m25s748_ije2ty99c253873dd34965ae79cd50acaf6c040_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 674,
+  "ocr_run_id": "92cf7db3-4428-44c1-badd-bd6a6ede12bc",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        54,
+        18,
+        683,
+        138
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.BLUTI 8Cmg",
+        "L.sxL251792",
+        "Hndung.31/08/2028",
+        "702.576",
+        "25.092",
+        "28Vinx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BLUTI 80mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "25.092",
+        "thanh_tien": "702.576"
+      }
+    }
+  ]
+}

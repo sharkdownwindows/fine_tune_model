@@ -1,0 +1,143 @@
+{
+  "bill_id": "bill_458",
+  "image_size": {
+    "width": 709,
+    "height": 516
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_20h23m02s485_4d9vf43e0a1ace1f684552875803dde828c6940_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 458,
+  "ocr_run_id": "87a9e221-b6ba-4d69-8537-43a54114e0c7",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        50,
+        110,
+        689,
+        223
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Iba-mentin",
+        "16.886",
+        "236.404",
+        "14",
+        "Vien",
+        "1000mg/62,5mg",
+        "S616250446",
+        "HSD:14/06/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Iba-mentin 1000mg/62,5mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "16.886",
+        "thanh_tien": "236.404"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        48,
+        245,
+        689,
+        442
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "10.154",
+        "10",
+        "101.540",
+        "Ong",
+        "Paluzine",
+        "HSD:06/10/2027",
+        "So16:1525021",
+        "1I.Hang hóa khäc",
+        "Pd",
+        "1369.600369.600",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Paluzine",
+        "so_luong": "10",
+        "don_vi_tinh": "Ông",
+        "don_gia": "10.154",
+        "thanh_tien": "101.540"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        48,
+        430,
+        565,
+        505
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 0.8,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "GANIKDERMA",
+        "HSD:01/05/2028",
+        "S1GD250601"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pd GANIKDERMA",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "369.600",
+        "thanh_tien": "369.600"
+      }
+    }
+  ]
+}

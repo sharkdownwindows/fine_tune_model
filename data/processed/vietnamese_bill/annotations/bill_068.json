@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_068",
+  "sample_index": 68,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 68,
+  "source_image": "369_5__0.jpg",
+  "image_size": {
+    "width": 445,
+    "height": 294
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VASTAREL OD 80MG SERVIER 3X10",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,000",
+      "thanh_tien": "196,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GLYXAMBI 25MG/5MG BOEHRINGER 3X10",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "43,000",
+      "thanh_tien": "1,204,000"
+    }
+  ]
+}

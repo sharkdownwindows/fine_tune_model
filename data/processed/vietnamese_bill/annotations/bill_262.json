@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_262",
+  "sample_index": 262,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 262,
+  "source_image": "fa14dfa7f55a42479e95b59a564e33e90_0.jpg",
+  "image_size": {
+    "width": 791,
+    "height": 339
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZEALARGY 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.885",
+      "thanh_tien": "164.780"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "THAZOLXEN 10mg/10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "31.030",
+      "thanh_tien": "31.030"
+    }
+  ]
+}

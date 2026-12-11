@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_654",
+  "sample_index": 654,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 654,
+  "source_image": "img_20251220_20h04m22s557_ps5w7lf6579d2919cc4bebb5fabb9e263052260_0.jpg",
+  "image_size": {
+    "width": 682,
+    "height": 772
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sporal 100mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.087",
+      "thanh_tien": "211.218"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Livosil 140mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.831",
+      "thanh_tien": "95.634"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Tadaritin 5mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.257",
+      "thanh_tien": "157.710"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "CREDERM LOTION - HỘP 40ML",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Dercos anti-dandruff shampoo 200ml - Vichy",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "378.196",
+      "thanh_tien": "378.196"
+    }
+  ]
+}

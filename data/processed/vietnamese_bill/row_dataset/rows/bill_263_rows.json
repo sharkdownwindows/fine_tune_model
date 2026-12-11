@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_263",
+  "image_size": {
+    "width": 663,
+    "height": 297
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "fb14ac2b3e104b84901f058dc35f87c60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 263,
+  "ocr_run_id": "8303a12b-1e43-4441-805e-b8a5943e6f7e",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        8,
+        586,
+        112
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.HEALIT 15g",
+        "L6sX.V030324",
+        "Handung31/03/2027",
+        "714.000",
+        "714.000",
+        "1 Tuyp x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HEALIT 15g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "714.000",
+        "thanh_tien": "714.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        146,
+        583,
+        252
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.TAZORETIN GEL0.3%10g",
+        "Handung09/04/2028",
+        "L6sX070425",
+        "157.481",
+        "157.481",
+        "1Tuyp"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "TAZORETIN GEL 0.3% 10g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "157.481",
+        "thanh_tien": "157.481"
+      }
+    }
+  ]
+}

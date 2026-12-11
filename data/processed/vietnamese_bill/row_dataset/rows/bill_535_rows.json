@@ -1,0 +1,305 @@
+{
+  "bill_id": "bill_535",
+  "image_size": {
+    "width": 618,
+    "height": 748
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_12h41m53s781_7qj9u549b02daa7abc471bb33ff1d5d1afce940_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 535,
+  "ocr_run_id": "3b0a6ba0-51d2-45ea-8cce-187843914bd4",
+  "gt_items": 8,
+  "generated_rows": 8,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        30,
+        56,
+        569,
+        116
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1",
+        "Dmh luong Creatinin (mau",
+        "40.000",
+        "40.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Định lượng Creatinin (mau)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "40.000",
+        "thanh_tien": "40.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        32,
+        128,
+        568,
+        189
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2",
+        "Dinh luang Glucose [Mau",
+        "40.000",
+        "40000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Định lượng Glucose [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "40.000",
+        "thanh_tien": "40.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        199,
+        567,
+        261
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3",
+        "Do hoatdALTGPT[Mau]",
+        "44.000",
+        "1",
+        "44.000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Đo hoạt độ ALT (GPT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "44.000",
+        "thanh_tien": "44.000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        91,
+        270,
+        567,
+        330
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "Do hoat dASTGOT[Mau]",
+        "44.000",
+        "1",
+        "44.000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Đo hoạt độ AST (GOT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "44.000",
+        "thanh_tien": "44.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        34,
+        341,
+        568,
+        429
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.8636,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "Eo hoat d GGfGama Glutamyl",
+        "5",
+        "Transferase)[Mau]",
+        "40.000",
+        "40.000"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamyl Transferase) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "40.000",
+        "thanh_tien": "40.000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        27,
+        437,
+        570,
+        528
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "Tong phan tich té bao mau ngoaivibang",
+        "6",
+        "may demtong tro",
+        "63.000",
+        "63.000"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm tổng trở)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "63.000",
+        "thanh_tien": "63.000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        34,
+        542,
+        570,
+        625
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "TREPONEMA PALLIDUMRPRDINH",
+        "7",
+        "TINH VA DINH LUONG",
+        "110.000",
+        "1",
+        "110.000"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "TREPONEMA PALLIDUM RPR ĐỊNH TÍNH VÀ ĐỊNH LƯỢNG",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "110.000",
+        "thanh_tien": "110.000"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        30,
+        641,
+        571,
+        731
+      ],
+      "anchor_block_id": "p0_b000038",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000043"
+      ],
+      "ocr_texts": [
+        "TREPONEMA PALLIDUMTPHADINH",
+        "&",
+        "TINHVA DINH LUONG",
+        "1",
+        "110.000",
+        "110.000"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "TREPONEMA PALLIDUM TPHA ĐỊNH TÍNH VÀ ĐỊNH LƯỢNG",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "110.000",
+        "thanh_tien": "110.000"
+      }
+    }
+  ]
+}

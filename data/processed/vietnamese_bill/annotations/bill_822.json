@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_822",
+  "sample_index": 822,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 822,
+  "source_image": "img_20251224_21h58m30s335_jmac2kc5ced5ed9930454d999964ba289cc7250_0.jpg",
+  "image_size": {
+    "width": 749,
+    "height": 470
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BV Lastin 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.508",
+      "thanh_tien": "75.240"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "179.760"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sovalimus 0,03% - tuýp 12g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "303.450",
+      "thanh_tien": "303.450"
+    }
+  ]
+}

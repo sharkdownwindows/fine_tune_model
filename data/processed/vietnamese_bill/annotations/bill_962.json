@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_962",
+  "sample_index": 962,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 962,
+  "source_image": "img_20251228_21h06m37s880_lah6f7e2410bd4a85b49c79abf613e0e74c49c0_0.jpg",
+  "image_size": {
+    "width": 1143,
+    "height": 553
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Alphachymotrypsin éloge 4200 đơn vị USP",
+      "so_luong": "10",
+      "don_vi_tinh": "V",
+      "don_gia": "1,700",
+      "thanh_tien": "17,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Clorpheniramin 4mg",
+      "so_luong": "5",
+      "don_vi_tinh": "V",
+      "don_gia": "200",
+      "thanh_tien": "1,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Mitux E 100mg",
+      "so_luong": "10",
+      "don_vi_tinh": "G",
+      "don_gia": "1,600",
+      "thanh_tien": "16,000"
+    }
+  ]
+}

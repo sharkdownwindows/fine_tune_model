@@ -1,0 +1,164 @@
+{
+  "bill_id": "bill_953",
+  "image_size": {
+    "width": 457,
+    "height": 437
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251228_10h29m50s140_tm0qmm0b36ff725ae543328de72aaf30494dae0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 953,
+  "ocr_run_id": "d52af9ad-1f7f-4b0c-80b8-5b9f89118abe",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        0,
+        39,
+        447,
+        131
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "VITAMINA5000IUMEKOPHAR10X10",
+        "HSD.Tren 6 thang",
+        "28Vién",
+        "300",
+        "8,400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "VITAMIN A 5000IU MEKOPHAR 10X10",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "300",
+        "thanh_tien": "8,400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        0,
+        137,
+        447,
+        231
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "ALLERPHAST180MGMEBIPHAR1X10",
+        "HSDTren6thang",
+        "14Vién",
+        "2,900",
+        "40,600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ALLERPHAST 180MG MEBIPHAR 1X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,900",
+        "thanh_tien": "40,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        0,
+        239,
+        447,
+        331
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "MEDROL16MGPFIZER3X10",
+        "HSD.Trén6thäng",
+        "5Vien",
+        "28,500",
+        "5,700"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MEDROL 16MG PFIZER 3X10",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,700",
+        "thanh_tien": "28,500"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        0,
+        334,
+        448,
+        432
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 0.9655,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "LIFED0VATE CREAM 0.05%HADIPHAR10G",
+        "HSDTren 6thang",
+        "40,300",
+        "1 Tuyp",
+        "40,300"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "LIFEDOVATE CREAM 0.05% HADIPHAR 10G",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "40,300",
+        "thanh_tien": "40,300"
+      }
+    }
+  ]
+}

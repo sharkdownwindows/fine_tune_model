@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_165",
+  "sample_index": 165,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 165,
+  "source_image": "9a7aeb88a272410bba9d91cb09b8205b0_0.jpg",
+  "image_size": {
+    "width": 1045,
+    "height": 410
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mecefix-B.E 75 Mg (Gói)",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.099",
+      "thanh_tien": "30.495"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Atisyrup Zinc (10MG/5ML - ỐNG 5ML)",
+      "so_luong": "5",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.280",
+      "thanh_tien": "26.400"
+    }
+  ]
+}

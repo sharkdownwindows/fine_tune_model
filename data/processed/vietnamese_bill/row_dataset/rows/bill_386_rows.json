@@ -1,0 +1,225 @@
+{
+  "bill_id": "bill_386",
+  "image_size": {
+    "width": 586,
+    "height": 653
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_10h24m07s748_gga9m728abe8b0a93d48538523f4278b2824ec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 386,
+  "ocr_run_id": "81d9a171-eb0c-419d-b0c1-a3b11813bc36",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        20,
+        73,
+        545,
+        174
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Doxycyclin100mg",
+        "1",
+        "S616614-Hadung22062027",
+        "587",
+        "10.436",
+        "Vien",
+        "28"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Doxycyclin 100mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "587",
+        "thanh_tien": "16.436"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        185,
+        545,
+        290
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "Medrol4mg",
+        "2",
+        "S616LT4924-Handung01102027",
+        "1130",
+        "Vien",
+        "15.820",
+        "14"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Medrol 4mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.130",
+        "thanh_tien": "15.820"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        304,
+        547,
+        407
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "Stadnex20 CAP20ing",
+        "3",
+        "S610380625-",
+        "Handg7.062028",
+        "3049",
+        "42.8",
+        "Ven",
+        "14"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Stadnex 20 CAP 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.049",
+        "thanh_tien": "42.686"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        421,
+        549,
+        524
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000036",
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "Zealargy10mg",
+        "4",
+        "S61oE1915E5013-Handang1409202",
+        "170.436",
+        "6087",
+        "Vien",
+        "28"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Zealargy 10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.087",
+        "thanh_tien": "170.436"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        18,
+        540,
+        549,
+        644
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000040",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "Asosalic-tuyp30g",
+        "5",
+        "S616:6711-Han dang31032028",
+        "101329",
+        "101329",
+        "1",
+        "TuyP"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Asosalic - tuýp 30g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "101.329",
+        "thanh_tien": "101.329"
+      }
+    }
+  ]
+}

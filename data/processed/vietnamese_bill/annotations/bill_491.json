@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_491",
+  "sample_index": 491,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 491,
+  "source_image": "img_20251216_16h08m02s526_axmtf561d301ae8ad94329b25cba6505099e0c0_0.jpg",
+  "image_size": {
+    "width": 702,
+    "height": 434
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Curam Tab 1000mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.362",
+      "thanh_tien": "89.068"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Efferalgan Eff 500mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.829",
+      "thanh_tien": "16.974"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Transamin Tablets 500mg",
+      "so_luong": "6",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.235",
+      "thanh_tien": "25.410"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Chymorich 8400 UI",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "49.500"
+    }
+  ]
+}

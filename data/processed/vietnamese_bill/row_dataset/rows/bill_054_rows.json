@@ -1,0 +1,371 @@
+{
+  "bill_id": "bill_054",
+  "image_size": {
+    "width": 515,
+    "height": 791
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "27447384a17e431d8f33735df6f733120_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 54,
+  "ocr_run_id": "113fe7f3-ab3b-4b5c-a93a-7e73ee81607c",
+  "gt_items": 8,
+  "generated_rows": 8,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        9,
+        35,
+        502,
+        126
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.9524,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "t.Kham NgoaiPK Chuyen khoa",
+        "120.000",
+        "DG:",
+        "SL:1",
+        "DVT:Lan",
+        "120.000",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Ngoại _ PK Chuyên khoa",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "120,000",
+        "thanh_tien": "120,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        10,
+        117,
+        505,
+        271
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "2.Thay bang(vet thuong hoac vet mo",
+        "15cim)",
+        "100,000",
+        "DG:",
+        "SL:1",
+        "DT:Lan",
+        "100,000",
+        "TT:",
+        "BHTT:O",
+        "BH:0",
+        "THUOC"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Thay băng (vết thương hoặc vết mổ ≤ 15cm)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "100,000",
+        "thanh_tien": "100,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        13,
+        273,
+        506,
+        357
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        ".Agi-Vita C500mg",
+        "500",
+        "DG:",
+        "SL14",
+        "DVTVien",
+        "7.000",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Agi-Vita C 500mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "500",
+        "thanh_tien": "7,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        13,
+        359,
+        507,
+        444
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "2.Ceutocid200ng",
+        "6.420",
+        "DG:",
+        "SL:14",
+        "DVTVien",
+        "89.880",
+        "TT:",
+        "RHTT:0",
+        "RH:0"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Ceutocid 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,420",
+        "thanh_tien": "89,880"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        13,
+        448,
+        506,
+        528
+      ],
+      "anchor_block_id": "p0_b000039",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000044",
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "650mg",
+        "3.Hapacol",
+        "809",
+        "DG:",
+        "SL:14",
+        "DVT:Vien",
+        "11.326",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Hapacol 650mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "809",
+        "thanh_tien": "11,326"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        16,
+        534,
+        506,
+        616
+      ],
+      "anchor_block_id": "p0_b000049",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000049",
+        "p0_b000053",
+        "p0_b000052",
+        "p0_b000051",
+        "p0_b000050",
+        "p0_b000057",
+        "p0_b000056",
+        "p0_b000055",
+        "p0_b000054"
+      ],
+      "ocr_texts": [
+        "4.Kagasdine 20mg",
+        "500",
+        "DG:",
+        "SL:14",
+        "DVT:Vien",
+        "7,000",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Kagasdine 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "500",
+        "thanh_tien": "7,000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        14,
+        614,
+        503,
+        701
+      ],
+      "anchor_block_id": "p0_b000058",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000058",
+        "p0_b000061",
+        "p0_b000062",
+        "p0_b000060",
+        "p0_b000059",
+        "p0_b000066",
+        "p0_b000065",
+        "p0_b000064",
+        "p0_b000063"
+      ],
+      "ocr_texts": [
+        "5.Mecefix-B.E250mg",
+        "DG:",
+        "10.593",
+        "SL:14",
+        "DVTVien",
+        "148.302",
+        "TT:",
+        "BHTT:0",
+        "BH:0"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Mecefix - B.E 250mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10,593",
+        "thanh_tien": "148,302"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        16,
+        704,
+        507,
+        783
+      ],
+      "anchor_block_id": "p0_b000067",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000067",
+        "p0_b000071",
+        "p0_b000070",
+        "p0_b000068",
+        "p0_b000069",
+        "p0_b000075",
+        "p0_b000074",
+        "p0_b000072",
+        "p0_b000073"
+      ],
+      "ocr_texts": [
+        "6.Usaralphar4200Ul",
+        "5.564",
+        "DG:",
+        "DVTGoi",
+        "SL:14",
+        "77.896",
+        "TT:",
+        "BH:0",
+        "BHTT:0"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Usaralphar 4200 UI",
+        "so_luong": "14",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5,564",
+        "thanh_tien": "77,896"
+      }
+    }
+  ]
+}

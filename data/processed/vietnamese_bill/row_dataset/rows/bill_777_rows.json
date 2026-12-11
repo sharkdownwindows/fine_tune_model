@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_777",
+  "image_size": {
+    "width": 608,
+    "height": 517
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_09h09m03s462_x5f0s030782e603bb54e9caa046c89686c88dc0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 777,
+  "ocr_run_id": "35660294-f970-4870-8c7c-c492f7086099",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        33,
+        9,
+        546,
+        106
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.PHLEBODIA 600mg",
+        "Han dung30/04/2030",
+        "L6sx731o8",
+        "56 Vien x",
+        "7.293",
+        "408.408"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PHLEBODIA 600mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.293",
+        "thanh_tien": "408.408"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        29,
+        134,
+        547,
+        230
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.GIKORCEN 120mg",
+        "Handung14/09/2028",
+        "Lsx562516",
+        "6.420",
+        "359.520",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "GIKORCEN 120mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.420",
+        "thanh_tien": "359.520"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        254,
+        545,
+        352
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "3.VENOSAN Retard 50mg",
+        "Handung21/12/2027",
+        "L.sX9o50324",
+        "56Vien x",
+        "7.918",
+        "443.408"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "VENOSAN Retard 50mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.918",
+        "thanh_tien": "443.408"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        29,
+        371,
+        604,
+        471
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.ASAKOYA100mg",
+        "DAGI",
+        "Hardung06/05/2028",
+        "Lsx116625",
+        "56 Vien x",
+        "12.840",
+        "719.040"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ASAKOYA 100mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.840",
+        "thanh_tien": "719.040"
+      }
+    }
+  ]
+}

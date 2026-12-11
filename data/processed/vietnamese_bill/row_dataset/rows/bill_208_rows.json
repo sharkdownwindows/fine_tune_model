@@ -1,0 +1,223 @@
+{
+  "bill_id": "bill_208",
+  "image_size": {
+    "width": 544,
+    "height": 635
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "bf1e97c1dbd8447ca5dd8af9ea484e120_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 208,
+  "ocr_run_id": "f8add58b-976d-46f9-ae6c-2ac73df0d58e",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        4,
+        73,
+        503,
+        167
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "MizoanDT 800ng",
+        "1",
+        "So1:00125-Handung31052628",
+        "7460",
+        "261100",
+        "35",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Mizoan DT 800mg",
+        "so_luong": "35",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.460",
+        "thanh_tien": "261.100"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        5,
+        181,
+        503,
+        278
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "Ausvair75ng",
+        "2",
+        "Soo010125-Handung1o012028",
+        "5.543",
+        "166290",
+        "30",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Ausvair 75mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.543",
+        "thanh_tien": "166.290"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        5,
+        293,
+        503,
+        391
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "Teaves-goi 1,5g",
+        "3",
+        "S616:040825-Handang21082028",
+        "7650",
+        "229500",
+        "30",
+        "Goi"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Teaves - gói 1,5g",
+        "so_luong": "30",
+        "don_vi_tinh": "Gói",
+        "don_gia": "7.650",
+        "thanh_tien": "229.500"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        7,
+        408,
+        505,
+        506
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "Ultracet",
+        "4",
+        "So1oPGf.1Po0-Handung:19/07202=",
+        "30",
+        "0.313",
+        "189390",
+        "Vien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Ultracet",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.313",
+        "thanh_tien": "189.390"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        4,
+        525,
+        505,
+        621
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 0.9444,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "BaifemKi5g-Herbapol",
+        "0",
+        "S16030924-Handung30092026",
+        "1",
+        "16598",
+        "105.986",
+        "HOp"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Baifem K 15g - Herbapol",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "165.986",
+        "thanh_tien": "165.980"
+      }
+    }
+  ]
+}

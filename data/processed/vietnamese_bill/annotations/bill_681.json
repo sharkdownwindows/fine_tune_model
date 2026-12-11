@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_681",
+  "sample_index": 681,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 681,
+  "source_image": "img_20251221_18h09m44s371_4rxzdef590d8f8fbbc4d93b3a592519b47f1f00_0.jpg",
+  "image_size": {
+    "width": 677,
+    "height": 807
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESPACOX 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.523",
+      "thanh_tien": "133.322"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TEBANTIN 300mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.500",
+      "thanh_tien": "77.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PHARMACLOFEN 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.860",
+      "thanh_tien": "80.080"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SEACAMINFORT 1500mcg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "46.200"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "LEOLEN FORTE",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.070",
+      "thanh_tien": "113.960"
+    }
+  ]
+}

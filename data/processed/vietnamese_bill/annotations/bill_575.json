@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_575",
+  "sample_index": 575,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 575,
+  "source_image": "img_20251218_12h30m42s974_n2d1ume44d04a54fc84b96b1075d7c0fcdd67a0_0.jpg",
+  "image_size": {
+    "width": 792,
+    "height": 213
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "APROVEL 150mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.230",
+      "thanh_tien": "429.660"
+    }
+  ]
+}

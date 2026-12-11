@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_455",
+  "sample_index": 455,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 455,
+  "source_image": "img_20251215_19h21m40s841_g3b6zs7eedfeefcfba4e08a83ca6d3f4a9aea60_0.jpg",
+  "image_size": {
+    "width": 511,
+    "height": 717
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Atiflapred 10mg/5ml (Chai 60ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "57.780",
+      "thanh_tien": "57.780"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bravine Inmed 125mg/5ml (Lọ 40ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "106.979",
+      "thanh_tien": "106.979"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+      "so_luong": "7",
+      "don_vi_tinh": "Gói",
+      "don_gia": "13.375",
+      "thanh_tien": "93.625"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "OlexON S (CHAI 90ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "55.640",
+      "thanh_tien": "55.640"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Pulmicort Respules 500MCG/2ML (ỐNG 2ML)",
+      "so_luong": "7",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "14.802",
+      "thanh_tien": "103.614"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Zaromax 100 (100MG - GÓI)",
+      "so_luong": "1",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "1.650",
+      "thanh_tien": "1.650"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "53.500"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+      "so_luong": "7",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "4.851",
+      "thanh_tien": "33.957"
+    }
+  ]
+}

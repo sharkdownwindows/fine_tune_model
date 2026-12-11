@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_343",
+  "sample_index": 343,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 343,
+  "source_image": "img_20251212_18h56m50s753_g8ixdy7265ff9368664af9ad8d372faefcbdbc0_0.jpg",
+  "image_size": {
+    "width": 885,
+    "height": 234
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Jardiance 25mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "28.391",
+      "thanh_tien": "794.948"
+    }
+  ]
+}

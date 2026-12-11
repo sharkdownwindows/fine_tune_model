@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_769",
+  "sample_index": 769,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 769,
+  "source_image": "img_20251224_06h53m36s853_iiye9wfa223e17783e4ec2b65b32c767abdca30_0.jpg",
+  "image_size": {
+    "width": 829,
+    "height": 240
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "COMBILIPID PERI INJ",
+      "so_luong": "1",
+      "don_vi_tinh": "Túi",
+      "don_gia": "916,000",
+      "thanh_tien": "916,000"
+    }
+  ]
+}

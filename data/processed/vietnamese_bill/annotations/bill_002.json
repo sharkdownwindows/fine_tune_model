@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_002",
+  "sample_index": 2,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 2,
+  "source_image": "0469ce52200144c7974bf96da8da313f0_0.jpg",
+  "image_size": {
+    "width": 790,
+    "height": 438
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám nội",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "45,000",
+      "thanh_tien": "45,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Cozaar 100mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "10,470",
+      "thanh_tien": "314,100"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SaViProlol 2,5mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "381",
+      "thanh_tien": "22,860"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Pms-Rosuvastatin 10mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "888",
+      "thanh_tien": "53,280"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_410",
+  "sample_index": 410,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 410,
+  "source_image": "img_20251214_22h49m30s623_4ewro643974e7374ff4456b6bbebec3f0bcf900_0.jpg",
+  "image_size": {
+    "width": 532,
+    "height": 589
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Alfokid Syrup 0,1g/5ml (Túi 5ml)",
+      "so_luong": "14",
+      "don_vi_tinh": "Túi",
+      "don_gia": "11.770",
+      "thanh_tien": "164.780"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SoluBOSTON 2.0 (VIÊN)",
+      "so_luong": "15",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "5.225",
+      "thanh_tien": "78.375"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Vimed spray (Chai 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "28.088",
+      "thanh_tien": "28.088"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+      "so_luong": "15",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "8.988",
+      "thanh_tien": "134.820"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "ZenSONID (0,5MG/2ML-ỐNG)",
+      "so_luong": "15",
+      "don_vi_tinh": "ỐNG",
+      "don_gia": "12.733",
+      "thanh_tien": "190.995"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Zinkast 5mg (Gói)",
+      "so_luong": "5",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.195",
+      "thanh_tien": "30.975"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Ziusa (200MG/5ML - CHAI 30ML)",
+      "so_luong": "2",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "164.850",
+      "thanh_tien": "329.700"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_724",
+  "sample_index": 724,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 724,
+  "source_image": "img_20251222_21h38m31s958_x0f9qs0f023723ea55463186069d39f7f00aa10_0.jpg",
+  "image_size": {
+    "width": 716,
+    "height": 626
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "20.865"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PULMICORT RESPULES 2ml 0.5 mg/mL",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "159.894"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "zensalbu nebules 2,5mg/2,5ml",
+      "so_luong": "9",
+      "don_vi_tinh": "Ống",
+      "don_gia": "",
+      "thanh_tien": "43.659"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+      "so_luong": "3",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "13.530"
+    }
+  ]
+}

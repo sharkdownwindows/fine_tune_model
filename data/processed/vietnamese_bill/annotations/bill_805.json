@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_805",
+  "sample_index": 805,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 805,
+  "source_image": "img_20251224_14h30m55s547_7qtdh4919bf193340746b0806b68364af54a6c0_0.jpg",
+  "image_size": {
+    "width": 868,
+    "height": 213
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Ferrola",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.885",
+      "thanh_tien": "176.550"
+    }
+  ]
+}

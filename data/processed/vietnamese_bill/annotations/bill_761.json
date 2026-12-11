@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_761",
+  "sample_index": 761,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 761,
+  "source_image": "img_20251223_20h35m01s023_7qm2rg0322dc62c1b14491aaf2581d1c43ae1f0_0.jpg",
+  "image_size": {
+    "width": 1002,
+    "height": 410
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Timi Roitin",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "110.880"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Dobutane Spray 1g/ 100g",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "183.750",
+      "thanh_tien": "367.500"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Lục vị không đường (14",
+      "so_luong": "4",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "28.000",
+      "thanh_tien": "112.000"
+    }
+  ]
+}

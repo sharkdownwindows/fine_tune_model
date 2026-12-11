@@ -1,0 +1,59 @@
+{
+  "bill_id": "bill_311",
+  "image_size": {
+    "width": 778,
+    "height": 141
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251211_23h54m26s012_daodah54012d65cfe54ed2bfeaa4598a35fd170_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 311,
+  "ocr_run_id": "7cc0ac70-5c37-4cd0-99cd-8599db567564",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        69,
+        60,
+        730,
+        132
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "50.600",
+        "50.600",
+        "1",
+        "Khamphu san",
+        "kham Phu Khoa"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám phụ sản [khám Phụ Khoa]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "50.600",
+        "thanh_tien": "50.600"
+      }
+    }
+  ]
+}

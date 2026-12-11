@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_531",
+  "sample_index": 531,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 531,
+  "source_image": "img_20251217_10h32m35s218_8we3k84e32a9ed49394238a75e5918eafe80e20_0.jpg",
+  "image_size": {
+    "width": 767,
+    "height": 371
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Sovalimus 0,03% - tuýp 12g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "303.450",
+      "thanh_tien": "303.450"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Soothing cream 40ml - Topicrem",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "299.405",
+      "thanh_tien": "299.405"
+    }
+  ]
+}

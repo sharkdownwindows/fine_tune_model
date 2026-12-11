@@ -1,0 +1,185 @@
+{
+  "bill_id": "bill_781",
+  "image_size": {
+    "width": 674,
+    "height": 409
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_10h06m13s596_6el60wcefdb9f4a0754b16a407e1250a174c870_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 781,
+  "ocr_run_id": "9a7bac5e-2039-4ef0-9311-682e2fd391b5",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007",
+    "p0_b000008"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        93,
+        660,
+        153
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "JKhamphukhoa",
+        "19.400",
+        "50.600",
+        "o",
+        "100,000",
+        "S.Lurg1Lan"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám phụ khoa",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "100,000",
+        "thanh_tien": "100,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        8,
+        155,
+        657,
+        212
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "2.Liqui-Prep Pap",
+        "368.500",
+        "0",
+        "368.500",
+        "0",
+        "(S.Luong1Lan"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Liqui-Prep Pap",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "368,500",
+        "thanh_tien": "368,500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        10,
+        221,
+        660,
+        275
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "91.400",
+        "3.Sieu an tuyen vu hai",
+        "0",
+        "58600",
+        "150,000",
+        "benS Luong1Lan)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Siêu âm tuyến vú hai bên",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "150,000",
+        "thanh_tien": "150,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        11,
+        284,
+        664,
+        407
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036"
+      ],
+      "ocr_texts": [
+        ".Sieu am r cung buong",
+        "91.400",
+        "C",
+        "58,600",
+        "150.000",
+        "uumgquaduongbung",
+        "S.Luong1Lan)",
+        "00",
+        "Tong cong",
+        "BBRRR"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Siêu âm tử cung buồng trứng qua đường bụng",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "150,000",
+        "thanh_tien": "150,000"
+      }
+    }
+  ]
+}

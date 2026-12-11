@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_588",
+  "sample_index": 588,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 588,
+  "source_image": "img_20251218_16h52m50s677_bginlyc89b90420dc244358635d990a7048add0_0.jpg",
+  "image_size": {
+    "width": 607,
+    "height": 318
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Aescin(Escinum - 20mg)",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,500",
+      "thanh_tien": "147,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pantagi(Pantoprazol - 40mg)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,800",
+      "thanh_tien": "19,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Voltaren SR FTC (Diclofenac - 75mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,200",
+      "thanh_tien": "100,800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Novadol(Paracetamol + Tramadol - 325mg/37.5mg)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,844",
+      "thanh_tien": "95,816"
+    }
+  ]
+}

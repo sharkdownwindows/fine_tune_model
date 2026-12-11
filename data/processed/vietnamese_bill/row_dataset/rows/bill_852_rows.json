@@ -1,0 +1,60 @@
+{
+  "bill_id": "bill_852",
+  "image_size": {
+    "width": 960,
+    "height": 139
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_16h08m03s074_f1sfzged6061233be14d7a8421ffcebf978e600_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 852,
+  "ocr_run_id": "f06112ec-cd41-4d05-b561-a759b8c6e09f",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        68,
+        947,
+        111
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "Kham Nhi (ND2)",
+        "Lan",
+        "190000",
+        "1",
+        "190,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Nhi (NĐ2)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "190000",
+        "thanh_tien": "190,000"
+      }
+    }
+  ]
+}

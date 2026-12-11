@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_564",
+  "sample_index": 564,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 564,
+  "source_image": "img_20251218_01h37m59s515_alk6ib3496f9615c9b4e58a6fea84f93b426830_0.jpg",
+  "image_size": {
+    "width": 748,
+    "height": 332
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zedcal Op Tablets [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.940",
+      "thanh_tien": "207.480"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Paincerin [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "V",
+      "don_gia": "12.830",
+      "thanh_tien": "538.860"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "My Rise [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "V",
+      "don_gia": "12.300",
+      "thanh_tien": "516.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Glumarix [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "G",
+      "don_gia": "6.070",
+      "thanh_tien": "254.940"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Savimetoc [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "V",
+      "don_gia": "3.290",
+      "thanh_tien": "138.180"
+    }
+  ]
+}

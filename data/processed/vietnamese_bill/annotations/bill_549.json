@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_549",
+  "sample_index": 549,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 549,
+  "source_image": "img_20251217_19h53m22s770_5yz55y52422137e71b403fae57158e9d5ef9650_0.jpg",
+  "image_size": {
+    "width": 1267,
+    "height": 500
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Exforge Uống, viên 5mg + 80mg",
+      "so_luong": "28",
+      "don_vi_tinh": "viên",
+      "don_gia": "12.000",
+      "thanh_tien": "336.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Lipanthyl 200M 200mg$",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "8.000",
+      "thanh_tien": "224.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Diamicron MR 30mg@",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "3.000",
+      "thanh_tien": "84.000"
+    }
+  ]
+}

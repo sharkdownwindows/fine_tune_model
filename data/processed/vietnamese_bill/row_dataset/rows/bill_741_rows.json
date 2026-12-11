@@ -1,0 +1,129 @@
+{
+  "bill_id": "bill_741",
+  "image_size": {
+    "width": 515,
+    "height": 354
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_11h39m14s165_9kjbv2ea6861254e834f3ea22bf269960f74eb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 741,
+  "ocr_run_id": "41e601ca-59d6-485b-a7d7-27b4b79a8a4b",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        46,
+        502,
+        139
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "ARCOXIA90MG ORGANON3X10",
+        "HSD.Tren 6thang",
+        "10Vien",
+        "21,200",
+        "212,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ARCOXIA 90MG ORGANON 3X10",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "21,200",
+        "thanh_tien": "212,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        10,
+        149,
+        502,
+        244
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "MYONAL50MGEISAI3X10",
+        "HSDTren6thang",
+        "20Vien",
+        "5,030",
+        "100,600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MYONAL 50MG EISAI 3X10",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,030",
+        "thanh_tien": "100,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        12,
+        251,
+        503,
+        348
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "STADNEX20MGSTELLACAP4X7",
+        "HSD:Tren 6thang",
+        "10Vien",
+        "4,830",
+        "48,300"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "STADNEX 20MG STELLA CAP 4X7",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,830",
+        "thanh_tien": "48,300"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "bill_id": "bill_539",
+  "image_size": {
+    "width": 550,
+    "height": 569
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_14h18m57s690_zatjpe269160dbbabc4ae6af1a5064ee22add60_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 539,
+  "ocr_run_id": "ec9bb708-85a2-42d9-8448-c55885fa2da8",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        38,
+        19,
+        517,
+        122
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.JARDIANCEDUO12.5/1000mg",
+        "1.sx404777",
+        "Handung05/08/2027",
+        "1.006.656",
+        "17.976",
+        "56 Vienx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "JARDIANCE DUO 12.5/1000mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.976",
+        "thanh_tien": "1.006.656"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        155,
+        517,
+        252
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.EXFORGE10/160mg",
+        "LsX.B9565M",
+        "Han dung.30/042028",
+        "1.084.944",
+        "19.374",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "EXFORGE 10/160mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "19.374",
+        "thanh_tien": "1.084.944"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        285,
+        518,
+        386
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.CONCORCOR2.5mg",
+        "LosX4198C60100",
+        "Handung.22/02/2027",
+        "193.872",
+        "3.462",
+        "56Vienx"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "CONCOR COR 2.5mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.462",
+        "thanh_tien": "193.872"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        33,
+        421,
+        518,
+        525
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4.CRESTOR 10mg",
+        "L6sx.SW306",
+        "Handg04/04202",
+        "592.984",
+        "10.589",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CRESTOR 10mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.589",
+        "thanh_tien": "592.984"
+      }
+    }
+  ]
+}

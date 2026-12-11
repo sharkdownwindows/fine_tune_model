@@ -1,0 +1,59 @@
+{
+  "bill_id": "bill_234",
+  "image_size": {
+    "width": 1284,
+    "height": 277
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d57bc3c9c8844fe4884b39df28a0305b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 234,
+  "ocr_run_id": "81509420-b6f3-453c-9fff-33d45bb2ee1d",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        117,
+        156,
+        1211,
+        237
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "#1Fess Sensitive Noses 30mlH/11046665-FE0004)",
+        "250,000",
+        "250,000",
+        "1",
+        "Chai"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Fess Sensitive Noses 30ml (H/1) (1046665-FE0004)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "250,000",
+        "thanh_tien": "250,000"
+      }
+    }
+  ]
+}

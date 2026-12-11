@@ -1,0 +1,379 @@
+{
+  "bill_id": "bill_846",
+  "image_size": {
+    "width": 468,
+    "height": 867
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_15h36m51s478_xdvhncce41d07559d94c64b7f796496601d80a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 846,
+  "ocr_run_id": "978739a5-b681-426b-a0ac-39be0671dbd3",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        47,
+        426,
+        117
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Cetecocystine B6",
+        "1",
+        "S6L6041025-HanDung24/10/2028",
+        "40",
+        "Vian",
+        "2.695",
+        "107.800"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Cetecocystine B6",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.695",
+        "thanh_tien": "107.800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        21,
+        123,
+        426,
+        194
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "Biosoft 10ng",
+        "2",
+        "S6L6011025-HanDung07/04/2028",
+        "20",
+        "Vien",
+        "4.389",
+        "87.780"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Biosoft 10mg",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.389",
+        "thanh_tien": "87.780"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        21,
+        198,
+        426,
+        269
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "Enzicoba",
+        "3",
+        "S6Lo021025-HnDug16/102029",
+        "40",
+        "Vien",
+        "5.390",
+        "215.600"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Enzicoba",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.390",
+        "thanh_tien": "215.600"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        22,
+        277,
+        426,
+        349
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "Blosatin 20mg",
+        "4",
+        "s6L600225-Hqn Dung23/07/2028",
+        "40",
+        "Vien",
+        "101.640",
+        "2.541"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Blosatin 20mg",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.541",
+        "thanh_tien": "101.640"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        21,
+        352,
+        427,
+        428
+      ],
+      "anchor_block_id": "p0_b000037",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "Asosalic-tuyp30g",
+        "5",
+        "1",
+        "Tuyp",
+        "101.329",
+        "101.329"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Asosalic - tuýp 30g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "101.329",
+        "thanh_tien": "101.329"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        22,
+        429,
+        429,
+        530
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000044",
+        "p0_b000045",
+        "p0_b000046",
+        "p0_b000048",
+        "p0_b000047"
+      ],
+      "ocr_texts": [
+        "FCL body WASH 200ml-",
+        "6",
+        "Fixdema",
+        "1",
+        "Tuyp",
+        "372.943",
+        "372.943"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "FCL body WASH 200ml - Fixderma",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "372.943",
+        "thanh_tien": "372.943"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        22,
+        536,
+        430,
+        637
+      ],
+      "anchor_block_id": "p0_b000049",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000049",
+        "p0_b000050",
+        "p0_b000051",
+        "p0_b000052",
+        "p0_b000053",
+        "p0_b000054",
+        "p0_b000055"
+      ],
+      "ocr_texts": [
+        "Moistuizing CREAM60g-",
+        "2",
+        "Fixdema",
+        "1",
+        "Hop",
+        "220.615",
+        "220.615"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Moisturizing CREAM 60g - Fixderma",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "220.615",
+        "thanh_tien": "220.615"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        21,
+        645,
+        431,
+        746
+      ],
+      "anchor_block_id": "p0_b000056",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000056",
+        "p0_b000057",
+        "p0_b000058",
+        "p0_b000059",
+        "p0_b000060",
+        "p0_b000061",
+        "p0_b000062",
+        "p0_b000063"
+      ],
+      "ocr_texts": [
+        "Whitening serum1Sml-Lematin",
+        "8",
+        "pearl",
+        "S6L6BP9256-HDug29/022028",
+        "1",
+        "Hop",
+        "682.854",
+        "682.854"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Whitening serum 15ml - Lematin pearl",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "682.854",
+        "thanh_tien": "682.854"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        22,
+        757,
+        430,
+        848
+      ],
+      "anchor_block_id": "p0_b000064",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000064",
+        "p0_b000065",
+        "p0_b000066",
+        "p0_b000069",
+        "p0_b000067",
+        "p0_b000070",
+        "p0_b000068"
+      ],
+      "ocr_texts": [
+        "Belazin15g-Gama",
+        "9",
+        "S6L6BELZ011025-HnDung28/10/2028",
+        "106.920",
+        "1",
+        "106.920",
+        "Hop"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "Belazin 15g - Gamma",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "106.920",
+        "thanh_tien": "106.920"
+      }
+    }
+  ]
+}

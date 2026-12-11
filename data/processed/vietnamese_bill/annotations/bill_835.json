@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_835",
+  "sample_index": 835,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 835,
+  "source_image": "img_20251225_11h44m17s303_7fv8gwa1cf4c8a823248479cf5394e4db2a97b0_0.jpg",
+  "image_size": {
+    "width": 735,
+    "height": 616
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16MG",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "28.273"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Stadnex 20 CAP 20mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.049",
+      "thanh_tien": "21.343"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "131.824"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Cica Calming Cream 50g - Tenamyd",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "405.616",
+      "thanh_tien": "405.616"
+    }
+  ]
+}

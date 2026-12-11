@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_844",
+  "sample_index": 844,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 844,
+  "source_image": "img_20251225_14h58m38s471_qj4tyc06fc8b0146a9411994b2c7b627fe64f10_0.jpg",
+  "image_size": {
+    "width": 712,
+    "height": 509
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BRONUCK 0.1% 5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "134.399",
+      "thanh_tien": "134.399"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DIQUAS 3% 5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "136.159",
+      "thanh_tien": "136.159"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "GILOBA 40mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.850",
+      "thanh_tien": "107.800"
+    }
+  ]
+}

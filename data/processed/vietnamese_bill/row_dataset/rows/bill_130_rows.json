@@ -1,0 +1,247 @@
+{
+  "bill_id": "bill_130",
+  "image_size": {
+    "width": 447,
+    "height": 743
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "77b86b8ca90f4ed89ab0280d0f8d107a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 130,
+  "ocr_run_id": "9e7f8fbd-0ef1-46cc-b6fa-15d001f12479",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        13,
+        8,
+        402,
+        101
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1SOLIQUASOLOSTAR3ml",
+        "4F30A",
+        "ndu30002027",
+        "1.543.500",
+        "514.500",
+        "3But"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "SOLIQUA SOLOSTAR 3ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Bút",
+        "don_gia": "514.500",
+        "thanh_tien": "1.543.500"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        127,
+        404,
+        222
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "GLUCOPHAGE850mg",
+        "2",
+        "16xY11",
+        "Han duns14012",
+        "424.032",
+        "3.786",
+        "112"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "GLUCOPHAGE 850mg",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.786",
+        "thanh_tien": "424.032"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        7,
+        246,
+        403,
+        339
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3HYVALOR PLUS5/80mg",
+        "Lox51333",
+        "dmg.28062028",
+        "591.360",
+        "5.280",
+        "112x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "HYVALOR PLUS 5/80mg",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.280",
+        "thanh_tien": "591.360"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        9,
+        369,
+        401,
+        454
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "INSUACT20mg",
+        "L5211909",
+        "Hancw12112028",
+        "20.048",
+        "358",
+        "56nx"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "INSUACT 20mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "358",
+        "thanh_tien": "20.048"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        13,
+        473,
+        439,
+        561
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "TOOHL",
+        "5B12ANKERMANN1mg",
+        "La18189",
+        "Handung31/0320",
+        "419.440",
+        "7.490",
+        "56Vx"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "B12 ANKERMANN 1mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.490",
+        "thanh_tien": "419.440"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        12,
+        588,
+        396,
+        701
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "6.BD ULTRA-FINEPEN NEEDLES",
+        "32GX4mm320566",
+        "15.251",
+        "Handng302029",
+        "78.375",
+        "25cax",
+        "3.135"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "BD ULTRA-FINE PEN NEEDLES (32GX4mm) 320566",
+        "so_luong": "25",
+        "don_vi_tinh": "Cái",
+        "don_gia": "3.135",
+        "thanh_tien": "78.375"
+      }
+    }
+  ]
+}

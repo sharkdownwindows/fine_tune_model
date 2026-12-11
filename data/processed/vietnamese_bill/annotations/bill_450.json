@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_450",
+  "sample_index": 450,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 450,
+  "source_image": "img_20251215_16h43m03s443_71eltd61a4c3ae812f4299ad85d1e2955ed2eb0_0.jpg",
+  "image_size": {
+    "width": 922,
+    "height": 477
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DORITHRICIN",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.168",
+      "thanh_tien": "66.528"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CETIRIZINE Stella 10mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "506",
+      "thanh_tien": "7.084"
+    }
+  ]
+}

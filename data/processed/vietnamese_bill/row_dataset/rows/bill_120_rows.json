@@ -1,0 +1,221 @@
+{
+  "bill_id": "bill_120",
+  "image_size": {
+    "width": 595,
+    "height": 624
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "754575b67bf9479eb58108079778c4510_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 120,
+  "ocr_run_id": "6a9423ea-b52e-47f6-b324-414d9a8ebcbf",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        49,
+        63,
+        576,
+        153
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Bluecezine 10mg",
+        "1",
+        "S616L241642-Handung:30/09/2027",
+        "4.180",
+        "Vien",
+        "30",
+        "125.400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Bluecezine 10mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.180",
+        "thanh_tien": "125.400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        50,
+        163,
+        573,
+        252
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "Livosil140mg",
+        "2",
+        "6.831",
+        "Vien",
+        "30",
+        "204.930"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Livosil 140mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.831",
+        "thanh_tien": "204.930"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        46,
+        260,
+        575,
+        350
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Emzinc tablets 20mg",
+        "3",
+        "S616:E16RB25003-Handung15/05/2027",
+        "3.410",
+        "30",
+        "Vien",
+        "102.300"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Emzinc tablets 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.410",
+        "thanh_tien": "102.300"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        50,
+        359,
+        576,
+        449
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "Asbesone-tuyp30g",
+        "4",
+        "S61:6862-Handung:14/08/2028",
+        "1 Tuyp",
+        "65.805",
+        "65.805"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Asbesone - tuýp 30g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "65.805",
+        "thanh_tien": "65.805"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        50,
+        455,
+        573,
+        617
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "18+Active Manuka Honey &",
+        "Propolis Skin Health Creme 40ml",
+        "5",
+        "-Madeleine",
+        "S616:51940-Handung01/10/2029",
+        "1",
+        "619.822",
+        "Hop",
+        "619.822"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "18+ Active Manuka Honey & Propolis Skin Health Crème 40ml - Madeleine",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "619.822",
+        "thanh_tien": "619.822"
+      }
+    }
+  ]
+}

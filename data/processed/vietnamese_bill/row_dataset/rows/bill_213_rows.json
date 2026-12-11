@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_213",
+  "image_size": {
+    "width": 702,
+    "height": 470
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "c558bcaeffae4b94b02ffc3aa603b4ec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 213,
+  "ocr_run_id": "ad5145a0-cca7-403e-a715-c7e54aec8429",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        16,
+        621,
+        125
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.PERMIXON 160mg",
+        "Handung31/12/2027",
+        "L0SX.4G85M",
+        "56 Vien x",
+        "8.016",
+        "448.896"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PERMIXON 160mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.016",
+        "thanh_tien": "448.896"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        156,
+        619,
+        272
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.DUTASTERIDE-5A Farma 0.5mg",
+        "Handung21/10.2028",
+        "L.sX25008",
+        "4.180",
+        "28 Vien x",
+        "117.040"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DUTASTERIDE-5A Farma 0.5mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.180",
+        "thanh_tien": "117.040"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        23,
+        304,
+        619,
+        417
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.HARNALOCASC.4mg",
+        "LosX2SE1S11",
+        "Handung30/042028",
+        "15.729",
+        "440.412",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "HARNAL OCAS 0.4mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.729",
+        "thanh_tien": "440.412"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_742",
+  "sample_index": 742,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 742,
+  "source_image": "img_20251223_12h00m32s228_k2jk98bb18e7f3897f41439b874f0652e509ff0_0.jpg",
+  "image_size": {
+    "width": 978,
+    "height": 366
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám bệnh - CTCH (TB)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "250,000",
+      "thanh_tien": "250,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bàn chân T (Thẳng, nghiêng) - KTS",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "160,000",
+      "thanh_tien": "160,000"
+    }
+  ]
+}

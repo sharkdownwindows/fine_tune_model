@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_831",
+  "sample_index": 831,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 831,
+  "source_image": "img_20251225_10h43m54s086_mrnn2xbc48337e3f4349449c433099943553e70_0.jpg",
+  "image_size": {
+    "width": 521,
+    "height": 273
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PANCRES 170MG 10X10",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,230",
+      "thanh_tien": "180,880"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "IBUTOP 50 OPV 2X10",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,600",
+      "thanh_tien": "369,600"
+    }
+  ]
+}

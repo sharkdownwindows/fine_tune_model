@@ -1,0 +1,209 @@
+{
+  "bill_id": "bill_186",
+  "image_size": {
+    "width": 925,
+    "height": 661
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "aad953c32abb44bc9f61fb27f18cd3180_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 186,
+  "ocr_run_id": "ca4eda0b-6844-4392-ac87-b3a0b85954fb",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        66,
+        88,
+        916,
+        203
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "#1 HAPACOL250mgAcetaminophen)1,5g H/2",
+        "(1049153-INTC00014",
+        "DGlA",
+        "Gói",
+        "20",
+        "2,700"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HAPACOL 250mg (Acetaminophen) 1,5g H/24 (1049153-INTC00014)",
+        "so_luong": "20",
+        "don_vi_tinh": "Gói",
+        "don_gia": "2,700",
+        "thanh_tien": "54,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        65,
+        200,
+        901,
+        298
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9459,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "#2SpAERlUS0.5mg/ml60mlDesioratadin1052230-",
+        "INTC00043",
+        "103.500",
+        "1",
+        "Chai",
+        "103.500"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sp AERIUS 0.5mg/ml 60ml (Desloratadin) (1052230-INTC00043)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "103,500",
+        "thanh_tien": "103,500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        68,
+        310,
+        839,
+        411
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "#3SINGULAIR4mgMontelukast)H/28(1047647-",
+        "INTC00403",
+        "113,400",
+        "Vien",
+        "7",
+        "16.200"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SINGULAIR 4mg (Montelukast) H/28 (1047647-INTC00403)",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "16,200",
+        "thanh_tien": "113,400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        70,
+        423,
+        881,
+        525
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "#4ZensabulnebulesSalbutamolsulfat2.5mg/2.5ml",
+        "H/10(1051574-6098965087",
+        "138,000",
+        "Ong",
+        "20",
+        "6,900"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Zensabul nebules ( Salbutamol sulfat 2.5mg/2.5ml) H/10 (1051574-6098965087)",
+        "so_luong": "20",
+        "don_vi_tinh": "Ống",
+        "don_gia": "6,900",
+        "thanh_tien": "138,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        71,
+        529,
+        913,
+        635
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.9722,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "#5 Nuoc muoi An Thien NATRI CLORID 0,9%500ml T/2C",
+        "(1049188-12515",
+        "66,000",
+        "Chai",
+        "5",
+        "13.200"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Nuoc muoi An Thien NATRI CLORID 0,9% 500ml T/20 (1049188-12515)",
+        "so_luong": "5",
+        "don_vi_tinh": "Chai",
+        "don_gia": "13,200",
+        "thanh_tien": "66,000"
+      }
+    }
+  ]
+}

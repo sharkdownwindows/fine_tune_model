@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_246",
+  "sample_index": 246,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 246,
+  "source_image": "e358c362b2234aa6bcc59a81a6912fbc0_0.jpg",
+  "image_size": {
+    "width": 617,
+    "height": 701
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cilavef (Celecoxib 200mg)",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,820",
+      "thanh_tien": "272,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TP Roitin Plus",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,140",
+      "thanh_tien": "248,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Torgabalin (Pregabalin 75mg)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13,200",
+      "thanh_tien": "264,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Homan (Ursodeoxycholic 300mg)",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,320",
+      "thanh_tien": "492,800"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Pirilevo (Levosulpiride 25mg)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,760",
+      "thanh_tien": "55,200"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Gelbra (Rabeprazole 20mg)",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14,300",
+      "thanh_tien": "572,000"
+    }
+  ]
+}

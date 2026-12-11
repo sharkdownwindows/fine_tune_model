@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_349",
+  "image_size": {
+    "width": 1640,
+    "height": 353
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_23h03m50s181_8xjy2e486a60a8471e40e5b5bdf806ebef9b470_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 349,
+  "ocr_run_id": "443aea1d-d9bd-4dfe-b9e8-68f42b728c2d",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        234,
+        152,
+        1561,
+        308
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "Primolut Nor5mg(0729-WEX92U)",
+        "40",
+        "vien",
+        "65.240",
+        "1.631"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Primolut Nor 5mg (0729 - WEX92U)",
+        "so_luong": "40",
+        "don_vi_tinh": "viên",
+        "don_gia": "1.631",
+        "thanh_tien": "65.240"
+      }
+    }
+  ]
+}

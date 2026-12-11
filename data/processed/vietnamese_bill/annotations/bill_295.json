@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_295",
+  "sample_index": 295,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 295,
+  "source_image": "img_20251211_14h00m54s772_qeiovo18d5f993426f429e94f4a739c240a8f60_0.jpg",
+  "image_size": {
+    "width": 794,
+    "height": 358
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mimelin [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.480",
+      "thanh_tien": "209.440"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "344.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Effer-Paralmax C [02]",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.990",
+      "thanh_tien": "119.800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Rabicad 20 [02]",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.550",
+      "thanh_tien": "119.700"
+    }
+  ]
+}

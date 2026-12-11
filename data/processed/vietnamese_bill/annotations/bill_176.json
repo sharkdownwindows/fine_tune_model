@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_176",
+  "sample_index": 176,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 176,
+  "source_image": "a383bcfde8a748a593511f638748a1850_0.jpg",
+  "image_size": {
+    "width": 678,
+    "height": 957
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cezinco",
+      "so_luong": "28",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10,165",
+      "thanh_tien": "284,620"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emanera 40mg gastro-resistant capsules. 40mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,294",
+      "thanh_tien": "172,116"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Lornomeyer 4 4mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,950",
+      "thanh_tien": "69,300"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Medi-Neuro Ultra",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,510",
+      "thanh_tien": "63,140"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Neurontin CAP 300mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,108",
+      "thanh_tien": "508,536"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Ripratine 10mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,278",
+      "thanh_tien": "45,892"
+    }
+  ]
+}

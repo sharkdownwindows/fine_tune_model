@@ -1,0 +1,126 @@
+{
+  "bill_id": "bill_648",
+  "image_size": {
+    "width": 753,
+    "height": 609
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_16h59m44s014_zv47rj7ac33b9833554d649723861ed78a7a950_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 648,
+  "ocr_run_id": "12814719-0463-4c14-b974-cafe1cb7a9e7",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        42,
+        731,
+        151
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "GLUCOPHAGE XR 750mg",
+        "1.",
+        "LsxY18580",
+        "Han düng14/01/2028",
+        "339.780d",
+        "84VienX4.045d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "GLUCOPHAGE XR 750mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.045",
+        "thanh_tien": "339.780"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        25,
+        217,
+        731,
+        332
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.LOSTAD T5050mg",
+        "Lsx1271025",
+        "Han düng13/10/2028",
+        "122.052d",
+        "84VienX1.453d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "LOSTAD T50 50mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.453",
+        "thanh_tien": "122.052"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        24,
+        391,
+        729,
+        507
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.PMS ROSUVASTATIN 2Omg",
+        "LSX663108",
+        "Handüng21/05/2028",
+        "147.756d",
+        "84 VienX1.759d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PMS ROSUVASTATIN 20mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.759",
+        "thanh_tien": "147.756"
+      }
+    }
+  ]
+}

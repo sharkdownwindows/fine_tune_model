@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_962",
+  "image_size": {
+    "width": 1143,
+    "height": 553
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251228_21h06m37s880_lah6f7e2410bd4a85b49c79abf613e0e74c49c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 962,
+  "ocr_run_id": "7be13d6c-435e-40cd-8a55-57e3f06d95dc",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        14,
+        109,
+        1121,
+        274
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "17,000",
+        "1,70010/V",
+        "1",
+        "Alphachymotrypsin",
+        "éloge4200 ddn vj",
+        "USP"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Alphachymotrypsin éloge 4200 đơn vị USP",
+        "so_luong": "10",
+        "don_vi_tinh": "V",
+        "don_gia": "1,700",
+        "thanh_tien": "17,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        16,
+        279,
+        1131,
+        406
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "200 5/V",
+        "1,000",
+        "2",
+        "Clorpheniramin 4",
+        "4mg"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Clorpheniramin 4mg",
+        "so_luong": "5",
+        "don_vi_tinh": "V",
+        "don_gia": "200",
+        "thanh_tien": "1,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        12,
+        421,
+        1123,
+        479
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "1,60010/G",
+        "16,000",
+        "3",
+        "Mitux E100mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Mitux E 100mg",
+        "so_luong": "10",
+        "don_vi_tinh": "G",
+        "don_gia": "1,600",
+        "thanh_tien": "16,000"
+      }
+    }
+  ]
+}

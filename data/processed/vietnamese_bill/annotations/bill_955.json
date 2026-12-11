@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_955",
+  "sample_index": 955,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 955,
+  "source_image": "img_20251228_11h56m46s928_8ukji2789886ca32b64438961a3dfb5e13f9b50_0.jpg",
+  "image_size": {
+    "width": 706,
+    "height": 204
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cắt các loại u vùng mặt có đường kính dưới 5 cm (1-2cm)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "3.500.000",
+      "thanh_tien": "3.500.000"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_925",
+  "sample_index": 925,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 925,
+  "source_image": "img_20251227_08h11m15s898_9q8ytb7027a6c115e2462c92ee75470788a48d0_0.jpg",
+  "image_size": {
+    "width": 993,
+    "height": 608
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Guacanyl 1.5 mg/66,5 mg",
+      "so_luong": "6",
+      "don_vi_tinh": "ống",
+      "don_gia": "8,000",
+      "thanh_tien": "48,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Desone 0,5mg/ml",
+      "so_luong": "3",
+      "don_vi_tinh": "Ông",
+      "don_gia": "11,000",
+      "thanh_tien": "33,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Opesinkast 5 mg",
+      "so_luong": "3",
+      "don_vi_tinh": "viên",
+      "don_gia": "5,000",
+      "thanh_tien": "15,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Nasonex spray 50mcg/xịt",
+      "so_luong": "1",
+      "don_vi_tinh": "chai",
+      "don_gia": "230,000",
+      "thanh_tien": "230,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Khám nhi chất lượng cao",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "150,000",
+      "thanh_tien": "150,000"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_723",
+  "sample_index": 723,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 723,
+  "source_image": "img_20251222_20h43m50s898_yvztsq6934cd63f4b44cca9eabd94386e7adeb0_0.jpg",
+  "image_size": {
+    "width": 872,
+    "height": 591
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Estor 40mg (Esomeprazol) (H/28) (1054919-30452)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18,000",
+      "thanh_tien": "180,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1052991-INTC00384)",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,800",
+      "thanh_tien": "9,600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MOBIC 7,5mg (Meloxicam) H/20 (1052175-INTC00370)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10,800",
+      "thanh_tien": "151,200"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MYONAL (Eperisone 50mg) H/30 (1054396-06133)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,400",
+      "thanh_tien": "88,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1053888-INTC00384)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,800",
+      "thanh_tien": "14,400"
+    }
+  ]
+}

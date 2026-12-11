@@ -1,0 +1,94 @@
+{
+  "bill_id": "bill_172",
+  "image_size": {
+    "width": 781,
+    "height": 283
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "9fb4a4fb4d824259b1345f9e7778e9640_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 172,
+  "ocr_run_id": "19a2d776-c45e-474a-85fc-0284227ecf3f",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        102,
+        47,
+        703,
+        166
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "Cholin Alfoscerat 600mg3x10Ha Nam-",
+        "(Vi)",
+        "6",
+        "1.158.000",
+        "193.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Cholin Alfoscerat 600mg (3x10) Hà Nam - (Vỉ)",
+        "so_luong": "6",
+        "don_vi_tinh": "Vỉ",
+        "don_gia": "193,000",
+        "thanh_tien": "1,158,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        53,
+        184,
+        703,
+        269
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Pavicardi2x15CPC1-Vl)",
+        "2",
+        "4",
+        "1,092.000",
+        "273.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pavicardi (2x15) CPC1 - (Vỉ)",
+        "so_luong": "4",
+        "don_vi_tinh": "Vỉ",
+        "don_gia": "273,000",
+        "thanh_tien": "1,092,000"
+      }
+    }
+  ]
+}

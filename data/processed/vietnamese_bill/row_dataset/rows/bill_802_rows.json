@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_802",
+  "image_size": {
+    "width": 791,
+    "height": 432
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_14h26m05s847_4sond307a374c464a048e89eea0c79a83e7d850_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 802,
+  "ocr_run_id": "5d4e1f59-6c27-4593-a496-d4491b1670fc",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        65,
+        769,
+        160
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.Bang ca nhan-H/100(-)Miéng-SLN:FCB251001-",
+        "HD:02/11/2029",
+        "948",
+        "X474",
+        "2"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Băng cá nhân - H/100",
+        "so_luong": "2",
+        "don_vi_tinh": "Miếng",
+        "don_gia": "474",
+        "thanh_tien": "948"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        153,
+        769,
+        223
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.Bom tiem 3cc,kim 25-Ong-SLN:E0225-HD:01/05/2030",
+        "3,184",
+        "4",
+        "x796"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bơm tiêm 3 cc ,kim 25",
+        "so_luong": "4",
+        "don_vi_tinh": "Ông",
+        "don_gia": "796",
+        "thanh_tien": "3,184"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        27,
+        240,
+        786,
+        334
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.Kim rüt thu6c s6 18(Sterican )4665120-G22-4660021(-)",
+        "Cay-SLN12925-HD:01/09/2030",
+        "784",
+        "x392",
+        "2"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kim rút thuốc số 18 ( Sterican ) 4665120 -G22 - 4660021",
+        "so_luong": "2",
+        "don_vi_tinh": "Cây",
+        "don_gia": "392",
+        "thanh_tien": "784"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        25,
+        332,
+        787,
+        426
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000021",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "4.Sinogel(Hyaluronat/Natri chondroitin-24mg/ml/16mg/ml)Ong",
+        "SLN:E07369-HD:30/06/2028",
+        "11,440,000",
+        "2",
+        "x5,720,000"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Sinogel (Hyaluronat/Natri chondroitin - 24mg/ml/16mg/ml)",
+        "so_luong": "2",
+        "don_vi_tinh": "Ông",
+        "don_gia": "5,720,000",
+        "thanh_tien": "11,440,000"
+      }
+    }
+  ]
+}

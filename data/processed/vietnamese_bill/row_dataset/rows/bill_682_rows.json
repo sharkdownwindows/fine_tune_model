@@ -1,0 +1,186 @@
+{
+  "bill_id": "bill_682",
+  "image_size": {
+    "width": 861,
+    "height": 507
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_18h12m03s560_zootip7b01fd7f7fd84978900d08434e6f01b80_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 682,
+  "ocr_run_id": "78ce85c7-376d-41f5-b13d-4cf657243eb4",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        45,
+        51,
+        719,
+        158
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "1Klacid 250MG",
+        "11",
+        "19.260",
+        "211.860",
+        "Vian",
+        "(VIEN)",
+        "Handung:04/07/2027",
+        "L61271797"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Klacid 250MG (VIÊN)",
+        "so_luong": "11",
+        "don_vi_tinh": "Viên",
+        "don_gia": "19.260",
+        "thanh_tien": "211.860"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        36,
+        171,
+        718,
+        264
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "14",
+        "100.072",
+        "7.148",
+        "2 Normagut(Vien)",
+        "vien",
+        "532050",
+        "Handung18/08/2027",
+        "18:"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Normagut (Viên)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.148",
+        "thanh_tien": "100.072"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        36,
+        276,
+        700,
+        368
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "10.486",
+        "73.402",
+        "3 CezincoOng 5ml",
+        "7",
+        "Ong",
+        "Handung:06/10/2027",
+        "L8059"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Cezinco (Ống 5ml)",
+        "so_luong": "7",
+        "don_vi_tinh": "Ống",
+        "don_gia": "10.486",
+        "thanh_tien": "73.402"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        36,
+        385,
+        702,
+        495
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000027",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000034",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "1",
+        "74.900",
+        "74.900",
+        "4AmbroMED(CHAI",
+        "Chai",
+        "150ML)",
+        "L6:24046014A",
+        "Han dung31/10/2029"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "AmbroMED (CHAI 150ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "74.900",
+        "thanh_tien": "74.900"
+      }
+    }
+  ]
+}

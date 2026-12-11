@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_489",
+  "sample_index": 489,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 489,
+  "source_image": "img_20251216_15h31m37s392_9ihrt79f549a133ea6482e91ef3d46727105530_0.jpg",
+  "image_size": {
+    "width": 572,
+    "height": 547
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "STADNEX 20 CAP",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.915",
+      "thanh_tien": "163.240"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SILOXOGENE",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "277.200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PANCRES 170mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "184.800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NEWBUTIN SR 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "389.480"
+    }
+  ]
+}

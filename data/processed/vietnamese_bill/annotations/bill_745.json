@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_745",
+  "sample_index": 745,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 745,
+  "source_image": "img_20251223_13h47m54s831_73c248826358492efa49d486a85a26afbdd2de0_0.jpg",
+  "image_size": {
+    "width": 1080,
+    "height": 359
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MYONAL (Eperisone 50mg) H/30 (1048045-06133)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,300",
+      "thanh_tien": "86,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MOBIC 7,5mg (Meloxicam) H/20 (1046797-06022)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10,600",
+      "thanh_tien": "212,000"
+    }
+  ]
+}

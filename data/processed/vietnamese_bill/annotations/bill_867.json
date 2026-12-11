@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_867",
+  "sample_index": 867,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 867,
+  "source_image": "img_20251225_20h21m32s536_d96yhe40fbfdf3de4f48f8a6e3a1d9faf37f210_0.jpg",
+  "image_size": {
+    "width": 941,
+    "height": 705
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Amoxicillin/ Acid Clavulanic 250 Mg/ 31,25 Mg (Gói)",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "11.091",
+      "thanh_tien": "166.365"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bioflora 100MG (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "5.885",
+      "thanh_tien": "58.850"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Brosuvon 8mg (8mg/5ml - Chai 50ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "52.430",
+      "thanh_tien": "52.430"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "53.500"
+    }
+  ]
+}

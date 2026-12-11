@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_815",
+  "sample_index": 815,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 815,
+  "source_image": "img_20251224_16h02m48s734_hs7a1kfa7a2d4cc8bf4b8fbceb2bb6cec627440_0.jpg",
+  "image_size": {
+    "width": 874,
+    "height": 388
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "NEXIPRAZ 40 40mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.379",
+      "thanh_tien": "161.370"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Damagel suspension 1,5g/15ml",
+      "so_luong": "45",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.195",
+      "thanh_tien": "278.775"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Boxorfen 100mg",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.210",
+      "thanh_tien": "54.450"
+    }
+  ]
+}

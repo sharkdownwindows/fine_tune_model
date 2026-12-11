@@ -1,0 +1,64 @@
+{
+  "bill_id": "bill_595",
+  "image_size": {
+    "width": 710,
+    "height": 190
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_18h13m35s746_t3i02f666b5130f32f402f8fc9bdcaab528ada0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 595,
+  "ocr_run_id": "3bfdbf8c-eef3-4dac-9743-290eac12cfb5",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        35,
+        89,
+        617,
+        180
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "1",
+        "KhamThankinh[Kham",
+        "350.000",
+        "1",
+        "Sang7g30-13g00)-Kham",
+        "BS][BV hang2]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám Thần kinh [Khám Sáng (7g30-13g00) - Khám BS] [BV hạng 2]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "350.000"
+      }
+    }
+  ]
+}

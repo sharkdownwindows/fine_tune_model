@@ -1,0 +1,164 @@
+{
+  "bill_id": "bill_224",
+  "image_size": {
+    "width": 553,
+    "height": 447
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "cb47a712e10a457da0fc552d5cc54aec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 224,
+  "ocr_run_id": "a312af7e-74c1-4a89-960a-9a466e09419f",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        42,
+        541,
+        137
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9444,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "LEV0DHG750MGDHG2X7",
+        "HSDTren 6thang",
+        "62,300",
+        "7Vién",
+        "8,900"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "LEVODHG 750MG DHG 2X7",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8,900",
+        "thanh_tien": "62,300"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        143,
+        541,
+        238
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "HAPAC0L650MGDHG10X5",
+        "HSDren 6thang",
+        "660",
+        "9,240",
+        "14Vien"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "HAPACOL 650MG DHG 10X5",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "660",
+        "thanh_tien": "9,240"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        9,
+        243,
+        540,
+        335
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9565,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "TELFAST BD6OMGSANOFI3X10",
+        "HSDTren 6thäng",
+        "14Vien",
+        "5,110",
+        "71,540"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "TELFAST BD 60MG SANOFI 3X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,110",
+        "thanh_tien": "71,540"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        9,
+        338,
+        538,
+        434
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "TRIM0XTAL500/500MINHHAI2X7",
+        "HSDTren 6 thang",
+        "14Vién",
+        "273,000",
+        "500"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "TRIMOXTAL 500/500 MINH HẢI 2X7",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "19,500",
+        "thanh_tien": "273,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_324",
+  "sample_index": 324,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 324,
+  "source_image": "img_20251212_13h32m33s492_u3aezsb0f5fe9f2f1b4bf898f0bd161017ae330_0.jpg",
+  "image_size": {
+    "width": 868,
+    "height": 313
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Amalgel 500Mg [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.970",
+      "thanh_tien": "223.160"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Mimelin [02]",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.480",
+      "thanh_tien": "314.160"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nuflam [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.440",
+      "thanh_tien": "320.320"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "My-Rise [02]",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.300",
+      "thanh_tien": "344.400"
+    }
+  ]
+}

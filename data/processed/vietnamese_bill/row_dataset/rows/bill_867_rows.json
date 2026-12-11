@@ -1,0 +1,192 @@
+{
+  "bill_id": "bill_867",
+  "image_size": {
+    "width": 941,
+    "height": 705
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_20h21m32s536_d96yhe40fbfdf3de4f48f8a6e3a1d9faf37f210_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 867,
+  "ocr_run_id": "f00f1401-77ea-40f4-81de-d31a0f82a682",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        48,
+        50,
+        788,
+        246
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "15",
+        "1Amoxicillin/Acid",
+        "11.091",
+        "166.365",
+        "G6i",
+        "Clavulanic 250",
+        "Mg/31,25Mg",
+        "(G6i)",
+        "Han düng:21/06/2027",
+        "L:ATWD006"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Amoxicillin/ Acid Clavulanic 250 Mg/ 31,25 Mg (Gói)",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "11.091",
+        "thanh_tien": "166.365"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        44,
+        256,
+        767,
+        378
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "10",
+        "Bioflora100MG",
+        "2",
+        "5.885",
+        "58.850",
+        "Goi",
+        "(G61)",
+        "Handüng:20/04/2028",
+        "L69038"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bioflora 100MG (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.885",
+        "thanh_tien": "58.850"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        87,
+        391,
+        764,
+        549
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "1",
+        "Brosuvon 8mg",
+        "52.43052.430",
+        "Chai",
+        "(8mg/5mi-Chai",
+        "50ml)",
+        "Han dung11/08/2027",
+        "L83325"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Brosuvon 8mg (8mg/5ml - Chai 50ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "52.430",
+        "thanh_tien": "52.430"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        38,
+        561,
+        761,
+        681
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000036",
+        "p0_b000034",
+        "p0_b000037",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "4 ZedcalChai",
+        "1",
+        "53.500",
+        "Chai",
+        "100ml)",
+        "EHUC",
+        "Han dung:10/11/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Zedcal (Chai 100ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "53.500",
+        "thanh_tien": "53.500"
+      }
+    }
+  ]
+}

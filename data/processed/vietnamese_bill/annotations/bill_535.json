@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_535",
+  "sample_index": 535,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 535,
+  "source_image": "img_20251217_12h41m53s781_7qj9u549b02daa7abc471bb33ff1d5d1afce940_0.jpg",
+  "image_size": {
+    "width": 618,
+    "height": 748
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Định lượng Creatinin (mau)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "40.000",
+      "thanh_tien": "40.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng Glucose [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "40.000",
+      "thanh_tien": "40.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Đo hoạt độ ALT (GPT) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "44.000",
+      "thanh_tien": "44.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Đo hoạt độ AST (GOT) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "44.000",
+      "thanh_tien": "44.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamyl Transferase) [Máu]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "40.000",
+      "thanh_tien": "40.000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm tổng trở)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "63.000",
+      "thanh_tien": "63.000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "TREPONEMA PALLIDUM RPR ĐỊNH TÍNH VÀ ĐỊNH LƯỢNG",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "110.000",
+      "thanh_tien": "110.000"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "TREPONEMA PALLIDUM TPHA ĐỊNH TÍNH VÀ ĐỊNH LƯỢNG",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "110.000",
+      "thanh_tien": "110.000"
+    }
+  ]
+}

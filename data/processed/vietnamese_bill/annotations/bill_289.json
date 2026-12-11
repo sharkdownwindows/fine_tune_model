@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_289",
+  "sample_index": 289,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 289,
+  "source_image": "img_20251211_11h00m26s803_3yyk8q663ea8cdf8b84db393e3fced42e760f00_0.jpg",
+  "image_size": {
+    "width": 552,
+    "height": 350
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Scanneuron",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.320",
+      "thanh_tien": "6.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tanakan 40mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.101",
+      "thanh_tien": "51.010"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pracetam 800mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.540",
+      "thanh_tien": "15.400"
+    }
+  ]
+}

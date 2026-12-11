@@ -1,0 +1,110 @@
+{
+  "bill_id": "bill_678",
+  "image_size": {
+    "width": 775,
+    "height": 347
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_16h26m18s161_8t1htu6db3c63edd3141be92f2be2995ea0b890_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 678,
+  "ocr_run_id": "e9384f78-3ceb-423e-9bd1-c01919682429",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        43,
+        630,
+        149
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "5",
+        "22.550",
+        "4.510",
+        "1 SirHedera",
+        "G6i",
+        "0,035G/5ML(G6I)",
+        "L6140325",
+        "Han düng:08/03/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Sirô Hedera 0,035G/5ML (GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.510",
+        "thanh_tien": "22.550"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        37,
+        151,
+        632,
+        331
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "47.185",
+        "5",
+        "9.437",
+        "2Fysoline",
+        "8ng",
+        "HYPERTONIC",
+        "SOLUTION(ONG",
+        "5ML)",
+        "L6015",
+        "Han dung:31/08/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Fysoline HYPERTONIC SOLUTION (ỐNG 5ML)",
+        "so_luong": "5",
+        "don_vi_tinh": "Ống",
+        "don_gia": "9.437",
+        "thanh_tien": "47.185"
+      }
+    }
+  ]
+}

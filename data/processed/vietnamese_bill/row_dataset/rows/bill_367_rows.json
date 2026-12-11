@@ -1,0 +1,244 @@
+{
+  "bill_id": "bill_367",
+  "image_size": {
+    "width": 653,
+    "height": 775
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_16h04m30s624_73rjz46589d59b13874da3be41e59e9797b37f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 367,
+  "ocr_run_id": "4e81ecb4-6a04-49f8-a18b-49d1e7bffbfe",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        25,
+        9,
+        565,
+        149
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1.LAINMI4MG4mg-S18:T1188-Han",
+        "sir dung31/10/2026",
+        "Thanh tien",
+        "DVT",
+        "solurong",
+        "Dongia",
+        "8,507",
+        "178.647",
+        "Vien",
+        "21"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "LAINMI 4MG 4mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8,507",
+        "thanh_tien": "178,647"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        25,
+        158,
+        565,
+        298
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "2.Pulmorest 30mg/5ml(50ml)30mg/5ml-",
+        "S616:R0297001-Han sirdung20/02/2027",
+        "Thanh tien",
+        "DVT",
+        "Dongia",
+        "Solurang",
+        "120,750",
+        "Chai",
+        "483,000",
+        "4"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Pulmorest 30mg/5ml (50ml) 30mg/5ml",
+        "so_luong": "4",
+        "don_vi_tinh": "Chai",
+        "don_gia": "120,750",
+        "thanh_tien": "483,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        306,
+        569,
+        449
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "3.Rutantop 70ml 30mg/5ml-S18:1624-",
+        "Han surdung:22/11/2027",
+        "Thanh tien",
+        "DVT:",
+        "Don gia",
+        "So luong",
+        "132,825",
+        "398,475",
+        "3",
+        "Chai"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Rutantop 70ml 30mg/5ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Chai",
+        "don_gia": "132,825",
+        "thanh_tien": "398,475"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        458,
+        570,
+        602
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "4.THYTODUX60mg/10ml-S16:4125",
+        "Han sur dung14/09/2028",
+        "Don gia",
+        "Thanh tien",
+        "DVT:",
+        "solurang",
+        "19,795",
+        "415,695",
+        "Ong",
+        "21"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "THYTODUX 60mg/10ml",
+        "so_luong": "21",
+        "don_vi_tinh": "Ống",
+        "don_gia": "19,795",
+        "thanh_tien": "415,695"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        27,
+        605,
+        572,
+        751
+      ],
+      "anchor_block_id": "p0_b000040",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000045",
+        "p0_b000044",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000049",
+        "p0_b000046"
+      ],
+      "ocr_texts": [
+        "s.YACEL250250mg-S18:00125-Han",
+        "sudung:29/05/2028",
+        "Thanh tien",
+        "Dongia",
+        "DVT",
+        "soluong",
+        "21,400",
+        "30",
+        "642,000",
+        "Goi"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "YACEL 250 250mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Gói",
+        "don_gia": "21,400",
+        "thanh_tien": "642,000"
+      }
+    }
+  ]
+}

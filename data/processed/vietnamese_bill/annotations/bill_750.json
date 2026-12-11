@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_750",
+  "sample_index": 750,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 750,
+  "source_image": "img_20251223_15h45m19s278_oz7qsf0cd8445f5bff4320b87fe12b4b8904670_0.jpg",
+  "image_size": {
+    "width": 763,
+    "height": 500
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cystinice 500mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.749",
+      "thanh_tien": "164.940"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "204.600"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Biosoft 10mg",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.389",
+      "thanh_tien": "263.340"
+    }
+  ]
+}

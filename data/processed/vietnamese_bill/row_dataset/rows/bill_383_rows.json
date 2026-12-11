@@ -1,0 +1,95 @@
+{
+  "bill_id": "bill_383",
+  "image_size": {
+    "width": 851,
+    "height": 391
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_09h16m47s672_mxrmv7c0f564c3d34b48cda8beba6a2a90bd660_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 383,
+  "ocr_run_id": "f5b57171-57f3-40f2-ac28-6872eaeee00a",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        82,
+        119,
+        830,
+        188
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.913,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "Xoa bop ban huyet bang tay [Fk]",
+        "SL3",
+        "Dvt:Lan",
+        "D.gia120.000",
+        "360.000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Xoa bóp bấm huyệt bằng tay [KK]",
+        "so_luong": "3",
+        "don_vi_tinh": "Lần",
+        "don_gia": "120.000",
+        "thanh_tien": "360.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        81,
+        255,
+        832,
+        333
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Chuom ngai",
+        "S1:1",
+        "Dvt:Lan",
+        "D.gia80.00",
+        "80.000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Chườm ngải",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "80.000",
+        "thanh_tien": "80.000"
+      }
+    }
+  ]
+}

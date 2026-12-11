@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_539",
+  "sample_index": 539,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 539,
+  "source_image": "img_20251217_14h18m57s690_zatjpe269160dbbabc4ae6af1a5064ee22add60_0.jpg",
+  "image_size": {
+    "width": 550,
+    "height": 569
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "JARDIANCE DUO 12.5/1000mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.976",
+      "thanh_tien": "1.006.656"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "EXFORGE 10/160mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "19.374",
+      "thanh_tien": "1.084.944"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "CONCOR COR 2.5mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.462",
+      "thanh_tien": "193.872"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "CRESTOR 10mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.589",
+      "thanh_tien": "592.984"
+    }
+  ]
+}

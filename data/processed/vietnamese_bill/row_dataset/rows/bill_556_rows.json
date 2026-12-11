@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_556",
+  "image_size": {
+    "width": 537,
+    "height": 163
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_22h36m17s894_llmi9t43414e8145ed4a45a0dd8edfebb1cc3d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 556,
+  "ocr_run_id": "0ff7b7b3-4a92-46dd-8b8b-87002b009f0c",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        47,
+        75,
+        482,
+        153
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.8421,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.375.000",
+        "Dieu tn bang tir truong",
+        "5",
+        "xuyen so[Khong baogom",
+        "mu danh dau]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Điều trị bằng từ trường xuyên sọ [Không bao gồm mũ đánh dấu]",
+        "so_luong": "5",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "2.375.000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_252",
+  "sample_index": 252,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 252,
+  "source_image": "e77a67aa5d554e56b7f5056b2d8957430_0.jpg",
+  "image_size": {
+    "width": 527,
+    "height": 936
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "EXFORGE 5/80MG NOVARTIS 2X14",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10,150",
+      "thanh_tien": "456,750"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DIOVAN 80 NOVARTIS 2X14",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,450",
+      "thanh_tien": "425,250"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "STUGERON 25 25X10",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "748",
+      "thanh_tien": "33,660"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "CONCOR COR 2.5MG MERCK 3X10",
+      "so_luong": "23",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,167",
+      "thanh_tien": "72,841"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "COLCHICIN 1MG TRAPHACO 1X20",
+      "so_luong": "23",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,100",
+      "thanh_tien": "25,300"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "ASPIRIN 81MG STELLA 2X28",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "357",
+      "thanh_tien": "16,065"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "LYPSTAPLUS 20/10MG ABBOTT 3X10",
+      "so_luong": "45",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14,000",
+      "thanh_tien": "630,000"
+    }
+  ]
+}

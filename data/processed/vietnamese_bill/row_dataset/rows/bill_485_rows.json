@@ -1,0 +1,129 @@
+{
+  "bill_id": "bill_485",
+  "image_size": {
+    "width": 483,
+    "height": 368
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_14h43m35s451_aheho99638af451c3a46faa2e4b5624a005af40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 485,
+  "ocr_run_id": "dd28cc08-931f-457b-8112-08cea564965b",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        5,
+        43,
+        471,
+        146
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "DUSPATALIN 200MG ABBOTT 3X10",
+        "HSDTren6thang",
+        "9,300",
+        "130,200",
+        "14Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "DUSPATALIN 200MG ABBOTT 3X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9,300",
+        "thanh_tien": "130,200"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        5,
+        150,
+        471,
+        253
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "ENTEROGRAN BIOPHARCO20GöIX1G",
+        "HsD.Tren 6thang",
+        "3,960",
+        "55,440",
+        "14G6i"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ENTEROGRAN BIOPHARCO 20 GÓI X 1G",
+        "so_luong": "14",
+        "don_vi_tinh": "Gói",
+        "don_gia": "3,960",
+        "thanh_tien": "55,440"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        5,
+        260,
+        471,
+        358
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "DEVODIL50MG2X10",
+        "HSD.Tren 6thang",
+        "4,400",
+        "61,600",
+        "14Vién"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "DEVODIL 50MG 2X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,400",
+        "thanh_tien": "61,600"
+      }
+    }
+  ]
+}

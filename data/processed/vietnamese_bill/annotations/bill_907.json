@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_907",
+  "sample_index": 907,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 907,
+  "source_image": "img_20251226_17h15m02s596_7c74zy3e49512f37ec4cc5868bd5ed4091cfa50_0.jpg",
+  "image_size": {
+    "width": 549,
+    "height": 451
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Minaxen 50mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "20.972",
+      "thanh_tien": "629.160"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Aescin 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.738",
+      "thanh_tien": "52.140"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Heparos",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.992",
+      "thanh_tien": "179.760"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Acnequidt - chai 20ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "42 800",
+      "thanh_tien": "42.800"
+    }
+  ]
+}

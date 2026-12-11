@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_448",
+  "sample_index": 448,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 448,
+  "source_image": "img_20251215_16h22m24s747_mhl6hs0b0d567027634383bf684300da51fb280_0.jpg",
+  "image_size": {
+    "width": 889,
+    "height": 456
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "K2 - Bones",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.782",
+      "thanh_tien": "706.920"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Mamysav",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.886",
+      "thanh_tien": "386.580"
+    }
+  ]
+}

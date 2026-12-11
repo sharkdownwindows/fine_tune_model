@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_570",
+  "sample_index": 570,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 570,
+  "source_image": "img_20251218_09h05m49s214_7e5g50a30a589f3cdc4861ad95b9dd8dbf746f0_0.jpg",
+  "image_size": {
+    "width": 601,
+    "height": 565
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Azintal Forte Tab (Viên)",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.022",
+      "thanh_tien": "80.220"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ông 10ml)",
+      "so_luong": "18",
+      "don_vi_tinh": "Ông",
+      "don_gia": "7.437",
+      "thanh_tien": "133.866"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Clorpheniramin 4mg (Viên)",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "31",
+      "thanh_tien": "155"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Flutifurex (Lọ 8ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "128.100",
+      "thanh_tien": "128.100"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "SoluBOSTON 20 (VIÊN)",
+      "so_luong": "10",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "5.225",
+      "thanh_tien": "52.250"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Vigentin 500/62,5 DT (VIÊN)",
+      "so_luong": "20",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "8.988",
+      "thanh_tien": "179.760"
+    }
+  ]
+}

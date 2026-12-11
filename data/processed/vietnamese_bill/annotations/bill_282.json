@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_282",
+  "sample_index": 282,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 282,
+  "source_image": "img_20251211_09h50m01s857_qdk491dab5211fa2ce484f923bf3152d869f290_0.jpg",
+  "image_size": {
+    "width": 1037,
+    "height": 175
+  },
+  "master_data": [
+    {
+      "stt": "01",
+      "ten_dich_vu": "Cefpodoxim 100mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4,000",
+      "thanh_tien": "40,000"
+    }
+  ]
+}

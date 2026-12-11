@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_213",
+  "sample_index": 213,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 213,
+  "source_image": "c558bcaeffae4b94b02ffc3aa603b4ec0_0.jpg",
+  "image_size": {
+    "width": 702,
+    "height": 470
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PERMIXON 160mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.016",
+      "thanh_tien": "448.896"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "DUTASTERIDE-5A Farma 0.5mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.180",
+      "thanh_tien": "117.040"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "HARNAL OCAS 0.4mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.729",
+      "thanh_tien": "440.412"
+    }
+  ]
+}

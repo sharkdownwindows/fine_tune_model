@@ -1,0 +1,142 @@
+{
+  "bill_id": "bill_003",
+  "image_size": {
+    "width": 746,
+    "height": 521
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "052306ff54d74bea95853502cfe08b3b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 3,
+  "ocr_run_id": "8506e054-64e7-4db3-bf1c-30dea1279dbe",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        29,
+        83,
+        680,
+        197
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "BVLastin20mg",
+        "1",
+        "S616:021024-Handung16/102027",
+        "75.240",
+        "2.508",
+        "30Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BV Lastin 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.508",
+        "thanh_tien": "75.240"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        215,
+        682,
+        330
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "Sagamome-tuyp 20g",
+        "2",
+        "S616YSH03224o7-Handung05/12/2027",
+        "56.710",
+        "56.710",
+        "1Tuyp"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sagamome - tuýp 20g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "56.710",
+        "thanh_tien": "56.710"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        345,
+        684,
+        509
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "Kem boi dieu tri benh chamva",
+        "3",
+        "kichung daDexem Cieam",
+        "S616:1133337-Handung31/05/2027",
+        "310.300",
+        "310.300",
+        "1",
+        "Tuyp"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kem bôi điều trị bệnh chàm và kích ứng da (Dexem Cream)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "310.300",
+        "thanh_tien": "310.300"
+      }
+    }
+  ]
+}

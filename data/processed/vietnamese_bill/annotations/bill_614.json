@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_614",
+  "sample_index": 614,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 614,
+  "source_image": "img_20251219_10h14m23s544_oj7e0mdd9d1442faa64985af29aa2096d059820_0.jpg",
+  "image_size": {
+    "width": 734,
+    "height": 424
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ZELFAMOX 875/125 DT",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.120",
+      "thanh_tien": "171.200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "USARALPHAR 8400 UI - GÓI 1G",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "8.560",
+      "thanh_tien": "85.600"
+    }
+  ]
+}

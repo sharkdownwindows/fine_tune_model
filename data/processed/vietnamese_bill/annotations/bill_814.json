@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_814",
+  "sample_index": 814,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 814,
+  "source_image": "img_20251224_15h38m33s619_robz5u0adbbee27cf54abb80a472f28d6975f90_0.jpg",
+  "image_size": {
+    "width": 696,
+    "height": 484
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Clorpheniramin 4mg (Viên)",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "31",
+      "thanh_tien": "155"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Imexime 100 (100MG-GÓI)",
+      "so_luong": "5",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "7.303",
+      "thanh_tien": "36.515"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "KIN BABY TEETHING GEL (TUÝP 30G)",
+      "so_luong": "1",
+      "don_vi_tinh": "TUÝP",
+      "don_gia": "139.172",
+      "thanh_tien": "139.172"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Zinbebe10mg/5ml (Lọ 80ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "36.380",
+      "thanh_tien": "36.380"
+    }
+  ]
+}

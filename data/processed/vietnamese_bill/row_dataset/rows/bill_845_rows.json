@@ -1,0 +1,285 @@
+{
+  "bill_id": "bill_845",
+  "image_size": {
+    "width": 873,
+    "height": 982
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_15h26m18s450_qysi0df1760095b3c1416d8bef7f0437f35e270_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 845,
+  "ocr_run_id": "b67f8ca4-64db-4b10-a580-1848b180ff3b",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        71,
+        58,
+        836,
+        206
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "239.680",
+        "17.120",
+        "Vien",
+        "14",
+        "Zelfamox",
+        "875mg+125mg",
+        "-",
+        "Amoxicilin+",
+        "sulbactam)"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Zelfamox 875mg+125mg (Amoxicilin + sulbactam)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.120",
+        "thanh_tien": "239.680"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        27,
+        212,
+        834,
+        288
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000013",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "150.549",
+        "7.169",
+        "Ong",
+        "2",
+        "21",
+        "Acetuss200mg/10ml",
+        "(N-acetylcystein)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Acetuss 200mg/10ml (N-acetylcystein)",
+        "so_luong": "21",
+        "don_vi_tinh": "Ống",
+        "don_gia": "7.169",
+        "thanh_tien": "150.549"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        27,
+        296,
+        836,
+        364
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000019",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000020",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Vien",
+        "25.410",
+        "3",
+        "1.815",
+        "14",
+        "Ictit Smg",
+        "Desloratadine"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Ictit 5mg (Desloratadine)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.815",
+        "thanh_tien": "25.410"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        376,
+        836,
+        452
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000032"
+      ],
+      "ocr_texts": [
+        "Vien",
+        "4.950",
+        "99.000",
+        "4",
+        "20",
+        "Anti 428400USP",
+        "(Chymotrypsin)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Anti 42 8400USP (Chymotrypsin)",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.950",
+        "thanh_tien": "99.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        25,
+        458,
+        836,
+        670
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000034",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000041",
+        "p0_b000040",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000044"
+      ],
+      "ocr_texts": [
+        "5",
+        "Chai",
+        "85.600",
+        "1",
+        "Xit mfii Medin plus",
+        "85.600",
+        "0,9%+0,003%+0,003%",
+        "1",
+        "+...Natri",
+        "Clorid+Nano Bac+tinh",
+        "dau khuynhdiep+tinh",
+        "dau bac ha+glycerol)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Xịt mũi Medin plus 0,9%+0,003%+0,003% +... (Natri Clorid+Nano Bạc+tinh dầu khuynh diệp+tinh dầu bạc hà+glycerol)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "85.600",
+        "thanh_tien": "85.600"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        21,
+        681,
+        838,
+        968
+      ],
+      "anchor_block_id": "p0_b000047",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000045",
+        "p0_b000046",
+        "p0_b000050",
+        "p0_b000049",
+        "p0_b000051",
+        "p0_b000052",
+        "p0_b000054",
+        "p0_b000053",
+        "p0_b000055",
+        "p0_b000056",
+        "p0_b000057",
+        "p0_b000058"
+      ],
+      "ocr_texts": [
+        "Chai",
+        "Nudc suc hong Medin",
+        "6",
+        "P",
+        "126.000",
+        "126.000",
+        "Plus250mlPurified",
+        "water,Propylene",
+        "-",
+        "glycol,PEG40,",
+        "sodium chlorid,",
+        "menthol, acid citric",
+        "monohydrate,silver",
+        "nano...)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Nước súc họng Medin Plus 250 ml (Purified water, Propylene glycol, PEG 40, sodium chlorid, menthol, acid citric monohydrate, silver nano,..)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "126.000",
+        "thanh_tien": "126.000"
+      }
+    }
+  ]
+}

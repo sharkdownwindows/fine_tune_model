@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_098",
+  "sample_index": 98,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 98,
+  "source_image": "65b6794271bb49b497c40a77508bc30d0_0.jpg",
+  "image_size": {
+    "width": 679,
+    "height": 647
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fuxicure-400 400mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "11.770",
+      "thanh_tien": "117.700"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Algostase 500mg/50mg/500mg+50mg",
+      "so_luong": "12",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "59.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "PM NextG Cal 120mg+55mg+2mcg+8mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.618",
+      "thanh_tien": "112.350"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Agdicerin 50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "587",
+      "thanh_tien": "16.422"
+    }
+  ]
+}

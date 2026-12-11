@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_430",
+  "sample_index": 430,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 430,
+  "source_image": "img_20251215_11h18m59s653_dok4um4a10585ce3584a05b3c81423b961b8d80_0.jpg",
+  "image_size": {
+    "width": 1081,
+    "height": 334
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PHÍ KHÁM BỆNH",
+      "so_luong": "1",
+      "don_vi_tinh": "VNĐ",
+      "don_gia": "100,000",
+      "thanh_tien": "100,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SỔ KHÁM BỆNH",
+      "so_luong": "1",
+      "don_vi_tinh": "VNĐ",
+      "don_gia": "5,000",
+      "thanh_tien": "5,000"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "bill_id": "bill_975",
+  "image_size": {
+    "width": 687,
+    "height": 212
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251229_10h11m28s578_k8li4pc7dda552b5e1450591c24bb8d0cdf7b80_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 975,
+  "ocr_run_id": "1af69e33-924c-498d-a4f5-cfabdff7fa33",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        26,
+        85,
+        626,
+        198
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "SecaliaAHA200ml-Isis",
+        "1",
+        "S6L6:25A102-HanDung20/01/2030",
+        "1",
+        "Hop",
+        "617.721",
+        "617.721"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Secalia AHA 200ml - Isis",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "617.721",
+        "thanh_tien": "617.721"
+      }
+    }
+  ]
+}

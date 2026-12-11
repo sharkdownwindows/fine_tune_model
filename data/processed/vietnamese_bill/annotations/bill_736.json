@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_736",
+  "sample_index": 736,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 736,
+  "source_image": "img_20251223_09h12m32s097_yjvy89678b3fab2a99403cb6cf905b0a13a4bd0_0.jpg",
+  "image_size": {
+    "width": 607,
+    "height": 209
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "KETOSTERIL KABI 5X20",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15,500",
+      "thanh_tien": "1,736,000"
+    }
+  ]
+}

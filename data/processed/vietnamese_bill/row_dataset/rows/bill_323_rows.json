@@ -1,0 +1,95 @@
+{
+  "bill_id": "bill_323",
+  "image_size": {
+    "width": 913,
+    "height": 390
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_12h03m28s008_lg8uac97e06aefceb346fbbcdcf3bac60ba2d50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 323,
+  "ocr_run_id": "ec740de6-af10-427a-8287-9a32cb4ec1b4",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        16,
+        789,
+        145
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.BLUTI 30mg",
+        "LosxL251792",
+        "Handung1/08/2028",
+        "1.053.864",
+        "25.092",
+        "42 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BLUTI 80mg",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "25.092",
+        "thanh_tien": "1.053.864"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        23,
+        186,
+        789,
+        322
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "500mg",
+        "2.PARTANOLtab",
+        "Lsx910925",
+        "Handung16/09/2030",
+        "552",
+        "50 Vien x",
+        "27.600"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PARTAMOL tab 500mg",
+        "so_luong": "50",
+        "don_vi_tinh": "Viên",
+        "don_gia": "552",
+        "thanh_tien": "27.600"
+      }
+    }
+  ]
+}

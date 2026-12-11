@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_909",
+  "sample_index": 909,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 909,
+  "source_image": "img_20251226_17h36m32s829_yvkfvn36d7687e36f541fcb58e3cb70eb8e6660_0.jpg",
+  "image_size": {
+    "width": 680,
+    "height": 493
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEIACT 200mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "31.886",
+      "thanh_tien": "637.720"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CARBOCISTEINE 375mg Capsules Flamingo",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.025",
+      "thanh_tien": "84.700"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "STADNEX 20 CAP",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.915",
+      "thanh_tien": "81.620"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_004",
+  "sample_index": 4,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 4,
+  "source_image": "06354491c7d5401096f51946e26552510_0.jpg",
+  "image_size": {
+    "width": 653,
+    "height": 326
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Bacterocin Oint - tuýp 5g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "40.125",
+      "thanh_tien": "40.125"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bôi vết thương dạng gel - HYPEROIL 5ml single pouch with capgel formulation",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "224.700",
+      "thanh_tien": "224.700"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "bill_id": "bill_688",
+  "image_size": {
+    "width": 652,
+    "height": 483
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_20h04m52s555_23zbqtc3f538a86d90418ba07c5151df6208c10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 688,
+  "ocr_run_id": "1e03e7e0-69dc-4b54-87a3-171c4ee0a60c",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        28,
+        86,
+        608,
+        201
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.8182,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Spoial100ng",
+        "1",
+        "ndung25/03/2028",
+        "S616:QCL6W00",
+        "422.436",
+        "15.087",
+        "Vien",
+        "28"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Sporal 100mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.087",
+        "thanh_tien": "422.436"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        25,
+        216,
+        608,
+        333
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "Biosoft10mg",
+        "2",
+        "So1c011025-Handnng07/04/2028",
+        "122.892",
+        "4.389",
+        "Vien",
+        "28"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Biosoft 10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.389",
+        "thanh_tien": "122.892"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        25,
+        353,
+        609,
+        468
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "Nilocin",
+        "3",
+        "S616240712B-Handung31/07/2027",
+        "401.250",
+        "401.250",
+        "But",
+        "1"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Nilocin",
+        "so_luong": "1",
+        "don_vi_tinh": "Bút",
+        "don_gia": "401.250",
+        "thanh_tien": "401.250"
+      }
+    }
+  ]
+}

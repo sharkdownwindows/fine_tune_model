@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_728",
+  "sample_index": 728,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 728,
+  "source_image": "img_20251222_23h00m26s656_xs4hrm5eabe63ca4174baba686e227fa4336ec0_0.jpg",
+  "image_size": {
+    "width": 1038,
+    "height": 357
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Xét nghiệm",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "2.114.100"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Chẩn đoán hình ảnh",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "576.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Vật tư y tế",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "9.870"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "bill_id": "bill_527",
+  "image_size": {
+    "width": 549,
+    "height": 177
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251217_08h55m02s039_oad8f13fd7a9d7d0d246ab9a7dcf7ae7336f680_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 527,
+  "ocr_run_id": "4e424369-9747-46af-a343-2eafa706361a",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        8,
+        58,
+        537,
+        164
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "TARDYFERONB93X10",
+        "HSDTren 6thang",
+        "123,000",
+        "4,100",
+        "30Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TARDYFERON B9 3X10",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,100",
+        "thanh_tien": "123,000"
+      }
+    }
+  ]
+}

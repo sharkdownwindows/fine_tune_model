@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_139",
+  "sample_index": 139,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 139,
+  "source_image": "7f4863156e664c10a9b88173194338c50_0.jpg",
+  "image_size": {
+    "width": 846,
+    "height": 173
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "UTROGESTAN 200MG.(0827 - 244921)",
+      "so_luong": "10",
+      "don_vi_tinh": "viên",
+      "don_gia": "15.887",
+      "thanh_tien": "158.870"
+    }
+  ]
+}

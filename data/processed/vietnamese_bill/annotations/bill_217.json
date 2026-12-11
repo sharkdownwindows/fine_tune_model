@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_217",
+  "sample_index": 217,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 217,
+  "source_image": "c703294d814b4e59b6070b6c83ee43800_0.jpg",
+  "image_size": {
+    "width": 815,
+    "height": 305
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám Nhi [Khám từ 16g00 trở đi - Với KH khám mới; KH tái khám sau 16g30] [BV Hạng 2]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "600.000"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_185",
+  "image_size": {
+    "width": 952,
+    "height": 552
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "aa4d7b886b2345eb8fe932234887ab790_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 185,
+  "ocr_run_id": "0c3b2b45-6fd9-4662-a037-d54633c57459",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        80,
+        62,
+        896,
+        159
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000004",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "36.808",
+        "368.080",
+        "V",
+        "10",
+        "Pricefil 500Mg",
+        "SOLO:",
+        "259157",
+        "05/28",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Pricefil 500Mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "36.808",
+        "thanh_tien": "368.080"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        80,
+        186,
+        898,
+        278
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "81.480",
+        "5.820",
+        "V",
+        "Geotonik",
+        "14",
+        "S6L6:",
+        "10/26",
+        "134071",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Geotonik",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.820",
+        "thanh_tien": "81.480"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        80,
+        307,
+        929,
+        420
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000027",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "8.280",
+        "552",
+        "V",
+        "15",
+        "Partamol 500Mg",
+        "09/30",
+        "SOLO:",
+        "880925",
+        "HD:",
+        "8"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Partamol 500Mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Viên",
+        "don_gia": "552",
+        "thanh_tien": "8.280"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        81,
+        430,
+        931,
+        539
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000036",
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000032",
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000041",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "V",
+        "58.850",
+        "11.770",
+        "5",
+        "Fuxicure 400",
+        "o",
+        "SOL6:",
+        "HD:",
+        "06/28",
+        "AC250108A",
+        "O"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Fuxicure 400",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.770",
+        "thanh_tien": "58.850"
+      }
+    }
+  ]
+}

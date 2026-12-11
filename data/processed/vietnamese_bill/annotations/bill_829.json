@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_829",
+  "sample_index": 829,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 829,
+  "source_image": "img_20251225_09h35m05s389_ajsk983b1ba1c0b5974452ad97bc4d920fb6ac0_0.jpg",
+  "image_size": {
+    "width": 596,
+    "height": 572
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Định lượng CRP (C-Reactive Protein)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "102.800",
+      "thanh_tien": "102.800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "86.400",
+      "thanh_tien": "86.400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Klacid 125MG/5ML (LỌ 60ML)",
+      "so_luong": "2",
+      "don_vi_tinh": "LỌ",
+      "don_gia": "108.297",
+      "thanh_tien": "216.594"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Nutrohadi-F (Ống 10ml)",
+      "so_luong": "7",
+      "don_vi_tinh": "Ống",
+      "don_gia": "8.025",
+      "thanh_tien": "56.175"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "OleSOM 30MG/5ML (CHAI 100ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "44.918",
+      "thanh_tien": "44.918"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Tahero 325 (Ống 5ml)",
+      "so_luong": "10",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.280",
+      "thanh_tien": "52.800"
+    }
+  ]
+}

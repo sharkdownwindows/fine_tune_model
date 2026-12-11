@@ -1,0 +1,237 @@
+{
+  "bill_id": "bill_456",
+  "image_size": {
+    "width": 550,
+    "height": 526
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_19h31m15s568_q16mh74a4cffb02ce94468a43a7f11c1aee3c90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 456,
+  "ocr_run_id": "92ed6c28-84c3-43c8-851b-e12fb3653610",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        27,
+        99,
+        539,
+        165
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "500.000",
+        "1",
+        "1.[CLC] Kham dch",
+        "vu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        22,
+        163,
+        540,
+        259
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "57.780",
+        "57.780",
+        "1",
+        "2.Atiflapred",
+        "10mg/5mlChai",
+        "60ml)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Atiflapred 10mg/5ml (Chai 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "57.780",
+        "thanh_tien": "57.780"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        26,
+        256,
+        541,
+        325
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "42.693",
+        "6.099",
+        "7",
+        "3.Mecefix-B.E75Mg",
+        "(G6i)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Mecefix-B.E 75 Mg (Gói)",
+        "so_luong": "7",
+        "don_vi_tinh": "Gói",
+        "don_gia": "6.099",
+        "thanh_tien": "42.693"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        27,
+        319,
+        543,
+        385
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "120.140",
+        "21.028",
+        "5",
+        "4.Nexium10MG",
+        "(GO!)"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Nexium 10MG (GOI)",
+        "so_luong": "5",
+        "don_vi_tinh": "GOI",
+        "don_gia": "24.028",
+        "thanh_tien": "120.140"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        27,
+        382,
+        544,
+        448
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "55.640",
+        "55.640",
+        "1",
+        "5.OleXON SCA!",
+        "90ML)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "OLEXON S (CHAI 90ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "55.640",
+        "thanh_tien": "55.640"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        27,
+        446,
+        544,
+        508
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "6.600",
+        "1.650",
+        "4",
+        "6.Zaromax 100",
+        "100MG-GO"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Zaromax 100 (100MG - GOI)",
+        "so_luong": "4",
+        "don_vi_tinh": "GOI",
+        "don_gia": "1.650",
+        "thanh_tien": "6.600"
+      }
+    }
+  ]
+}

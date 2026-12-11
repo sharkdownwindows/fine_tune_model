@@ -1,0 +1,163 @@
+{
+  "bill_id": "bill_800",
+  "image_size": {
+    "width": 803,
+    "height": 528
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_13h41m12s490_ebymhv5dbc169339fe4a65836921c180109f210_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 800,
+  "ocr_run_id": "7c3f837f-33e2-4f3e-ae02-f0de4aece8b1",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        60,
+        62,
+        642,
+        238
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "l bioCEMET DT",
+        "10Vi@n101.120",
+        "562,5 Vien nen",
+        "phan tan)",
+        "500/62,5mg",
+        "HD:27/09/2026",
+        "S1AACC44"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "bioCEMET DT 562,5 (Viên nén phân tán) (500/62,5 mg)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "101.120"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        60,
+        244,
+        625,
+        350
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "2Profen 100",
+        "10 Ong49.500",
+        "mg/10ml",
+        "HD15/08/2029",
+        "S1:030825"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Profen 100 mg/10ml",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "49.500"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        60,
+        359,
+        642,
+        433
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "3 Pezypex7,5ml",
+        "10Ong127.870",
+        "HD23/11/2028",
+        "S616:451125"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Pezypex 7,5 ml",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "127.870"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        60,
+        444,
+        643,
+        519
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4Cezinco5ml",
+        "10Ong104.860",
+        "HD10/10/2027",
+        "S613"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Cezinco 5 ml",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "",
+        "thanh_tien": "104.860"
+      }
+    }
+  ]
+}

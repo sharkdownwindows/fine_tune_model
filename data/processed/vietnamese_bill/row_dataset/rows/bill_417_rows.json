@@ -1,0 +1,94 @@
+{
+  "bill_id": "bill_417",
+  "image_size": {
+    "width": 511,
+    "height": 260
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_08h29m13s625_agayz0fa5457875a1e43e88ee09d8e720f83cb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 417,
+  "ocr_run_id": "6d7b6e0b-6984-4cd5-bd52-6afc355f6e9b",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        1,
+        43,
+        498,
+        148
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "FORXIGA10MG ASTRAZENECA2X14",
+        "HSDTrén 6 thäng",
+        "30Vién",
+        "22,500",
+        "675,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "FORXIGA 10MG ASTRAZENECA 2X14",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "22,500",
+        "thanh_tien": "675,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        2,
+        149,
+        498,
+        247
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9615,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "VAROGEL SHINPO0NG20GÓIX10ML",
+        "HSDTren 6thäng",
+        "3,610",
+        "40G",
+        "144,400"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "VAROGEL SHINPOONG 20 GÓI X 10ML",
+        "so_luong": "40",
+        "don_vi_tinh": "Gói",
+        "don_gia": "3,610",
+        "thanh_tien": "144,400"
+      }
+    }
+  ]
+}

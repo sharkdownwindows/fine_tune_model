@@ -1,0 +1,181 @@
+{
+  "bill_id": "bill_146",
+  "image_size": {
+    "width": 957,
+    "height": 987
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "84d40d1a507c48e3aad32c011b56c98e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 146,
+  "ocr_run_id": "068ebb69-858f-4127-8988-e80395e96fd0",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        72,
+        40,
+        868,
+        246
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 0.9583,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "Betahistin'Betahistine1mg",
+        "1",
+        "Vien",
+        "SL:",
+        "DG5.000",
+        "10,000",
+        "Thanh tién:"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Betahistin / Betahistine 16mg",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,000",
+        "thanh_tien": "10,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        68,
+        268,
+        866,
+        478
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "PIRACETAM/NEUSTAM400",
+        "2",
+        "Vien",
+        "2",
+        "SL:",
+        "DG3.200",
+        "6,400",
+        "Thanh tien:"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "PIRACETAM / NEUSTAM 400",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,200",
+        "thanh_tien": "6,400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        66,
+        484,
+        866,
+        727
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "Magnesi Lactat Dihydrat,Pyridoxin",
+        "3",
+        "Hydroclorid/MAGNESI B6",
+        "Vién",
+        "2",
+        "SL:",
+        "DG3.500",
+        "7,000",
+        "Thanh tien:"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Magnesi Lactat Dihydrat, Pyridoxin Hydroclorid / MAGNESI B6",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,500",
+        "thanh_tien": "7,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        64,
+        759,
+        865,
+        960
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 0.9524,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000025",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "Sulpiride/$ulpiride 50mg",
+        "Vién",
+        "SL:",
+        "2",
+        "DG2.500",
+        "5,000",
+        "Thanh tien:"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Sulpiride / Sulpiride 50mg",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,500",
+        "thanh_tien": "5,000"
+      }
+    }
+  ]
+}

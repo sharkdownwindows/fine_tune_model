@@ -1,0 +1,211 @@
+{
+  "bill_id": "bill_313",
+  "image_size": {
+    "width": 704,
+    "height": 457
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251212_08h01m00s075_p60nsb770ad3933f224fc2850afa63665878980_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 313,
+  "ocr_run_id": "9b1a8f65-493a-4a57-86f5-21a7a3db997a",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        147,
+        70,
+        623,
+        131
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "ALPHACHOAY SANOFIH/30V",
+        "28",
+        "Vien",
+        "2,199",
+        "5",
+        "61.572"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ALPHACHOAY SANOFI H/30V",
+        "so_luong": "28",
+        "don_vi_tinh": "Vien",
+        "don_gia": "2,199",
+        "thanh_tien": "61,572"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        149,
+        142,
+        621,
+        202
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "MONTIGET4MGH/14G",
+        "GOI",
+        "14",
+        "4.400",
+        "61,600",
+        "5"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MONTIGET 4MG H/14G",
+        "so_luong": "14",
+        "don_vi_tinh": "GOI",
+        "don_gia": "4,400",
+        "thanh_tien": "61,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        143,
+        224,
+        621,
+        284
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.9565,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "KM BINH NUOC TRUNG SON 70OML",
+        "BINH",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "KM BINH NUOC TRUNG SON 700ML",
+        "so_luong": "1",
+        "don_vi_tinh": "BINH",
+        "don_gia": "0",
+        "thanh_tien": "0"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        149,
+        300,
+        617,
+        354
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "PULMICORT500/2H/20TEP",
+        "TEP",
+        "28",
+        "420,000",
+        "15,000",
+        "5"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "PULMICORT 500/2 H/20TEP",
+        "so_luong": "28",
+        "don_vi_tinh": "TEP",
+        "don_gia": "15,000",
+        "thanh_tien": "420,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        153,
+        386,
+        616,
+        439
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "ZENSALBU2,5H/10A",
+        "28",
+        "5",
+        "4,900",
+        "137.200",
+        "ONG"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "ZENSALBU 2,5 H/10A",
+        "so_luong": "28",
+        "don_vi_tinh": "ONG",
+        "don_gia": "4,900",
+        "thanh_tien": "137,200"
+      }
+    }
+  ]
+}

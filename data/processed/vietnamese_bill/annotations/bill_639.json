@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_639",
+  "sample_index": 639,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 639,
+  "source_image": "img_20251220_09h46m22s004_r37uc9a13763a66ace40708790713a22d8f3a20_0.jpg",
+  "image_size": {
+    "width": 589,
+    "height": 387
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "(Ngoại Trú) Thay băng, cắt chỉ vết mổ (NGTH) [chiều dài ≤ 15cm]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "103.100",
+      "thanh_tien": "103.100"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "53.500"
+    }
+  ]
+}

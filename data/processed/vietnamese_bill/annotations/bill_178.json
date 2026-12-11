@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_178",
+  "sample_index": 178,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 178,
+  "source_image": "a513c8f0543d4ce483b2d29076702dc20_0.jpg",
+  "image_size": {
+    "width": 953,
+    "height": 309
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Meseca fort (60 liều)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    }
+  ]
+}

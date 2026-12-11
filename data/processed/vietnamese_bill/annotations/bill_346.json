@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_346",
+  "sample_index": 346,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 346,
+  "source_image": "img_20251212_21h20m34s716_brds50c279c655799a4c68996481181369e73c0_0.jpg",
+  "image_size": {
+    "width": 985,
+    "height": 187
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Vi nấm soi tươi",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "80.000",
+      "thanh_tien": "80.000"
+    }
+  ]
+}

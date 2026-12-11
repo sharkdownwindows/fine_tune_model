@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_737",
+  "sample_index": 737,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 737,
+  "source_image": "img_20251223_10h02m03s029_mj5jfk1bcc9f1d5e9243aa93fb30401e4228510_0.jpg",
+  "image_size": {
+    "width": 552,
+    "height": 585
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "EXFORGE 5/80mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.686",
+      "thanh_tien": "897.624"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "CONCOR COR 2.5mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.462",
+      "thanh_tien": "290.808"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "JARDIANCE 25mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "28.390",
+      "thanh_tien": "2.384.760"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "LIPITOR 10mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.057",
+      "thanh_tien": "1.432.788"
+    }
+  ]
+}

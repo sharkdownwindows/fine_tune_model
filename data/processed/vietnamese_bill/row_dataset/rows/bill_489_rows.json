@@ -1,0 +1,167 @@
+{
+  "bill_id": "bill_489",
+  "image_size": {
+    "width": 572,
+    "height": 547
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_15h31m37s392_9ihrt79f549a133ea6482e91ef3d46727105530_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 489,
+  "ocr_run_id": "ad10e65b-6803-4336-8323-b840825859cf",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        13,
+        510,
+        113
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.STADNEX20CAP",
+        "Han dung17/06/2028",
+        "Losx.370625",
+        "56Vienx",
+        "2.915",
+        "163.240"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "STADNEX 20 CAP",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.915",
+        "thanh_tien": "163.240"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        143,
+        509,
+        241
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2SILOXOCENE",
+        "Handung29/112027",
+        "L6sx14S24239",
+        "84 Vien x",
+        "3.300",
+        "277.200"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SILOXOGENE",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.300",
+        "thanh_tien": "277.200"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        272,
+        512,
+        371
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.PANCRES170mg",
+        "Handung25/1!/2027",
+        "L6sX241129",
+        "184.800",
+        "3.300",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PANCRES 170mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.300",
+        "thanh_tien": "184.800"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        18,
+        407,
+        510,
+        502
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4.NEWBUTIN SR 300mg",
+        "L6sx.E1663439",
+        "Han dung23/06/2026",
+        "6.955",
+        "389.480",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "NEWBUTIN SR 300mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.955",
+        "thanh_tien": "389.480"
+      }
+    }
+  ]
+}

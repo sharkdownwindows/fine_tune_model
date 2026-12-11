@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_264",
+  "sample_index": 264,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 264,
+  "source_image": "fb21ad73afc84f2f9ae37fa96b081b710_0.jpg",
+  "image_size": {
+    "width": 1219,
+    "height": 159
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Thủ thuật, phẫu thuật",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "3.741.000"
+    }
+  ]
+}

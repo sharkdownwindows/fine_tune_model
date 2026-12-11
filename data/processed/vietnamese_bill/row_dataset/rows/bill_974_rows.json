@@ -1,0 +1,196 @@
+{
+  "bill_id": "bill_974",
+  "image_size": {
+    "width": 698,
+    "height": 814
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251229_09h50m56s528_dyoniqc90320c458ff47049c50ffeac6c4cefb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 974,
+  "ocr_run_id": "5df6f7ba-4be9-49d9-889f-d7e10c2d613b",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        52,
+        35,
+        677,
+        130
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "BROMANASE5O F.I.P Units",
+        "Han düng22/09/2028",
+        "LsX655525",
+        "28VienX3.850d",
+        "107.800d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "BROMANASE 50 F.I.P Units",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.850",
+        "thanh_tien": "107.800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        179,
+        679,
+        280
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.SINGULAIR 10mg",
+        "LsXZ012104",
+        "Han düng18/05/2027",
+        "14Vien X 14.447d",
+        "202.258d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SINGULAIR 10mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "14.447",
+        "thanh_tien": "202.258"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        331,
+        676,
+        427
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.BILAZIN 20mg",
+        "Lsx131025",
+        "Handüng09/10/2028",
+        "14 Vién X9.309d",
+        "130.326d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BILAZIN 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.309",
+        "thanh_tien": "130.326"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        19,
+        482,
+        677,
+        579
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "ELPERTONE 30Omg",
+        "4.",
+        "Handüng13/02/2028",
+        "LsX4102504",
+        "28VienX5.500d",
+        "154.000d"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "ELPERTONE 300mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.500",
+        "thanh_tien": "154.000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        630,
+        676,
+        727
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "5.EMANERA 20mg",
+        "Handüng30/06/2027",
+        "LsXSP2474",
+        "28Vien X5.767d",
+        "161.476d"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "EMANERA 20mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.767",
+        "thanh_tien": "161.476"
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_668",
+  "image_size": {
+    "width": 690,
+    "height": 770
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_11h15m55s164_hj8255decb77954f2f4b2a8f08f8e9aaf61d690_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 668,
+  "ocr_run_id": "5b11c25f-53ea-4cc8-a25e-ea84c1ce02af",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        34,
+        666,
+        179
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.MYCOPHENOLATE MOFETIL Tablets 500mg",
+        "Hetero",
+        "Handung11/03/2027",
+        "LsXFD251528",
+        "42ViénX15.836d",
+        "665.112d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MYCOPHENOLATE MOFETIL Tablets 500mg Hetero",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.836",
+        "thanh_tien": "665.112"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        231,
+        668,
+        343
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.MEDROL16mg",
+        "Handüng09/05/2027",
+        "L sxLJ2936",
+        "21VienX4.039d",
+        "84.819"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDROL 16mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.039",
+        "thanh_tien": "84.819"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        393,
+        666,
+        507
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.SCOLANZO 30mg",
+        "LsXLC95421",
+        "Han düng30/09/2027",
+        "21VienX10.112d",
+        "212.352"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "SCOLANZO 30mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.112",
+        "thanh_tien": "212.352"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        560,
+        668,
+        672
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "4.CODALGIN FORTE 500/30mg",
+        "Han düng31/08/2027",
+        "L sxEB753",
+        "21 Vien X 3.410d",
+        "71.610d"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CODALGIN FORTE 500/30mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.410",
+        "thanh_tien": "71.610"
+      }
+    }
+  ]
+}

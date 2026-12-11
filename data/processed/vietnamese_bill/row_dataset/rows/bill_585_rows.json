@@ -1,0 +1,96 @@
+{
+  "bill_id": "bill_585",
+  "image_size": {
+    "width": 960,
+    "height": 720
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_16h49m58s213_52pxh88c14480b33db4a4480950a06a11331b30_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 585,
+  "ocr_run_id": "026c0606-7121-446d-b730-c91a1216e690",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        169,
+        105,
+        812,
+        556
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "1Du thuong linh Moi vien nang",
+        "cüng chúa:Th miét trung",
+        "25,0rngHorg hoa 50,0mgTu",
+        "nhien dong 12,5mgLong nao",
+        "5,0mgHat dua chut50,0mg",
+        "Tucdoan 25.OmgTamthat",
+        "kho LaqtanphuToOmg(tuong",
+        "duongb,2g Lac tn ph",
+        "31$x20=63,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Dũ thương linh Mỗi viên nang cứng chứa: Thổ miết trùng 25,0mg; Hồng hoa 50,0mg; Tự nhiên đồng 12,5mg; Long não 5,0mg; Hạt dưa chuột 50,0mg; Tục đoạn 25,0mg; Tam thất 75,0mg; Đương quy 37,5mg. Cao khô Lạc tân phu 100,0mg (tương đương 0,2g Lạc tân phu)",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,150",
+        "thanh_tien": "63,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        172,
+        569,
+        812,
+        702
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2Xoa bóp bam Auyet dieu tri cung",
+        "khop chi duoi",
+        "76,000x5=380,000"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Xoa bóp bấm huyệt điều trị cứng khớp chi dưới",
+        "so_luong": "5",
+        "don_vi_tinh": "",
+        "don_gia": "76,000",
+        "thanh_tien": "380,000"
+      }
+    }
+  ]
+}

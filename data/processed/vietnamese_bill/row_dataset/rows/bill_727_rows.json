@@ -1,0 +1,190 @@
+{
+  "bill_id": "bill_727",
+  "image_size": {
+    "width": 574,
+    "height": 404
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_22h42m34s045_qtxze97a3bd77ae74b4193aedeea02317118d30_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 727,
+  "ocr_run_id": "3d60c717-8928-4860-a02e-792dcb25d445",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        36,
+        562,
+        146
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "Mycemol",
+        "94,800",
+        "30Vlen",
+        "3,160",
+        "1",
+        "Methocarbamol,",
+        "Paracetamol)",
+        "LSX0570",
+        "Han SD31/05/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Mycemol (Methocarbamol, Paracetamol)",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,160",
+        "thanh_tien": "94,800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        31,
+        152,
+        561,
+        232
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "Virtizin",
+        "3,450",
+        "69,000",
+        "2",
+        "20Ven",
+        "(Flunarizin5mg)",
+        "L6SX14",
+        "HanSD31/05/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Virtizin (Flunarizin 5mg)",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,450",
+        "thanh_tien": "69,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        35,
+        235,
+        562,
+        335
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "Catibren",
+        "S",
+        "(Piracetam",
+        "40G6",
+        "506,000",
+        "12,650",
+        "1200mg",
+        "6SX010725",
+        "Han SD31/07/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Catibren (Piracetam 1200mg)",
+        "so_luong": "40",
+        "don_vi_tinh": "Gói",
+        "don_gia": "12,650",
+        "thanh_tien": "506,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        38,
+        340,
+        573,
+        396
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "4TP Roitin Plus",
+        "40Vien",
+        "165,600",
+        "4.140",
+        "L6SX1285003",
+        "HanSD30/06/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "TP Roitin Plus",
+        "so_luong": "40",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,140",
+        "thanh_tien": "165,600"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_153",
+  "sample_index": 153,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 153,
+  "source_image": "919d3b55d837476b9935f7a614244a9a0_0.jpg",
+  "image_size": {
+    "width": 662,
+    "height": 359
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DAFLON 500mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.275",
+      "thanh_tien": "179.550"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TRANSAMIN 250mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.420",
+      "thanh_tien": "67.760"
+    }
+  ]
+}

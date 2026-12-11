@@ -1,0 +1,104 @@
+{
+  "bill_id": "bill_004",
+  "image_size": {
+    "width": 653,
+    "height": 326
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "06354491c7d5401096f51946e26552510_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 4,
+  "ocr_run_id": "8697e1e1-def9-4ce2-a80f-822c383915da",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        43,
+        72,
+        595,
+        151
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "1",
+        "Bacterocin Oint-tuyp5g",
+        "40.125",
+        "1",
+        "Tuyp",
+        "40.125"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Bacterocin Oint - tuýp 5g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "40.125",
+        "thanh_tien": "40.125"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        45,
+        162,
+        593,
+        316
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Boi vet thurong dang gel-",
+        "2",
+        "HYPEROIL5ml single pouch with",
+        "cayge'fomulation",
+        "1Tuyp",
+        "224.700",
+        "224.700"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bôi vết thương dạng gel - HYPEROIL 5ml single pouch with capgel formulation",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "224.700",
+        "thanh_tien": "224.700"
+      }
+    }
+  ]
+}

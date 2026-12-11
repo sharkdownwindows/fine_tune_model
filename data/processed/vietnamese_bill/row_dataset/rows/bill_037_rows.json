@@ -1,0 +1,157 @@
+{
+  "bill_id": "bill_037",
+  "image_size": {
+    "width": 540,
+    "height": 261
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "175_2__0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 37,
+  "ocr_run_id": "29a45475-910b-43c4-a2fe-dab406917220",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        23,
+        71,
+        506,
+        118
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.Aziphar200mg/5mlCHAl",
+        "-",
+        "73.830",
+        "73.830",
+        "15G)"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Aziphar 200mg/5ml (CHAI 15G)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "73.830",
+        "thanh_tien": "73.830"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        21,
+        121,
+        504,
+        166
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2.ZenSALBU NEBULES 2.5",
+        "43.659",
+        "94.851",
+        "25MG/25ML-ONG"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "ZenSALBU NEBULES 2.5 (2,5MG/2,5ML - ỐNG)",
+        "so_luong": "9",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "4.851",
+        "thanh_tien": "43.659"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        167,
+        504,
+        194
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "28.863",
+        "39.621",
+        "3.ATMURCAT4mgGOI)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ATMURCAT 4mg (GÓI)",
+        "so_luong": "3",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "9.621",
+        "thanh_tien": "28.863"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        21,
+        201,
+        503,
+        247
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "4.[CLC] Kham dich vu",
+        "300.000",
+        "300.000",
+        "yeu cau"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "[CLC] Khám dịch vụ yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "300.000",
+        "thanh_tien": "300.000"
+      }
+    }
+  ]
+}

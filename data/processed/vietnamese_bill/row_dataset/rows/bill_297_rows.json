@@ -1,0 +1,261 @@
+{
+  "bill_id": "bill_297",
+  "image_size": {
+    "width": 628,
+    "height": 706
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251211_14h48m31s500_p7kshx529349983d5f4986a37bb9ff4f17ca310_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 297,
+  "ocr_run_id": "3aa28401-d16b-43b0-b4f1-a58e87de73eb",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        20,
+        83,
+        614,
+        177
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "Augmentin 1g",
+        "1",
+        "249.872",
+        "5%",
+        "Vien 14",
+        "17.848",
+        "S616:G72K-Han ding02/04/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 1g",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        183,
+        614,
+        277
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Metronidazol 250 mg(Domesco)",
+        "2",
+        "16.744",
+        "5%",
+        "Vien 28",
+        "598",
+        "S16:00725-Han dung:14/08/2029"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Metronidazol 250 mg (Domesco)",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "598",
+        "thanh_tien": "16.744"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        22,
+        287,
+        614,
+        381
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "Medrol16mg",
+        "3",
+        "28.273",
+        "4.039",
+        "Vien 7",
+        "5%",
+        "S16:LF8978-Handung23/04/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Medrol 16mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.039",
+        "thanh_tien": "28.273"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        25,
+        390,
+        614,
+        481
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "4",
+        "Hapacol 650mg",
+        "11.494",
+        "5%",
+        "Vien 14",
+        "821",
+        "S616:150825-Handung:16/08/2028"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Hapacol 650mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "821",
+        "thanh_tien": "11.494"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        25,
+        492,
+        614,
+        586
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "5",
+        "Omesel 20mg",
+        "5%",
+        "32.340",
+        "2.310",
+        "Vien 14",
+        "S616:0060923-Han ding27/09/2026"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Omesel 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.310",
+        "thanh_tien": "32.340"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        25,
+        599,
+        615,
+        692
+      ],
+      "anchor_block_id": "p0_b000043",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000043",
+        "p0_b000042",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000044",
+        "p0_b000045",
+        "p0_b000048"
+      ],
+      "ocr_texts": [
+        "Mepoly10ml",
+        "6",
+        "42.586",
+        "5%",
+        "Chai 1",
+        "42.586",
+        "S616:0320725-Handung:30/07/2028"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Mepoly 10ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "42.586",
+        "thanh_tien": "42.586"
+      }
+    }
+  ]
+}

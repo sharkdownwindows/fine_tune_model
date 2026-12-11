@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_280",
+  "sample_index": 280,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 280,
+  "source_image": "img_20251211_06h30m04s934_ylysn098523f9a0f104b3bb0d3cfd866d77f710_0.jpg",
+  "image_size": {
+    "width": 904,
+    "height": 480
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRACETAM 800mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.348",
+      "thanh_tien": "113.232"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MIRENZINE 5mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.265",
+      "thanh_tien": "70.840"
+    }
+  ]
+}

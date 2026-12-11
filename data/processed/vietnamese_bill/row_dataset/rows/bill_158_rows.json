@@ -1,0 +1,377 @@
+{
+  "bill_id": "bill_158",
+  "image_size": {
+    "width": 533,
+    "height": 964
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "94e690d1efd14ad29e6fec47b2aa6f440_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 158,
+  "ocr_run_id": "4e75e05c-f1f4-45f4-ba0f-c0206f236115",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        84,
+        518,
+        178
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "1",
+        "Augmentin 1g",
+        "249.872",
+        "5%",
+        "17.848",
+        "Vien 14",
+        "S1oG72K-Han dung02/042027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 1g",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        182,
+        518,
+        274
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "2",
+        "Medro!4mg",
+        "11.300",
+        "5%",
+        "Vien 10",
+        "1.130",
+        "S61o1.T4924-Handing01/102027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Medrol 4mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.130",
+        "thanh_tien": "11.300"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        21,
+        282,
+        520,
+        375
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "3",
+        "Acemuc 200mg",
+        "36.904",
+        "5%",
+        "Vien14",
+        "2.636",
+        "S16:FVH2386-Handung20102027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Acemuc 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.636",
+        "thanh_tien": "36.904"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        22,
+        380,
+        521,
+        473
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000029",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "4",
+        "Omesel 20mg",
+        "32.340",
+        "2.310",
+        "5%",
+        "Vien14",
+        "S616:0060923-Han ding27/09/2026"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Omesel 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.310",
+        "thanh_tien": "32.340"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        23,
+        479,
+        521,
+        570
+      ],
+      "anchor_block_id": "p0_b000035",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "5",
+        "Hapacol650mg",
+        "11.494",
+        "5%",
+        "821",
+        "Vien 14",
+        "S61o.150825-Han dung16/08/2028"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Hapacol 650mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "821",
+        "thanh_tien": "11.494"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        23,
+        574,
+        517,
+        634
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000046",
+        "p0_b000044",
+        "p0_b000043",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "6",
+        "Eugica Fort",
+        "14.854",
+        "1.061",
+        "Vien14",
+        "5%"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Eugica Fort",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.061",
+        "thanh_tien": "14.854"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        23,
+        670,
+        521,
+        761
+      ],
+      "anchor_block_id": "p0_b000048",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000047",
+        "p0_b000048",
+        "p0_b000052",
+        "p0_b000050",
+        "p0_b000049",
+        "p0_b000051",
+        "p0_b000053"
+      ],
+      "ocr_texts": [
+        "1",
+        "Meseca",
+        "102.720",
+        "102.720",
+        "Chai1",
+        "5%",
+        "So1o0090825-Han dng12/082028"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Meseca",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "102.720",
+        "thanh_tien": "102.720"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        23,
+        767,
+        521,
+        860
+      ],
+      "anchor_block_id": "p0_b000055",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000054",
+        "p0_b000055",
+        "p0_b000059",
+        "p0_b000057",
+        "p0_b000058",
+        "p0_b000056",
+        "p0_b000060"
+      ],
+      "ocr_texts": [
+        "8",
+        "Medorai250ml",
+        "96.300",
+        "96.300",
+        "5%",
+        "Chai 1",
+        "S616:0570925-Han dimg28/092027"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "Medoral 250ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "96.300",
+        "thanh_tien": "96.300"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        23,
+        862,
+        521,
+        953
+      ],
+      "anchor_block_id": "p0_b000062",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000061",
+        "p0_b000062",
+        "p0_b000067",
+        "p0_b000065",
+        "p0_b000066",
+        "p0_b000063",
+        "p0_b000064",
+        "p0_b000068"
+      ],
+      "ocr_texts": [
+        "9",
+        "VNP Spray Baby 100mi",
+        "124.950",
+        "124.950",
+        "5%",
+        "Lo",
+        "1",
+        "So16.010825-Handng09082028"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "VNP Spray Baby 100ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "124.950",
+        "thanh_tien": "124.950"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_172",
+  "sample_index": 172,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 172,
+  "source_image": "9fb4a4fb4d824259b1345f9e7778e9640_0.jpg",
+  "image_size": {
+    "width": 781,
+    "height": 283
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cholin Alfoscerat 600mg (3x10) Hà Nam - (Vỉ)",
+      "so_luong": "6",
+      "don_vi_tinh": "Vỉ",
+      "don_gia": "193,000",
+      "thanh_tien": "1,158,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pavicardi (2x15) CPC1 - (Vỉ)",
+      "so_luong": "4",
+      "don_vi_tinh": "Vỉ",
+      "don_gia": "273,000",
+      "thanh_tien": "1,092,000"
+    }
+  ]
+}

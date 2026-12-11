@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_862",
+  "sample_index": 862,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 862,
+  "source_image": "img_20251225_19h20m43s249_t1h8gp93b648ee45d149708fdb4bc18024ad2a0_0.jpg",
+  "image_size": {
+    "width": 664,
+    "height": 323
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "NEXIUM MUPS 40MG ASTRAZENECA 2X7",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "26,000",
+      "thanh_tien": "364,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "GASMOTIN 5MG EISAI 3X10",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,400",
+      "thanh_tien": "207,200"
+    }
+  ]
+}

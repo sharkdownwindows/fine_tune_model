@@ -1,0 +1,172 @@
+{
+  "bill_id": "bill_465",
+  "image_size": {
+    "width": 927,
+    "height": 557
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_23h08m21s812_i7h0u6387b5847747b4cb2801dae6c0b4e483f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 465,
+  "ocr_run_id": "bbc1a07c-85ec-422a-b90d-76b145e2bc76",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        42,
+        96,
+        849,
+        196
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9189,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "#1 MEPOLY(Neomycinpolymycin bdexainethasan)",
+        "(1049940-20020",
+        "48,000",
+        "1",
+        "Chai",
+        "48,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MEPOLY (Neomycin; polymycin b; dexamethason) (1049940-20020)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "48,000",
+        "thanh_tien": "48,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        45,
+        210,
+        806,
+        305
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9429,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "#2AUGMENTIN1gH/14(Amoxclllin/Clavulanata)",
+        "(1052637-INTC00629",
+        "338,800",
+        "24.200",
+        "Vién",
+        "14"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "AUGMENTIN 1g H/14 (Amoxicillin / Clavulanate) (1052637-INTC00629)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24,200",
+        "thanh_tien": "338,800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        44,
+        316,
+        830,
+        416
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "#3MEDROL16mgMetprednisolone)H/301052991",
+        "INTC00384)",
+        "5",
+        "Vien",
+        "24,000",
+        "4,800"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1052991-INTC00384)",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,800",
+        "thanh_tien": "24,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        45,
+        430,
+        797,
+        527
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.9394,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "#4EFFERALGANCodeinH/40(Acelarminophen/",
+        "Codein30mg)(1047219-INTC00020)",
+        "Vien",
+        "48,800",
+        "6,100",
+        "8"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "EFFERALGAN Codein H/40 (Acetaminophen / Codein 30mg) (1047219-INTC00020)",
+        "so_luong": "8",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,100",
+        "thanh_tien": "48,800"
+      }
+    }
+  ]
+}

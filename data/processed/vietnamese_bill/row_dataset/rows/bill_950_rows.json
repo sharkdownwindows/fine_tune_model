@@ -1,0 +1,197 @@
+{
+  "bill_id": "bill_950",
+  "image_size": {
+    "width": 696,
+    "height": 574
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251228_05h17m11s851_0klhw094365d9004b94f669a306d4401a6fe940_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 950,
+  "ocr_run_id": "59ffcafc-8b75-4c9e-a0e5-0e2c8e680145",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        12,
+        144,
+        684,
+        181
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "90,000",
+        "CRP",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CRP",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "90,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        14,
+        192,
+        684,
+        289
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "90,000",
+        "1",
+        "Tong phan tich tebao",
+        "manngoai vi(bangmay",
+        "demlaser)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "90,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        12,
+        292,
+        682,
+        357
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 0.95,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "173.000",
+        "1",
+        "Dengue virus NSlAg test",
+        "nhanh"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Dengue virus NS1 Ag test nhanh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "173,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        15,
+        359,
+        684,
+        449
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "180,000",
+        "TestnhanhcumAB",
+        "1",
+        "2.CDHA"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Test nhanh cúm A/B",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "180,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        10,
+        460,
+        685,
+        564
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "300,000",
+        "1",
+        "Sieu am doppler tim,van",
+        "tim",
+        "833,000",
+        "TONGCONG:"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Siêu âm doppler tim, van tim",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "300,000"
+      }
+    }
+  ]
+}

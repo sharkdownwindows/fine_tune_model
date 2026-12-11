@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_638",
+  "sample_index": 638,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 638,
+  "source_image": "img_20251220_09h42m24s114_xaodc1ce4628626ec24156945b06ed91fa973f0_0.jpg",
+  "image_size": {
+    "width": 775,
+    "height": 303
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Công khám",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Công phẫu thuật - thủ thuật",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "3.500.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Xét nghiệm",
+      "so_luong": "",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "86.400"
+    }
+  ]
+}

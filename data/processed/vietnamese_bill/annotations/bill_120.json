@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_120",
+  "sample_index": 120,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 120,
+  "source_image": "754575b67bf9479eb58108079778c4510_0.jpg",
+  "image_size": {
+    "width": 595,
+    "height": 624
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Bluecezine 10mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.180",
+      "thanh_tien": "125.400"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Livosil 140mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.831",
+      "thanh_tien": "204.930"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Asbesone - tuýp 30g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "65.805",
+      "thanh_tien": "65.805"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "18+ Active Manuka Honey & Propolis Skin Health Crème 40ml - Madeleine",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "619.822",
+      "thanh_tien": "619.822"
+    }
+  ]
+}

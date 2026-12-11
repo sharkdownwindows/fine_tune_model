@@ -1,0 +1,128 @@
+{
+  "bill_id": "bill_808",
+  "image_size": {
+    "width": 782,
+    "height": 344
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_15h09m05s055_dk4wgae9c9473c2f0c4a5484da5cb2378a5e800_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 808,
+  "ocr_run_id": "a5397b32-c1dd-4eca-bb63-e7ff617cd6da",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        20,
+        121,
+        706,
+        187
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "150.000",
+        "1",
+        "1.Khäm dich vu",
+        "theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        195,
+        706,
+        232
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "5.000",
+        "5.000",
+        "2.s khäm benh",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        243,
+        705,
+        316
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "10.700",
+        "321.000",
+        "30",
+        "3.Gadacal Ong",
+        "10ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Gadacal (Ống 10ml)",
+        "so_luong": "30",
+        "don_vi_tinh": "Ống",
+        "don_gia": "10.700",
+        "thanh_tien": "321.000"
+      }
+    }
+  ]
+}

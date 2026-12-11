@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_736",
+  "image_size": {
+    "width": 607,
+    "height": 209
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_09h12m32s097_yjvy89678b3fab2a99403cb6cf905b0a13a4bd0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 736,
+  "ocr_run_id": "37b25598-abbd-4b18-b4a2-b5f09471e46e",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        59,
+        594,
+        196
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9444,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "KET0STERILKABI5X20",
+        "HsDTren 6thang",
+        "San xuat talBo Dao Nha",
+        "1,736,000",
+        "15,500",
+        "112Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "KETOSTERIL KABI 5X20",
+        "so_luong": "112",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15,500",
+        "thanh_tien": "1,736,000"
+      }
+    }
+  ]
+}

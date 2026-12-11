@@ -1,0 +1,167 @@
+{
+  "bill_id": "bill_905",
+  "image_size": {
+    "width": 1077,
+    "height": 342
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_17h08m25s496_72kq3hba06225290034f899a67f254aeb552990_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 905,
+  "ocr_run_id": "ed14462b-d881-4851-9a4f-5b7177f29f9c",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        35,
+        60,
+        984,
+        108
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "624",
+        "34.944",
+        "56",
+        "Silymarin 70 mg",
+        "1"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Silymarin 70 mg",
+        "so_luong": "56",
+        "don_vi_tinh": "",
+        "don_gia": "624",
+        "thanh_tien": "34,944"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        118,
+        977,
+        166
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "30,513",
+        "427.181",
+        "14",
+        "Jardiance 25mg",
+        "2"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Jardiance 25mg",
+        "so_luong": "14",
+        "don_vi_tinh": "",
+        "don_gia": "30,513",
+        "thanh_tien": "427,181"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        181,
+        984,
+        274
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Cozaar XQ",
+        "337,134",
+        "12,041",
+        "28",
+        "3",
+        "5mg/50mg"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Cozaar XQ 5mg/50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "",
+        "don_gia": "12,041",
+        "thanh_tien": "337,134"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        37,
+        283,
+        984,
+        331
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "105.739",
+        "3.776",
+        "28",
+        "Concor 2.5mg",
+        "4"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Concor 2.5mg",
+        "so_luong": "28",
+        "don_vi_tinh": "",
+        "don_gia": "3,776",
+        "thanh_tien": "105,739"
+      }
+    }
+  ]
+}

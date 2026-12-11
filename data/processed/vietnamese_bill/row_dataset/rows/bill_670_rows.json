@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_670",
+  "image_size": {
+    "width": 666,
+    "height": 499
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_12h30m34s243_3x6ozk8a14a25f4f5e4143be9cc17d9d48a8b20_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 670,
+  "ocr_run_id": "6bb24526-1b8d-4418-9fa5-8da9f1d7d91a",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        17,
+        0,
+        659,
+        141
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "TOOHC",
+        "1.RESTASiS0.05%0.4ml",
+        "Losx417375",
+        "Han dung:31/12/2026",
+        "574.770",
+        "19.139",
+        "30 Ong x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "RESTASIS 0.05% 0.4ml",
+        "so_luong": "30",
+        "don_vi_tinh": "Ông",
+        "don_gia": "19.159",
+        "thanh_tien": "574.770"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        178,
+        599,
+        295
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.SANLEIN EYE DROP 0.3%5ml",
+        "Handung13/05/2028",
+        "LsX3HT3010",
+        "132.300",
+        "132.300",
+        "1 Lq x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SANLEIN EYE DROP 0.3% 5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "132.300",
+        "thanh_tien": "132.300"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        335,
+        593,
+        450
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "3.ATTOM",
+        "Lsx120925",
+        "Han dung:11/09/2028",
+        "4.675",
+        "261.800",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ATTOM",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.675",
+        "thanh_tien": "261.800"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_845",
+  "sample_index": 845,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 845,
+  "source_image": "img_20251225_15h26m18s450_qysi0df1760095b3c1416d8bef7f0437f35e270_0.jpg",
+  "image_size": {
+    "width": 873,
+    "height": 982
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zelfamox 875mg+125mg (Amoxicilin + sulbactam)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.120",
+      "thanh_tien": "239.680"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Acetuss 200mg/10ml (N-acetylcystein)",
+      "so_luong": "21",
+      "don_vi_tinh": "Ống",
+      "don_gia": "7.169",
+      "thanh_tien": "150.549"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Ictit 5mg (Desloratadine)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.815",
+      "thanh_tien": "25.410"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Anti 42 8400USP (Chymotrypsin)",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.950",
+      "thanh_tien": "99.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Xịt mũi Medin plus 0,9%+0,003%+0,003% +... (Natri Clorid+Nano Bạc+tinh dầu khuynh diệp+tinh dầu bạc hà+glycerol)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "85.600",
+      "thanh_tien": "85.600"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Nước súc họng Medin Plus 250 ml (Purified water, Propylene glycol, PEG 40, sodium chlorid, menthol, acid citric monohydrate, silver nano,..)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    }
+  ]
+}

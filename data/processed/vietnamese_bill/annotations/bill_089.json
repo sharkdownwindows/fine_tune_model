@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_089",
+  "sample_index": 89,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 89,
+  "source_image": "60ddbb938fc04ec8b0e08ffb709238350_0.jpg",
+  "image_size": {
+    "width": 939,
+    "height": 750
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Ubinutro (Lọ 120ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "48.150",
+      "thanh_tien": "48.150"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Neopeptine®F DROPS (CHAI 15ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "56.544",
+      "thanh_tien": "56.544"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zibifer 1500MG (CHAI 30ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "147.000",
+      "thanh_tien": "147.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "40.660",
+      "thanh_tien": "40.660"
+    }
+  ]
+}

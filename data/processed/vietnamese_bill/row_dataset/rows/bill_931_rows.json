@@ -1,0 +1,261 @@
+{
+  "bill_id": "bill_931",
+  "image_size": {
+    "width": 645,
+    "height": 792
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_11h50m21s756_m0tlnb2f7b49708cf44303acdc90f6adf962a00_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 931,
+  "ocr_run_id": "20941958-3ddf-47b5-be07-363b83c7467d",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        20,
+        94,
+        633,
+        205
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "1",
+        "NextG Cal",
+        "Vien 30",
+        "173.250",
+        "5%",
+        "5.775",
+        "S616:1138647-Handung30/05/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "NextG Cal",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.775",
+        "thanh_tien": "173.250"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        20,
+        210,
+        630,
+        320
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "2",
+        "Artrodar 50mg",
+        "Vien 30",
+        "5%",
+        "400.260",
+        "13.342",
+        "So1o:45658-Handing02/05/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Artrodar 50mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "13.342",
+        "thanh_tien": "400.260"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        20,
+        327,
+        630,
+        435
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "3",
+        "Daflon 1000mg Tab",
+        "Vien30",
+        "5%",
+        "259.320",
+        "8.644",
+        "S616:6116626-Han ding01/02/2029"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Daflon 1000mg Tab",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.644",
+        "thanh_tien": "259.320"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        20,
+        443,
+        630,
+        548
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "4",
+        "Arcoxia 60mg",
+        "5%",
+        "106.526",
+        "Vien 7",
+        "15.218",
+        "S16Cl28433-Handing13/11/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Arcoxia 60mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.218",
+        "thanh_tien": "106.526"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        18,
+        558,
+        630,
+        662
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000038",
+        "p0_b000037",
+        "p0_b000041"
+      ],
+      "ocr_texts": [
+        "5",
+        "Etiheso 40mg",
+        "5%",
+        "89.880",
+        "12.840",
+        "Vien 7",
+        "So16:080925-Handung11/09/2028"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Etiheso 40mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.840",
+        "thanh_tien": "89.880"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        18,
+        675,
+        630,
+        780
+      ],
+      "anchor_block_id": "p0_b000043",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000044",
+        "p0_b000045",
+        "p0_b000048"
+      ],
+      "ocr_texts": [
+        "6",
+        "Nuflam500mg/250mg",
+        "719.040",
+        "5%",
+        "Vien 60",
+        "11.984",
+        "S616:4270-Handung14/04/2028"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Nuflam 500mg/250mg",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.984",
+        "thanh_tien": "719.040"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_458",
+  "sample_index": 458,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 458,
+  "source_image": "img_20251215_20h23m02s485_4d9vf43e0a1ace1f684552875803dde828c6940_0.jpg",
+  "image_size": {
+    "width": 709,
+    "height": 516
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Iba-mentin 1000mg/62,5mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "16.886",
+      "thanh_tien": "236.404"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Paluzine",
+      "so_luong": "10",
+      "don_vi_tinh": "Ông",
+      "don_gia": "10.154",
+      "thanh_tien": "101.540"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Pd GANIKDERMA",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "369.600",
+      "thanh_tien": "369.600"
+    }
+  ]
+}

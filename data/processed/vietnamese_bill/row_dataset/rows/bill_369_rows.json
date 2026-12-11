@@ -1,0 +1,246 @@
+{
+  "bill_id": "bill_369",
+  "image_size": {
+    "width": 639,
+    "height": 428
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_17h56m36s742_b78cjh7a7e0ad9a1894200991b38b42d80344e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 369,
+  "ocr_run_id": "f53a40d6-872a-43b5-aed7-364771c77d0b",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        78,
+        4,
+        601,
+        58
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9444,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002"
+      ],
+      "ocr_texts": [
+        "1.Dinh lugng Bilirubin",
+        "51.000VND",
+        "toanphan"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Định lượng Bilirubin toàn phần",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "51.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        78,
+        57,
+        601,
+        107
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "46.000VND",
+        "Do hoat do GGTGama",
+        "2.",
+        "GlutamylTransferase)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamyl Transferase)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "46.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        76,
+        111,
+        600,
+        159
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "152.000VND",
+        "Dinh luong AFPAipha",
+        "3.",
+        "Fetcproteine)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Định lượng AFP (Alpha Fetoproteine)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "152.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        78,
+        164,
+        602,
+        286
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "51.000VN",
+        "4",
+        "Dinh ltrong Biliubintruc",
+        "tiepbilirubin gian tiep",
+        "dugcngoai suy khi ch",
+        "dinh kem Dinh lugng",
+        "bilirubintoanplian"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Định lượng Bilirubin trực tiếp (bilirubin gián tiếp được ngoại suy khi chỉ định kèm Định lượng bilirubin toàn phần)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "51.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        75,
+        287,
+        601,
+        313
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "51.000VND",
+        "5.Do hoat do ASTGOT"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Đo hoạt độ AST (GOT)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "51.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        75,
+        316,
+        602,
+        342
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 0.8462,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "51.000VND",
+        "6.Do hoald ALTGPT"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Đo hoạt độ ALT (GPT)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "51.000 VNĐ"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        76,
+        343,
+        604,
+        419
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "113.000VND",
+        "7 Tong phantichtebao",
+        "mau ngoaivibang may",
+        "demlaser)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "113.000 VNĐ"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_776",
+  "sample_index": 776,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 776,
+  "source_image": "img_20251224_09h00m37s217_49fu6196a1a08d1e3b48e4924608facf2bc18e0_0.jpg",
+  "image_size": {
+    "width": 667,
+    "height": 503
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[ND-CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "300.000",
+      "thanh_tien": "300.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siêu âm ổ bụng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "132.900",
+      "thanh_tien": "132.900"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "101.629",
+      "thanh_tien": "101.629"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Kotelo 200mg/5ml (Ống 5ml)",
+      "so_luong": "20",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.170",
+      "thanh_tien": "103.400"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Oresol NEW (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "1.155",
+      "thanh_tien": "11.550"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Pro-acidol plus (LỌ 100G)",
+      "so_luong": "1",
+      "don_vi_tinh": "LỌ",
+      "don_gia": "241.500",
+      "thanh_tien": "241.500"
+    }
+  ]
+}

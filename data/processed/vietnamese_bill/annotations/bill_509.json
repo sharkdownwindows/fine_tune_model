@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_509",
+  "sample_index": 509,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 509,
+  "source_image": "img_20251216_21h32m11s865_j0k32nf1fbe1bea75143a29971561bc4c91b350_0.jpg",
+  "image_size": {
+    "width": 751,
+    "height": 443
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Body LOTION nourishing 400ml - Ziaja",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "446.902",
+      "thanh_tien": "446.902"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Secalia Ato SHOWER cream 200ml - Isis",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "314.113",
+      "thanh_tien": "314.113"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_006",
+  "sample_index": 6,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 6,
+  "source_image": "07291434bc3c4a5abea01b53b18075f30_0.jpg",
+  "image_size": {
+    "width": 851,
+    "height": 310
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "BILAZIN 20mg",
+      "so_luong": "112",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.309",
+      "thanh_tien": "1.042.608"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_900",
+  "sample_index": 900,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 900,
+  "source_image": "img_20251226_15h34m51s986_of22m00a239711d53b4c7886dcc13b4741278c0_0.jpg",
+  "image_size": {
+    "width": 555,
+    "height": 596
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "NEXIUM MUPS 40mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24.028",
+      "thanh_tien": "1.345.568"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "IBUTOP 50mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "221.760"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "TETRACYCLIN 500mg DMC",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "966",
+      "thanh_tien": "54.096"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "TINIDAZOL 500mg DHG",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.155",
+      "thanh_tien": "32.340"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "DOMELA 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.673",
+      "thanh_tien": "205.688"
+    }
+  ]
+}

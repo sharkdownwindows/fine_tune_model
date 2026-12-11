@@ -1,0 +1,85 @@
+{
+  "bill_id": "bill_846",
+  "sample_index": 846,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 846,
+  "source_image": "img_20251225_15h36m51s478_xdvhncce41d07559d94c64b7f796496601d80a0_0.jpg",
+  "image_size": {
+    "width": 468,
+    "height": 867
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cetecocystine B6",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.695",
+      "thanh_tien": "107.800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Biosoft 10mg",
+      "so_luong": "20",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.389",
+      "thanh_tien": "87.780"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Enzicoba",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.390",
+      "thanh_tien": "215.600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Blosatin 20mg",
+      "so_luong": "40",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.541",
+      "thanh_tien": "101.640"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Asosalic - tuýp 30g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "101.329",
+      "thanh_tien": "101.329"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "FCL body WASH 200ml - Fixderma",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "372.943",
+      "thanh_tien": "372.943"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Moisturizing CREAM 60g - Fixderma",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "220.615",
+      "thanh_tien": "220.615"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Whitening serum 15ml - Lematin pearl",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "682.854",
+      "thanh_tien": "682.854"
+    },
+    {
+      "stt": "9",
+      "ten_dich_vu": "Belazin 15g - Gamma",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "106.920",
+      "thanh_tien": "106.920"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "bill_id": "bill_237",
+  "image_size": {
+    "width": 1038,
+    "height": 400
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d9a3375e92ca414390f60a30d39f5cc00_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 237,
+  "ocr_run_id": "c47bdf63-8455-4f72-aabd-9d1104be1bbe",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        66,
+        136,
+        988,
+        219
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "#1 Estor 40mg (Esomeprazol) (H/28) (1051050-30452",
+        "540,000",
+        "Vien",
+        "30",
+        "18,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Estor 40mg (Esomeprazol) (H/28) (1051050-30452)",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18,000",
+        "thanh_tien": "540,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        66,
+        239,
+        941,
+        354
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "#2.DAFLONH/60450 Diosmin/50 Hesperidin)",
+        "(1051039-INTC00172",
+        "53,000",
+        "Vien",
+        "10",
+        "5.300"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DAFLON H/60 (450 Diosmin / 50 Hesperidin) (1051039-INTC00172)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5,300",
+        "thanh_tien": "53,000"
+      }
+    }
+  ]
+}

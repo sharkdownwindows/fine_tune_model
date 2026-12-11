@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_975",
+  "sample_index": 975,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 975,
+  "source_image": "img_20251229_10h11m28s578_k8li4pc7dda552b5e1450591c24bb8d0cdf7b80_0.jpg",
+  "image_size": {
+    "width": 687,
+    "height": 212
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Secalia AHA 200ml - Isis",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "617.721",
+      "thanh_tien": "617.721"
+    }
+  ]
+}

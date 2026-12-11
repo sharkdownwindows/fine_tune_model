@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_868",
+  "sample_index": 868,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 868,
+  "source_image": "img_20251225_20h30m27s832_agmo4se7dcaf38f3cc4d98ac11dbf0635e683b0_0.jpg",
+  "image_size": {
+    "width": 612,
+    "height": 424
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "FUCICORT Cream 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tub",
+      "don_gia": "105.224",
+      "thanh_tien": "105.224"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "BILAZIN 20mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.309",
+      "thanh_tien": "390.978"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SILVERZINC 50mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.750",
+      "thanh_tien": "57.750"
+    }
+  ]
+}

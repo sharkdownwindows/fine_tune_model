@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_892",
+  "sample_index": 892,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 892,
+  "source_image": "img_20251226_12h55m44s280_3ws5vgbc8dde373cb446e4a47ee6b051f1a55e0_0.jpg",
+  "image_size": {
+    "width": 614,
+    "height": 630
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Cadigrel (Clopidogrel 75mg)",
+      "so_luong": "60",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13,200",
+      "thanh_tien": "792,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Telroto 40mg (Telmisartan)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,580",
+      "thanh_tien": "257,400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Feelnor (Trimetazidine 20mg)",
+      "so_luong": "120",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,645",
+      "thanh_tien": "317,400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Assovas (Atorvastatin 20mg)",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10,450",
+      "thanh_tien": "313,500"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Hemoral (Diosmin, hesperidin)",
+      "so_luong": "120",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,795",
+      "thanh_tien": "455,400"
+    }
+  ]
+}

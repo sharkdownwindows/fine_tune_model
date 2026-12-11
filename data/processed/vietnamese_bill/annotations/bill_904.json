@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_904",
+  "sample_index": 904,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 904,
+  "source_image": "img_20251226_17h06m56s507_oqswu67c45cbe878854068bdd940c1ea52fad90_0.jpg",
+  "image_size": {
+    "width": 461,
+    "height": 689
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "LITOPAU TAB 50MG KYUNG 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,670",
+      "thanh_tien": "93,380"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MUCOSTA 100 JAPAN OTSUKA 10X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,200",
+      "thanh_tien": "58,800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ESPUMISAN 40MG MENARINI 2X25",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1,210",
+      "thanh_tien": "33,880"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SILYMAX COMPLEX MEDIPLANTEX 6X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,240",
+      "thanh_tien": "101,360"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "LIPANTHYL 145MG 3X10",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12,000",
+      "thanh_tien": "84,000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "PARIET 20MG EISAI 1X14",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "30,900",
+      "thanh_tien": "216,300"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "AQUIMA MERAP 20 GÓI X 10ML",
+      "so_luong": "14",
+      "don_vi_tinh": "Gói",
+      "don_gia": "4,400",
+      "thanh_tien": "61,600"
+    }
+  ]
+}

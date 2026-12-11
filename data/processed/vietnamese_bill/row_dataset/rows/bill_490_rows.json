@@ -1,0 +1,136 @@
+{
+  "bill_id": "bill_490",
+  "image_size": {
+    "width": 742,
+    "height": 456
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_15h39m36s139_9c7kouf726370e04e04036b7e39d0ef00f48ff0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 490,
+  "ocr_run_id": "0f1ffee7-6bd5-4127-93e8-0ee32013f1e7",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        121,
+        659,
+        187
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "150.000",
+        "1.Khän dich vu",
+        "1",
+        "theo yeu cäu"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        195,
+        662,
+        295
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "66.290",
+        "7",
+        "9.470",
+        "2.A.t Zinc SiRC",
+        "20MG/10ML-",
+        "ONG10ML)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "A.t Zinc SIRO (20MG/10ML-ỐNG 10ML)",
+        "so_luong": "7",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "9.470",
+        "thanh_tien": "66.290"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        299,
+        658,
+        438
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "44.191",
+        "7",
+        "6.313",
+        "3.Lexvotene-S Oral",
+        "Solution",
+        "5mg/10mlG6",
+        "10ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Lexvotene-S Oral Solution 5mg/10ml (Gói 10ml)",
+        "so_luong": "7",
+        "don_vi_tinh": "Gói",
+        "don_gia": "6.313",
+        "thanh_tien": "44.191"
+      }
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "bill_id": "bill_479",
+  "image_size": {
+    "width": 499,
+    "height": 472
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_12h47m44s662_oacedl38ea3c1335dc48beb10a19b00c04c5be0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 479,
+  "ocr_run_id": "fac757bb-4737-4905-9c3a-a526a79d5fed",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        34,
+        88,
+        472,
+        247
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "D",
+        "Tai kham trong vong",
+        "24h[Ap dung cho",
+        "truang hap KHquay",
+        "0",
+        "1",
+        "1",
+        "lai kham trongvong",
+        "24h sau khi da ket",
+        "thückham]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Tái khám trong vòng 24h [Áp dụng cho trường hợp KH quay lại khám trong vòng 24h sau khi đã kết thúc khám]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "0"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        35,
+        273,
+        474,
+        325
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "M",
+        "Adenovirus Real-time",
+        "918.000",
+        "1",
+        "2",
+        "PCR"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Adenovirus Real-time PCR",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "918.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        34,
+        352,
+        479,
+        457
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "C",
+        "Sieu am lai(trong",
+        "vong 24gidetheo",
+        "1",
+        "250.000",
+        "3",
+        "doi tien triencua",
+        "benh[Lan"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Siêu âm lại (trong vòng 24 giờ) để theo dõi tiến triển của bệnh [Lần 1]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "250.000"
+      }
+    }
+  ]
+}

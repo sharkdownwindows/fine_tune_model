@@ -1,0 +1,247 @@
+{
+  "bill_id": "bill_797",
+  "image_size": {
+    "width": 613,
+    "height": 598
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_13h28m10s857_ugs5d58e6a1a2f9cc543588ae4036738c8a2390_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 797,
+  "ocr_run_id": "682ec531-c03e-475c-997d-da5a33faeecd",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        86,
+        560,
+        163
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "1",
+        "1.[ND-CLC]Khäm",
+        "300.000",
+        "300.000",
+        "dich vu theo yéu",
+        "cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[ND-CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "300.000",
+        "thanh_tien": "300.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        18,
+        165,
+        557,
+        221
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "14",
+        "17.848",
+        "2.Augmentin 1G",
+        "249.872",
+        "(VIEN)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Augmentin 1G (VIÊN)",
+        "so_luong": "14",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "17.848",
+        "thanh_tien": "249.872"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        19,
+        217,
+        557,
+        299
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "14",
+        "8.453",
+        "3.Fexocinco",
+        "118.342",
+        "30MG/5ML(0NG",
+        "10ML)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Fexocinco 30MG/5ML (ÔNG 10ML)",
+        "so_luong": "14",
+        "don_vi_tinh": "ÔNG",
+        "don_gia": "8.453",
+        "thanh_tien": "118.342"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        18,
+        299,
+        557,
+        330
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "1",
+        "4.FlutifurexLo8ml",
+        "128.100",
+        "128.100"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Flutifurex (Lọ 8ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "128.100",
+        "thanh_tien": "128.100"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        21,
+        336,
+        557,
+        370
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "14",
+        "5.NormagutVien",
+        "7.148",
+        "100.072"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Normagut (Viên)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7.148",
+        "thanh_tien": "100.072"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        18,
+        376,
+        557,
+        577
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "1",
+        "6.Ziaja MED ATOPIC",
+        "328.344",
+        "328.344",
+        "SKIN",
+        "DERMATOLOGICA",
+        "L FORMULA FACE",
+        "CREAM",
+        "SOOTHING",
+        "MOISTURISING",
+        "TUYP50ML"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Ziaja MED ATOPIC SKIN DERMATOLOGICA L FORMULA FACE CREAM SOOTHING MOISTURISING (TUÝP 50ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "TUÝP",
+        "don_gia": "328.344",
+        "thanh_tien": "328.344"
+      }
+    }
+  ]
+}

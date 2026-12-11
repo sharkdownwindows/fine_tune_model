@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_784",
+  "sample_index": 784,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 784,
+  "source_image": "img_20251224_11h08m00s151_qw9qyhef6287ed07704e79bbc770b4731961ab0_0.jpg",
+  "image_size": {
+    "width": 1184,
+    "height": 332
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "LUMIGAN 0.01% 3ML D.K",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "265,000",
+      "thanh_tien": "530,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AZOPT 1% 5ML D.K",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "128,000",
+      "thanh_tien": "256,000"
+    }
+  ]
+}

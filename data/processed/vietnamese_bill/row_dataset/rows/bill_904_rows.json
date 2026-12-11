@@ -1,0 +1,269 @@
+{
+  "bill_id": "bill_904",
+  "image_size": {
+    "width": 461,
+    "height": 689
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_17h06m56s507_oqswu67c45cbe878854068bdd940c1ea52fad90_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 904,
+  "ocr_run_id": "48436a4f-4699-44e8-9321-423813de83e5",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        10,
+        36,
+        451,
+        125
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "LITOPAU TAB 50MGKYUNG3X10",
+        "HSDTren6thang",
+        "6,670",
+        "93,380",
+        "14Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "LITOPAU TAB 50MG KYUNG 3X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,670",
+        "thanh_tien": "93,380"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        9,
+        134,
+        448,
+        220
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "MUCOSTA100JAPAN OTSUKA10X10",
+        "HSD.Tren 6thang",
+        "4,200",
+        "14Vien",
+        "58,800"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MUCOSTA 100 JAPAN OTSUKA 10X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,200",
+        "thanh_tien": "58,800"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        11,
+        231,
+        446,
+        312
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "ESPUMISAN40MGMENARINI2X25",
+        "HSDTren 6 thäng",
+        "28Vién",
+        "1,210",
+        "33,880"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ESPUMISAN 40MG MENARINI 2X25",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,210",
+        "thanh_tien": "33,880"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        14,
+        324,
+        447,
+        402
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "SILYMAX COMPLEX MEDIPLANTEX 6X10",
+        "HSDTren6thang",
+        "7,240",
+        "101,360",
+        "14Vien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "SILYMAX COMPLEX MEDIPLANTEX 6X10",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "7,240",
+        "thanh_tien": "101,360"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        13,
+        414,
+        447,
+        492
+      ],
+      "anchor_block_id": "p0_b000024",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "LIPANTHYL145MG3X10",
+        "HSDTren 6 thäng",
+        "7Vién",
+        "12,000",
+        "84,000"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "LIPANTHYL 145MG 3X10",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12,000",
+        "thanh_tien": "84,000"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        10,
+        501,
+        451,
+        584
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "PARIET20MGEISAI1X14",
+        "HSDTren 6thang",
+        "30.900",
+        "7Vién",
+        "216,300"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "PARIET 20MG EISAI 1X14",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "30,900",
+        "thanh_tien": "216,300"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        10,
+        593,
+        453,
+        679
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "AQUIMAMERAP20GOIX10ML",
+        "HSDTren 6thang",
+        "14G0",
+        "4,400",
+        "61,600"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "AQUIMA MERAP 20 GÓI X 10ML",
+        "so_luong": "14",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4,400",
+        "thanh_tien": "61,600"
+      }
+    }
+  ]
+}

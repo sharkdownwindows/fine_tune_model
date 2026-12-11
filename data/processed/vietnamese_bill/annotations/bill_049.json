@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_049",
+  "sample_index": 49,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 49,
+  "source_image": "247_19__0.jpg",
+  "image_size": {
+    "width": 713,
+    "height": 434
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Tamvelier 0,5%",
+      "so_luong": "1",
+      "don_vi_tinh": "lọ",
+      "don_gia": "76.982",
+      "thanh_tien": "76.982"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Flumetholon 0,1%-5mL",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "34.424",
+      "thanh_tien": "34.424"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Diquas ophthalmic solution 3%-5mL",
+      "so_luong": "1",
+      "don_vi_tinh": "lọ",
+      "don_gia": "136.158",
+      "thanh_tien": "136.158"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Giloba 40mg",
+      "so_luong": "15",
+      "don_vi_tinh": "viên",
+      "don_gia": "4.235",
+      "thanh_tien": "63.525"
+    }
+  ]
+}

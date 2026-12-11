@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_797",
+  "sample_index": 797,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 797,
+  "source_image": "img_20251224_13h28m10s857_ugs5d58e6a1a2f9cc543588ae4036738c8a2390_0.jpg",
+  "image_size": {
+    "width": 613,
+    "height": 598
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[ND-CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "300.000",
+      "thanh_tien": "300.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Augmentin 1G (VIÊN)",
+      "so_luong": "14",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "17.848",
+      "thanh_tien": "249.872"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Fexocinco 30MG/5ML (ÔNG 10ML)",
+      "so_luong": "14",
+      "don_vi_tinh": "ÔNG",
+      "don_gia": "8.453",
+      "thanh_tien": "118.342"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Flutifurex (Lọ 8ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "128.100",
+      "thanh_tien": "128.100"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Normagut (Viên)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.148",
+      "thanh_tien": "100.072"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Ziaja MED ATOPIC SKIN DERMATOLOGICA L FORMULA FACE CREAM SOOTHING MOISTURISING (TUÝP 50ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "TUÝP",
+      "don_gia": "328.344",
+      "thanh_tien": "328.344"
+    }
+  ]
+}

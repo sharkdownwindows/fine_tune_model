@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_057",
+  "sample_index": 57,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 57,
+  "source_image": "304203742c64451989fe4364fbe1a6600_0.jpg",
+  "image_size": {
+    "width": 667,
+    "height": 403
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "DUCKINDS 30mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.733",
+      "thanh_tien": "356.524"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "NEURACTINE 2mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.170",
+      "thanh_tien": "72.380"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BILOBAN 80mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.741",
+      "thanh_tien": "377.496"
+    }
+  ]
+}

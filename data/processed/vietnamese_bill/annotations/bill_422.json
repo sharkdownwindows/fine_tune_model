@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_422",
+  "sample_index": 422,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 422,
+  "source_image": "img_20251215_10h03m31s898_zy16dr72454872cc094831b6df1f12b0f6902f0_0.jpg",
+  "image_size": {
+    "width": 755,
+    "height": 351
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Mupricon Ointment - tuýp 5g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "25.145",
+      "thanh_tien": "25.145"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Thuốc mỡ Tacropic 0,1% - tuýp 10g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "61.952",
+      "thanh_tien": "61.952"
+    }
+  ]
+}

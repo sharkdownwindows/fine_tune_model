@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_579",
+  "sample_index": 579,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 579,
+  "source_image": "img_20251218_14h15m16s241_ckrd7u3d23049fc1b14d639fa818fa45fa285b0_0.jpg",
+  "image_size": {
+    "width": 546,
+    "height": 248
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PASTETRA PHARBACO 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8,300",
+      "thanh_tien": "116,200"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MICARDIS 80 BOEHRINGER 3X10",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "19,200",
+      "thanh_tien": "268,800"
+    }
+  ]
+}

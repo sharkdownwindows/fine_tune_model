@@ -1,0 +1,77 @@
+{
+  "bill_id": "bill_915",
+  "sample_index": 915,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 915,
+  "source_image": "img_20251226_20h16m38s950_yat2m441f4df10d15348d6bdd47345f92532910_0.jpg",
+  "image_size": {
+    "width": 611,
+    "height": 527
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siêu âm ổ bụng",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "132.900",
+      "thanh_tien": "132.900"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Sổ khám bệnh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "5.000",
+      "thanh_tien": "5.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Colicare Drops (Chai 15ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "40.660",
+      "thanh_tien": "40.660"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Nexium 10MG (GÓI)",
+      "so_luong": "3",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "24.028",
+      "thanh_tien": "72.084"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Oresol 245 (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "926",
+      "thanh_tien": "9.260"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Pro-Acidol Plus (LỌ 50G)",
+      "so_luong": "1",
+      "don_vi_tinh": "LỌ",
+      "don_gia": "126.000",
+      "thanh_tien": "126.000"
+    },
+    {
+      "stt": "8",
+      "ten_dich_vu": "Rectiofar (Ống 3ml)",
+      "so_luong": "3",
+      "don_vi_tinh": "Ống",
+      "don_gia": "2.374",
+      "thanh_tien": "7.122"
+    }
+  ]
+}

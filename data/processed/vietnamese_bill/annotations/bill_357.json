@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_357",
+  "sample_index": 357,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 357,
+  "source_image": "img_20251213_09h12m45s564_uuho7pafacf0261c504daba763c9f4ceab51500_0.jpg",
+  "image_size": {
+    "width": 741,
+    "height": 598
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "FEBUSTAD 80mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.190",
+      "thanh_tien": "1.018.640"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ARCOXIA 60mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.218",
+      "thanh_tien": "152.180"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "DOBUTANE SPRAY 1% 60ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "183.750",
+      "thanh_tien": "183.750"
+    }
+  ]
+}

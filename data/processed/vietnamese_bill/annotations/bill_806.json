@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_806",
+  "sample_index": 806,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 806,
+  "source_image": "img_20251224_14h39m56s330_q63e0f411ed2fe3eba4b31a6bc00741782ff2e0_0.jpg",
+  "image_size": {
+    "width": 832,
+    "height": 111
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám YHCT",
+      "so_luong": "1",
+      "don_vi_tinh": "Lần",
+      "don_gia": "180000",
+      "thanh_tien": "180,000"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_666",
+  "sample_index": 666,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 666,
+  "source_image": "img_20251221_09h54m52s714_wp9n8b67cbfc9f598e44c193580589f56810a70_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 535
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MICARDIS 40mg",
+      "so_luong": "1",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.832",
+      "thanh_tien": "9.832"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "EFFERALGAN EFF 500mg",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.373",
+      "thanh_tien": "7.119"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "CURAM 1000mg",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.946",
+      "thanh_tien": "11.892"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "AERIUS 5mg",
+      "so_luong": "1",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.520",
+      "thanh_tien": "9.520"
+    }
+  ]
+}

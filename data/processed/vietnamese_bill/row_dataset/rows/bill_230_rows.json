@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_230",
+  "image_size": {
+    "width": 798,
+    "height": 366
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "d34ff3d7c5aa4acfa7ea234f7e3f25f50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 230,
+  "ocr_run_id": "2a7da521-76fd-4840-bc64-7a175c95c7a3",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        52,
+        127,
+        754,
+        192
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1",
+        "500.000",
+        "1.[ClC]Khäm dich",
+        "500.000",
+        "vu thec yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        47,
+        198,
+        753,
+        267
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "1",
+        "66.982",
+        "2.Adivec 0,5mg/Mi",
+        "66.982",
+        "L60mi)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Adivec 0,5mg/Ml (Lọ 60ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "66.982",
+        "thanh_tien": "66.982"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        49,
+        273,
+        755,
+        340
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "14",
+        "254.100",
+        "3.AtopiclairTuyp",
+        "254.100",
+        "40ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Atopiclair (Tuýp 40ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "254.100",
+        "thanh_tien": "254.100"
+      }
+    }
+  ]
+}

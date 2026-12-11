@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_298",
+  "sample_index": 298,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 298,
+  "source_image": "img_20251211_15h17m44s529_tbcc2w9337534461704729a863b4ce6bed273a0_0.jpg",
+  "image_size": {
+    "width": 593,
+    "height": 1036
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "GRAXOSTAT 40mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.058",
+      "thanh_tien": "281.624"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "COLCHICIN 1mg KH",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "368",
+      "thanh_tien": "5.152"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "VENOKERN 500mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.300",
+      "thanh_tien": "184.800"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "CELEBREX Cap 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.747",
+      "thanh_tien": "178.458"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "EMANERA 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.767",
+      "thanh_tien": "80.738"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "DEPO-MEDROL 40mg/ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "37.096",
+      "thanh_tien": "37.096"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "SYNOLIS VA 40/80",
+      "so_luong": "1",
+      "don_vi_tinh": "Ống",
+      "don_gia": "2.856.000",
+      "thanh_tien": "2.856.000"
+    }
+  ]
+}

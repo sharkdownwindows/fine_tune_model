@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_001",
+  "sample_index": 1,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 1,
+  "source_image": "04673467c99a40eda33b767a989feb5f0_0.jpg",
+  "image_size": {
+    "width": 988,
+    "height": 663
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Niflad ES 600/ 42,9mg",
+      "so_luong": "23",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "280.554"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "",
+      "thanh_tien": "67.650"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Normagut 2,5x10^9 tế bào/250mg",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "104.325"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Desloratadin Sp. 40 ml 2,5 mg/5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "",
+      "thanh_tien": "36.808"
+    }
+  ]
+}

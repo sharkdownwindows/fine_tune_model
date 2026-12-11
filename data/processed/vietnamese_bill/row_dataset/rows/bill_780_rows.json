@@ -1,0 +1,206 @@
+{
+  "bill_id": "bill_780",
+  "image_size": {
+    "width": 533,
+    "height": 536
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_09h59m46s766_vkt9jib6493becfbb54d99b9379962bd29ebd50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 780,
+  "ocr_run_id": "b607bb80-a0bf-4e17-b802-046069fd1223",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        17,
+        5,
+        471,
+        87
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.PIMOINT20mg",
+        "Losx10",
+        "Han dung31/03/2028",
+        "67.914",
+        "14Vien x",
+        "4.851"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PIMOINT 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.851",
+        "thanh_tien": "67.914"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        0,
+        108,
+        471,
+        219
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "2.SCOLANZO30mg",
+        "LosxLC95421",
+        "Han dung30/09/2027",
+        "141.568",
+        "10.112",
+        "14ienx",
+        "BACC"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SCOLANZO 30mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.112",
+        "thanh_tien": "141.568"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        38,
+        209,
+        470,
+        288
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "GON SAATZETI10/10mg",
+        "Han dung22/09/2028",
+        "L6sx251896",
+        "139.216",
+        "4.972",
+        "28Vien"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GON SA ATZETI 10/10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.972",
+        "thanh_tien": "139.216"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        16,
+        314,
+        468,
+        394
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4.VIHACAPS600mg",
+        "Handung29/05/2027",
+        "Losx1050525",
+        "8.025",
+        "449.400",
+        "56 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "VIHACAPS 600mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.025",
+        "thanh_tien": "449.400"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        15,
+        419,
+        466,
+        498
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "5.PM KIDDIECAL",
+        "Handung18/03/2027",
+        "Los108o020",
+        "8.560",
+        "56 Vien x",
+        "479.360"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "PM KIDDIECAL",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.560",
+        "thanh_tien": "479.360"
+      }
+    }
+  ]
+}

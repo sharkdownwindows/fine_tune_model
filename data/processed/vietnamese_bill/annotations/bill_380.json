@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_380",
+  "sample_index": 380,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 380,
+  "source_image": "img_20251214_06h11m34s322_uj4lwm659df85626cf435098c679c1714b4b950_0.jpg",
+  "image_size": {
+    "width": 632,
+    "height": 440
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "150.000",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Augmentin 500MG/62,5MG (GÓI)",
+      "so_luong": "15",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "17.135",
+      "thanh_tien": "257.025"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Levoseren Solution 0,5mg/Ml (Chai 75ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "110.250",
+      "thanh_tien": "110.250"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zaromax 200 (200MG - GÓI)",
+      "so_luong": "5",
+      "don_vi_tinh": "GÓI",
+      "don_gia": "1.760",
+      "thanh_tien": "8.800"
+    }
+  ]
+}

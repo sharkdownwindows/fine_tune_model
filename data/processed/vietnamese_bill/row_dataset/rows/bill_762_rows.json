@@ -1,0 +1,362 @@
+{
+  "bill_id": "bill_762",
+  "image_size": {
+    "width": 631,
+    "height": 700
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_21h01m49s919_gtwedlf2a6680e7d544e3a996582d75281ec340_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 762,
+  "ocr_run_id": "3a0d58a8-da5e-4051-bd1a-739a9601065c",
+  "gt_items": 9,
+  "generated_rows": 9,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        75,
+        572,
+        126
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "1",
+        "150.000",
+        "1.Kharm dich vu",
+        "theo yeucau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        127,
+        573,
+        200
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "1",
+        "101.629",
+        "2.",
+        "Codintec",
+        "101.629",
+        "100mg/5ml(Lo",
+        "70ml)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Codintec 100mg/5ml (Lọ 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "101.629",
+        "thanh_tien": "101.629"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        13,
+        199,
+        573,
+        252
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.875,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "51.700",
+        "5.170",
+        "3.",
+        "Kotelo 200mg/5ml10",
+        "Ong 5ml)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kotelo 200mg/5ml (Ống 5ml)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.170",
+        "thanh_tien": "51.700"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        16,
+        252,
+        570,
+        326
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "133.750",
+        "13.375",
+        "10",
+        "4.Montelukast",
+        "Normon4mg",
+        "GranulesGoi"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Montelukast Normon 4mg Granules (Gói)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "13.375",
+        "thanh_tien": "133.750"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        16,
+        325,
+        573,
+        429
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "72.760",
+        "1",
+        "S.Prospan Cough",
+        "Syrup",
+        "700mg/100ml-",
+        "Chai 85ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        17,
+        421,
+        569,
+        475
+      ],
+      "anchor_block_id": "p0_b000036",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000039",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000040"
+      ],
+      "ocr_texts": [
+        "26.125",
+        "5",
+        "5.225",
+        "6.",
+        "SoluBOSTON 20",
+        "(VIEN)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "SoluBOSTON 20 (VIÊN)",
+        "so_luong": "5",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "5.225",
+        "thanh_tien": "26.125"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        16,
+        470,
+        572,
+        522
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000045",
+        "p0_b000043",
+        "p0_b000044",
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000046"
+      ],
+      "ocr_texts": [
+        "28.088",
+        "1",
+        "28.088",
+        "Vimed spray Chai",
+        "7.",
+        "70ml)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Vimed spray (Chai 70ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "28.088",
+        "thanh_tien": "28.088"
+      }
+    },
+    {
+      "row_index": 8,
+      "bbox": [
+        16,
+        521,
+        574,
+        625
+      ],
+      "anchor_block_id": "p0_b000048",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000051",
+        "p0_b000049",
+        "p0_b000050",
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000052",
+        "p0_b000053",
+        "p0_b000054"
+      ],
+      "ocr_texts": [
+        "44.940",
+        "5",
+        "8.988",
+        "ZenSALBU",
+        "8.",
+        "NEBULES5.0",
+        "5MG/2,5ML",
+        "ONG)"
+      ],
+      "master_data": {
+        "stt": "8",
+        "ten_dich_vu": "ZenSALBU NEBULES 5.0 (5MG/2,5ML - ỐNG)",
+        "so_luong": "5",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "8.988",
+        "thanh_tien": "44.940"
+      }
+    },
+    {
+      "row_index": 9,
+      "bbox": [
+        16,
+        619,
+        576,
+        679
+      ],
+      "anchor_block_id": "p0_b000056",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000059",
+        "p0_b000057",
+        "p0_b000058",
+        "p0_b000056",
+        "p0_b000055",
+        "p0_b000060"
+      ],
+      "ocr_texts": [
+        "127.330",
+        "10",
+        "12.733",
+        "ZenSONID",
+        "9.",
+        "(0,5MG/2ML-0NG"
+      ],
+      "master_data": {
+        "stt": "9",
+        "ten_dich_vu": "ZenSONID (0,5MG/2ML-ỐNG)",
+        "so_luong": "10",
+        "don_vi_tinh": "ỐNG",
+        "don_gia": "12.733",
+        "thanh_tien": "127.330"
+      }
+    }
+  ]
+}

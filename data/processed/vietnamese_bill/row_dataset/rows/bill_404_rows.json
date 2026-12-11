@@ -1,0 +1,299 @@
+{
+  "bill_id": "bill_404",
+  "image_size": {
+    "width": 572,
+    "height": 749
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_19h38m18s617_072zxd827f56c75a904a8494f0761e19d9937b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 404,
+  "ocr_run_id": "eb1bec86-14c5-485f-92fb-7ab5db465c54",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        80,
+        52,
+        505,
+        132
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "PRICEFIL500MG",
+        "S616259157-Hndug220s2028",
+        "$16.810",
+        "36915",
+        "Vien",
+        "14"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "PRICEFIL 500MG",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "36.915",
+        "thanh_tien": "516.810"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        38,
+        140,
+        513,
+        215
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "Aescin20mg",
+        "2",
+        "S6160010825-Hndung19082028",
+        "24.332",
+        "Vien",
+        "1.738",
+        "14"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Aescin 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.738",
+        "thanh_tien": "24.332"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        39,
+        223,
+        526,
+        306
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "Althax 120mg",
+        "3",
+        "S16645125-Handung07/082028",
+        "39.697",
+        "5.671",
+        "Vien",
+        "7"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Althax 120mg",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.671",
+        "thanh_tien": "39.697"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        39,
+        320,
+        538,
+        407
+      ],
+      "anchor_block_id": "p0_b000029",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "Maecran",
+        "4",
+        "38.500",
+        "5.500",
+        "Vien",
+        "7"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Maecran",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.500",
+        "thanh_tien": "38.500"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        39,
+        413,
+        545,
+        505
+      ],
+      "anchor_block_id": "p0_b000035",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000035",
+        "p0_b000034",
+        "p0_b000036",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "Perubarsoap75g-Lanark",
+        "5",
+        "S616:924-367-Han dung30/062027",
+        "102.599",
+        "102.599",
+        "Hop"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Perubar soap 75g - Lanark",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "102.599",
+        "thanh_tien": "102.599"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        39,
+        516,
+        545,
+        638
+      ],
+      "anchor_block_id": "p0_b000040",
+      "name_prefix_similarity": 0.9615,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000046",
+        "p0_b000047",
+        "p0_b000045",
+        "p0_b000044"
+      ],
+      "ocr_texts": [
+        "Houttuynia cordata MIST100mi-",
+        "6",
+        "Goodndoc",
+        "S616BC293Q-Han dung10/0/2028",
+        "340.377",
+        "3-10.377",
+        "Chai",
+        "1"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Houttuynia cordata MIST 100ml - Goodndoc",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "340.377",
+        "thanh_tien": "340.377"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        43,
+        642,
+        542,
+        739
+      ],
+      "anchor_block_id": "p0_b000049",
+      "name_prefix_similarity": 0.963,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000049",
+        "p0_b000048",
+        "p0_b000050",
+        "p0_b000055",
+        "p0_b000054",
+        "p0_b000053",
+        "p0_b000052",
+        "p0_b000051"
+      ],
+      "ocr_texts": [
+        "Gel chamsoc vet thurong Curiosin",
+        "7",
+        "S616G56017A-Han dung30/06/2028",
+        "163884",
+        "163.884",
+        "Tuyp",
+        "-",
+        "1"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Gel chăm sóc vết thương Curiosin",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "163.884",
+        "thanh_tien": "163.884"
+      }
+    }
+  ]
+}

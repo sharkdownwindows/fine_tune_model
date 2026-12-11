@@ -1,0 +1,103 @@
+{
+  "bill_id": "bill_448",
+  "image_size": {
+    "width": 889,
+    "height": 456
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_16h22m24s747_mhl6hs0b0d567027634383bf684300da51fb280_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 448,
+  "ocr_run_id": "cf70d272-da3b-49a3-abf0-b9f5eea1987b",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        32,
+        133,
+        876,
+        276
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "1",
+        "K2-Bones",
+        "706.920",
+        "8%",
+        "Vien 60",
+        "11.782",
+        "S616.50644-Han dung:31/07/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "K2 - Bones",
+        "so_luong": "60",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.782",
+        "thanh_tien": "706.920"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        31,
+        300,
+        876,
+        437
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "2",
+        "Mamysav",
+        "386.580",
+        "8%",
+        "12.886",
+        "Vien30",
+        "S616:Y0570-Han dung:08/04/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Mamysav",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.886",
+        "thanh_tien": "386.580"
+      }
+    }
+  ]
+}

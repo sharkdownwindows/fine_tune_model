@@ -1,0 +1,235 @@
+{
+  "bill_id": "bill_081",
+  "image_size": {
+    "width": 843,
+    "height": 687
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "5227977f26854431b7e71b149c099d290_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 81,
+  "ocr_run_id": "aa32f4bb-e4d1-456d-aa17-9240cba4e57a",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        97,
+        71,
+        782,
+        166
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "16.403",
+        "459.284",
+        "V",
+        "28",
+        "Iba-Mentin",
+        "SLO:",
+        "250574",
+        "08/27",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Iba-Mentin",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "16.403",
+        "thanh_tien": "459.284"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        97,
+        190,
+        785,
+        289
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "39.109",
+        "547.526",
+        "14",
+        "Tavanic 500Mg",
+        "S&L6:",
+        "4RK9A",
+        "09/27",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Tavanic 500Mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "39.109",
+        "thanh_tien": "547.526"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        95,
+        311,
+        784,
+        411
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000026",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000027",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "4.123",
+        "115.444",
+        "V",
+        "28",
+        "Gastro Bisal",
+        "262.5Mg",
+        "S6LO",
+        "020125",
+        "HD:",
+        "01/28"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Gastro Bisal 262.5Mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.123",
+        "thanh_tien": "115.444"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        95,
+        432,
+        785,
+        530
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000035"
+      ],
+      "ocr_texts": [
+        "5.379",
+        "150.612",
+        "28",
+        "Nexipraz 40Mg",
+        "060625",
+        "06/28",
+        "SOL6:",
+        "HD:"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Nexipraz 40Mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.379",
+        "thanh_tien": "150.612"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        95,
+        556,
+        788,
+        653
+      ],
+      "anchor_block_id": "p0_b000039",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000040",
+        "p0_b000039",
+        "p0_b000045",
+        "p0_b000046",
+        "p0_b000043",
+        "p0_b000044"
+      ],
+      "ocr_texts": [
+        "2.739",
+        "76.692",
+        "28",
+        "Gasatum 40Mg",
+        "SOLO:",
+        "010425",
+        "HD:",
+        "04/28"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Gasatum 40Mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.739",
+        "thanh_tien": "76.692"
+      }
+    }
+  ]
+}

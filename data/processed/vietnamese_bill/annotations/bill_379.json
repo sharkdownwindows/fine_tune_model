@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_379",
+  "sample_index": 379,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 379,
+  "source_image": "img_20251214_05h55m36s070_8cdp7e68a9cebccc8047e9bcaa3801eeb6b63a0_0.jpg",
+  "image_size": {
+    "width": 850,
+    "height": 606
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám TMH",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "126,750"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Phương pháp Proetz",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "113,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Ambroxol Auxilto 30 mg",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "41,400"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Meseca",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "192,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Osvimec 300",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "254,400"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Pharbacol 650mg",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "36,000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Xonalrix forte",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "12,840"
+    }
+  ]
+}

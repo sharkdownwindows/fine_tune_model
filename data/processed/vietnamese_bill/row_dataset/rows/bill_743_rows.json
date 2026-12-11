@@ -1,0 +1,103 @@
+{
+  "bill_id": "bill_743",
+  "image_size": {
+    "width": 837,
+    "height": 409
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251223_12h54m26s716_vywrow612f5e73ab7644968bb20f2cfb108efa0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 743,
+  "ocr_run_id": "61badd8c-0a5a-4146-8cd1-3c5362ceabc3",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        28,
+        112,
+        821,
+        249
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Augmentin250/31.25mg",
+        "1",
+        "Goi10",
+        "114.170",
+        "11.417",
+        "5%",
+        "S66:AS7L-Handung18/12/2026"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Augmentin 250/31.25mg",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "11.417",
+        "thanh_tien": "114.170"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        26,
+        263,
+        824,
+        394
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "2",
+        "Conipa Pure",
+        "Ong 10",
+        "4.950",
+        "5%",
+        "49.500",
+        "S616:020s25-Han dung04/08/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Conipa Pure",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "4.950",
+        "thanh_tien": "49.500"
+      }
+    }
+  ]
+}

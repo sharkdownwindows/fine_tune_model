@@ -1,0 +1,270 @@
+{
+  "bill_id": "bill_570",
+  "image_size": {
+    "width": 601,
+    "height": 565
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_09h05m49s214_7e5g50a30a589f3cdc4861ad95b9dd8dbf746f0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 570,
+  "ocr_run_id": "3ba42530-b352-4166-9316-cef3d331c611",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        98,
+        559,
+        155
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "150.000",
+        "150.000",
+        "1",
+        "1.Kham dich vu",
+        "theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        14,
+        159,
+        559,
+        220
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000010",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "10",
+        "8.022",
+        "80.220",
+        "2. Azintal Forte Tab",
+        "(Vien)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Azintal Forte Tab (Viên)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.022",
+        "thanh_tien": "80.220"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        223,
+        559,
+        313
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "7.437",
+        "133.866",
+        "18",
+        "3.Bufecol 100 Susp",
+        "200mg/10ml",
+        "Ong 10mi)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ông 10ml)",
+        "so_luong": "18",
+        "don_vi_tinh": "Ông",
+        "don_gia": "7.437",
+        "thanh_tien": "133.866"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        14,
+        312,
+        560,
+        377
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000021",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "5",
+        "31",
+        "155",
+        "4.Ciorpheniramin",
+        "4mgVien"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Clorpheniramin 4mg (Viên)",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "31",
+        "thanh_tien": "155"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        14,
+        378,
+        559,
+        409
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000027",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "128.100",
+        "128.100",
+        "1",
+        "5.FlutifurexLo8ml)"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Flutifurex (Lọ 8ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "128.100",
+        "thanh_tien": "128.100"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        14,
+        423,
+        559,
+        482
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000033",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "5.225",
+        "10",
+        "6.SoluBOSTON20",
+        "52.250",
+        "(VIEN)"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "SoluBOSTON 20 (VIÊN)",
+        "so_luong": "10",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "5.225",
+        "thanh_tien": "52.250"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        13,
+        488,
+        559,
+        548
+      ],
+      "anchor_block_id": "p0_b000035",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000035",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "20",
+        "8.988",
+        "179.760",
+        "7.Vigentin 500/62,5",
+        "DT(VIEN)"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Vigentin 500/62,5 DT (VIÊN)",
+        "so_luong": "20",
+        "don_vi_tinh": "VIÊN",
+        "don_gia": "8.988",
+        "thanh_tien": "179.760"
+      }
+    }
+  ]
+}

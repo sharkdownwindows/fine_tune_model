@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_201",
+  "sample_index": 201,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 201,
+  "source_image": "b9840d3202504e28b61d12ab92d8f4a60_0.jpg",
+  "image_size": {
+    "width": 758,
+    "height": 614
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TÁI KHÁM (Miễn phí)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "0",
+      "thanh_tien": "0"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ỐNG XÔNG MŨI HỌNG",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "20.000",
+      "thanh_tien": "20.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Xông họng (1T)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "30.000",
+      "thanh_tien": "30.000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Công thức máu (28 thông số)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "65.000",
+      "thanh_tien": "65.000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "CRP (C-Reactive Protein)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "70.000",
+      "thanh_tien": "70.000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "TIÊM POLTRAXON (CEFTRIAXONE 1G) + DUNG MÔI NATRI CLORID 0.9%",
+      "so_luong": "2",
+      "don_vi_tinh": "",
+      "don_gia": "200.000",
+      "thanh_tien": "400.000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "TRUYỀN LEVOFLOXACIN 750MG/150ML",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    }
+  ]
+}

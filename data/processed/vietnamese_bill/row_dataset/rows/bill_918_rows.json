@@ -1,0 +1,149 @@
+{
+  "bill_id": "bill_918",
+  "image_size": {
+    "width": 1050,
+    "height": 600
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_21h06m13s655_tdim78e8de389d3e924076adf0102e09f83e7b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 918,
+  "ocr_run_id": "947eb36e-f1f6-49ee-a93e-3aba7b9f876b",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        46,
+        64,
+        836,
+        203
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000004",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "5",
+        "10.165",
+        "50.825",
+        "1CiproFLOXACIN",
+        "G6i",
+        "250-US(G6I)",
+        "L:080425",
+        "Han dung:29/04/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CiproFLOXACIN 250-US (GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "Gói",
+        "don_gia": "10.165",
+        "thanh_tien": "50.825"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        31,
+        216,
+        840,
+        366
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000012",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "10",
+        "5.885",
+        "58.850",
+        "2 Biofiora100MG",
+        "G6i",
+        "(G61)",
+        "L69038",
+        "Han düng:20/04/2028"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bioflora 100MG (GÓI)",
+        "so_luong": "10",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.885",
+        "thanh_tien": "58.850"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        31,
+        379,
+        836,
+        573
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000020",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000028",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "4",
+        "3.300",
+        "13.200",
+        "3 Habroxol",
+        "&ng",
+        "15mg/5ml(öng",
+        "10ml)",
+        "L:020625",
+        "Han düng:22/06/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Habroxol 15mg/5ml (Ống 10ml)",
+        "so_luong": "4",
+        "don_vi_tinh": "Ống",
+        "don_gia": "3.300",
+        "thanh_tien": "13.200"
+      }
+    }
+  ]
+}

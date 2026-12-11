@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_014",
+  "sample_index": 14,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 14,
+  "source_image": "133fa199720343d09d47b0ca495bb29b0_0.jpg",
+  "image_size": {
+    "width": 830,
+    "height": 464
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "THYROZOL 10mg",
+      "so_luong": "63",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.465",
+      "thanh_tien": "155.295"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "NEBILET 5mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.132",
+      "thanh_tien": "170.772"
+    }
+  ]
+}

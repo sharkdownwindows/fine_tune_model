@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_316",
+  "sample_index": 316,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 316,
+  "source_image": "img_20251212_09h22m45s378_50m1zyb1f6a566bb8f4e41840a2e458dea4ca30_0.jpg",
+  "image_size": {
+    "width": 554,
+    "height": 279
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Nebicard- 2.5mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.850",
+      "thanh_tien": "115.500"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Lorista 100mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.437",
+      "thanh_tien": "283.110"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Vasitimb tablets 10mg + 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.515",
+      "thanh_tien": "465.450"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Devodil 50 50mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.739",
+      "thanh_tien": "82.170"
+    }
+  ]
+}

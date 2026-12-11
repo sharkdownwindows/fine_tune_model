@@ -1,0 +1,169 @@
+{
+  "bill_id": "bill_935",
+  "image_size": {
+    "width": 605,
+    "height": 585
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_15h38m54s594_i2yjdcc56b413cac534b85adf7c1751c8d37e40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 935,
+  "ocr_run_id": "64a2d34a-045b-40a3-8774-4dd9bae7d704",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        41,
+        14,
+        558,
+        118
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.TIMI ROITIN",
+        "Lsx25010",
+        "Handing19/09/2028",
+        "107.860",
+        "3.850",
+        "28 Vienx"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "TIMI ROITIN",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.850",
+        "thanh_tien": "107.800"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        41,
+        152,
+        558,
+        259
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.NUTROHADI F 10ml",
+        "Losx100825",
+        "Han dung07/08/2028",
+        "449.400",
+        "8.025",
+        "56 Ong x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "NUTROHADI F 10ml",
+        "so_luong": "56",
+        "don_vi_tinh": "Ống",
+        "don_gia": "8.025",
+        "thanh_tien": "449.400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        41,
+        288,
+        557,
+        399
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "30mg",
+        "3.ROTUNDIN ODT",
+        "Losx.2511009",
+        "Han dung13/11/2028",
+        "45.276",
+        "28 Vien x",
+        "1.617"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "ROTUNDIN ODT 30mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.617",
+        "thanh_tien": "45.276"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        44,
+        435,
+        560,
+        538
+      ],
+      "anchor_block_id": "p0_b000019",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020",
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "4.PM NEXTGCAL",
+        "Losx1138647",
+        "Handung30/05/2028",
+        "157.304",
+        "5.618",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "PM NEXTG CAL",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.618",
+        "thanh_tien": "157.304"
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "bill_id": "bill_352",
+  "image_size": {
+    "width": 643,
+    "height": 652
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_08h27m04s384_wz3yczd9ab2372f14149feb33b060096bc05630_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 352,
+  "ocr_run_id": "20a18b05-28b7-4b0b-98f8-24aca1a97253",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        29,
+        75,
+        586,
+        169
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 0.8667,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "VINOCYCLIN 1OOMG",
+        "1",
+        "S61o010825-Handung19/08/2028",
+        "21",
+        "15.836",
+        "V&n",
+        "332.556"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "VINOCYCLIN 100MG",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.836",
+        "thanh_tien": "332.556"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        32,
+        187,
+        587,
+        279
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Heparos",
+        "2",
+        "S616:25007-Handung:10/08/2028",
+        "42",
+        "Vien",
+        "5.992",
+        "251.664"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Heparos",
+        "so_luong": "42",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.992",
+        "thanh_tien": "251.664"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        28,
+        292,
+        590,
+        393
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026"
+      ],
+      "ocr_texts": [
+        "BilaZIN20mg",
+        "3",
+        "s616121025-Handng0910/2028",
+        "9.416",
+        "21vien",
+        "197.736"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BilaZIN 20mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.416",
+        "thanh_tien": "197.736"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        32,
+        401,
+        591,
+        499
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.96,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000029",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "Skarfix TX cream15g-Fixdeuma",
+        "1",
+        "S616:ST-96-Handung:31/07/2027",
+        "273.142",
+        "273.142"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Skarfix TX cream 15g - Fixderma",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "273.142",
+        "thanh_tien": "273.142"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        28,
+        507,
+        590,
+        639
+      ],
+      "anchor_block_id": "p0_b000032",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000032",
+        "p0_b000033",
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000039",
+        "p0_b000038",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "AquaSun Serum SPF50/PA70ml-",
+        "5",
+        "Tenamyd",
+        "S616AAA-Handung10/01/2030",
+        "536.093",
+        "536.093",
+        "1",
+        "Hop"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Aqua Sun Serum SPF50/PA 70ml - Tenamyd",
+        "so_luong": "1",
+        "don_vi_tinh": "Hộp",
+        "don_gia": "536.093",
+        "thanh_tien": "536.093"
+      }
+    }
+  ]
+}

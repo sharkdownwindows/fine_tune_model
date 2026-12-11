@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_514",
+  "sample_index": 514,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 514,
+  "source_image": "img_20251216_22h31m19s619_u2ke273c97bc87acdb45bdb95544c50f3b6fd30_0.jpg",
+  "image_size": {
+    "width": 648,
+    "height": 693
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám TMH",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "45,000",
+      "thanh_tien": "45,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Abbsin 600mg",
+      "so_luong": "7",
+      "don_vi_tinh": "",
+      "don_gia": "10,000",
+      "thanh_tien": "70,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Chymorich 8400 UI",
+      "so_luong": "28",
+      "don_vi_tinh": "",
+      "don_gia": "4,950",
+      "thanh_tien": "138,600"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Lepro tablet 60mg",
+      "so_luong": "21",
+      "don_vi_tinh": "",
+      "don_gia": "6,600",
+      "thanh_tien": "138,600"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Ardineclav 875mg+125mg",
+      "so_luong": "14",
+      "don_vi_tinh": "",
+      "don_gia": "17,200",
+      "thanh_tien": "240,800"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Fexfed 180mg",
+      "so_luong": "7",
+      "don_vi_tinh": "",
+      "don_gia": "7,000",
+      "thanh_tien": "49,000"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Benita 64mcg/liều xịt, 120 liều",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "90,000",
+      "thanh_tien": "90,000"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_065",
+  "sample_index": 65,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 65,
+  "source_image": "358c2d194904479e8f9327e75cc1d76c0_0.jpg",
+  "image_size": {
+    "width": 879,
+    "height": 546
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "SoluBOSTON 20 (VIÊN)",
+      "so_luong": "1",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.225",
+      "thanh_tien": "5.225"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Cebest 50MG (GÓI)",
+      "so_luong": "10",
+      "don_vi_tinh": "Gói",
+      "don_gia": "6.420",
+      "thanh_tien": "64.200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Eucol 1,25mg/5ml (Ống 5ml)",
+      "so_luong": "6",
+      "don_vi_tinh": "Ống",
+      "don_gia": "5.280",
+      "thanh_tien": "31.680"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Brosuvon 8mg (8mg/5ml - Chai 50ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "52.430",
+      "thanh_tien": "52.430"
+    }
+  ]
+}

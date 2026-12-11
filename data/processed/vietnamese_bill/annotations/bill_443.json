@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_443",
+  "sample_index": 443,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 443,
+  "source_image": "img_20251215_14h49m27s816_sn0jv109e434e80a444dd984a62d82fc7af7060_0.jpg",
+  "image_size": {
+    "width": 614,
+    "height": 789
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Augmentin 1g",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.848",
+      "thanh_tien": "249.872"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Medrol 4mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "11.300"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nexium 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24.028",
+      "thanh_tien": "336.392"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Acemuc 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.636",
+      "thanh_tien": "36.904"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Eugica Fort",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.061",
+      "thanh_tien": "14.854"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Medoral 250ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "96.300",
+      "thanh_tien": "96.300"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Meseca",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "102.720",
+      "thanh_tien": "102.720"
+    }
+  ]
+}

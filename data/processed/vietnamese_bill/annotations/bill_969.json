@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_969",
+  "sample_index": 969,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 969,
+  "source_image": "img_20251229_08h15m28s923_6nnp575849149d3e7d47508460559c3d374d420_0.jpg",
+  "image_size": {
+    "width": 640,
+    "height": 515
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "NEWBUTIN SR 300mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "389.480"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "MEBEVER MR CAPSULES 200mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.795",
+      "thanh_tien": "212.520"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "NORMAGUT 250mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "389.480"
+    }
+  ]
+}

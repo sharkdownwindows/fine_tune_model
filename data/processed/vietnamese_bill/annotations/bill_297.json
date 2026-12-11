@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_297",
+  "sample_index": 297,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 297,
+  "source_image": "img_20251211_14h48m31s500_p7kshx529349983d5f4986a37bb9ff4f17ca310_0.jpg",
+  "image_size": {
+    "width": 628,
+    "height": 706
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Augmentin 1g",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17.848",
+      "thanh_tien": "249.872"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Metronidazol 250 mg (Domesco)",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "598",
+      "thanh_tien": "16.744"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Medrol 16mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "28.273"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Hapacol 650mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "821",
+      "thanh_tien": "11.494"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Omesel 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.310",
+      "thanh_tien": "32.340"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Mepoly 10ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "42.586",
+      "thanh_tien": "42.586"
+    }
+  ]
+}

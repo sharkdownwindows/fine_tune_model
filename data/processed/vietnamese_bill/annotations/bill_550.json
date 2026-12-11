@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_550",
+  "sample_index": 550,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 550,
+  "source_image": "img_20251217_20h44m25s688_ihw108684d0668555947f7aea34b148a9b4fcc0_0.jpg",
+  "image_size": {
+    "width": 678,
+    "height": 189
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Khám bệnh/ Tư vấn Sản,Phụ Khoa",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "200,000"
+    }
+  ]
+}

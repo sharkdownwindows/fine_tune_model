@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_312",
+  "sample_index": 312,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 312,
+  "source_image": "img_20251212_07h32m17s168_xt864y24cb20b7b2324fb592de7281a20eeac50_0.jpg",
+  "image_size": {
+    "width": 673,
+    "height": 507
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "500.000",
+      "thanh_tien": "500.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Amoxicillin/ Acid Clavulanic 250 Mg/ 31,25 Mg (Gói)",
+      "so_luong": "15",
+      "don_vi_tinh": "Gói",
+      "don_gia": "11.091",
+      "thanh_tien": "166.365"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Bufecol 100 Susp (200mg/10ml - Ống 10ml)",
+      "so_luong": "5",
+      "don_vi_tinh": "Ống",
+      "don_gia": "7.437",
+      "thanh_tien": "37.185"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "FuciCORT (Tuýp 15g)",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "105.224",
+      "thanh_tien": "105.224"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Rectiofar (Ống 3ml)",
+      "so_luong": "3",
+      "don_vi_tinh": "Ống",
+      "don_gia": "2.374",
+      "thanh_tien": "7.122"
+    }
+  ]
+}

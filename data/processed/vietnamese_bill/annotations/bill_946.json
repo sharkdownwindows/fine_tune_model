@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_946",
+  "sample_index": 946,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 946,
+  "source_image": "img_20251227_22h12m41s586_vbh8h5e92bd205f4ca488da9d7eb1ed960265f0_0.jpg",
+  "image_size": {
+    "width": 523,
+    "height": 181
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "RSV Antigen test nhanh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "330.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Hút rửa mũi",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "150.000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Nội soi tai mũi họng [TT23]",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "250.000"
+    }
+  ]
+}

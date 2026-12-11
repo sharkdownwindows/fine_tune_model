@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_857",
+  "sample_index": 857,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 857,
+  "source_image": "img_20251225_17h07m07s180_ebaz0n3c18bc464666423db2aa49281700bfb60_0.jpg",
+  "image_size": {
+    "width": 873,
+    "height": 222
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Augmentin 1g 875mg + 125mg",
+      "so_luong": "10",
+      "don_vi_tinh": "Viên",
+      "don_gia": "17,800",
+      "thanh_tien": "178,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Yasmin (vỉ 21 viên) 3mg; 0,03mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,070",
+      "thanh_tien": "190,470"
+    }
+  ]
+}

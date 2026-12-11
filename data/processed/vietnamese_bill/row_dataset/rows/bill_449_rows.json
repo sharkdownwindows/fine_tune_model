@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_449",
+  "image_size": {
+    "width": 742,
+    "height": 326
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_16h38m44s432_pdi8tk00cd17cec71740c587ba19d328936b800_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 449,
+  "ocr_run_id": "b9f999c3-5243-4c08-a8df-05e5288fe29d",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        38,
+        61,
+        545,
+        168
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "9Vien1.971",
+        "1HapACOL325",
+        "mg",
+        "HD07/10/2027S616:Q51024"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "HapACOL 325 mg",
+        "so_luong": "9",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "1.971"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        36,
+        171,
+        587,
+        314
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "1Tuyp 139.172",
+        "2Kin BABY",
+        "TEETHINGGEL",
+        "30g",
+        "S616:24C05",
+        "HD:31/12/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Kin BABY TEETHING GEL 30 g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "",
+        "thanh_tien": "139.172"
+      }
+    }
+  ]
+}

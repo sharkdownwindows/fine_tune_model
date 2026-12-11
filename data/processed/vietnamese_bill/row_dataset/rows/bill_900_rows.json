@@ -1,0 +1,212 @@
+{
+  "bill_id": "bill_900",
+  "image_size": {
+    "width": 555,
+    "height": 596
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_15h34m51s986_of22m00a239711d53b4c7886dcc13b4741278c0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 900,
+  "ocr_run_id": "9937806a-fa5b-446f-9bd2-05a72d2d5675",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        22,
+        9,
+        489,
+        94
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.NEXIUM MUPS",
+        "40mg",
+        "Han dung26/03/2027",
+        "LsXZRSS",
+        "56Vienx",
+        "1.345.568",
+        "24.028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "NEXIUM MUPS 40mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "24.028",
+        "thanh_tien": "1.345.568"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        118,
+        489,
+        205
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "2.IBUTOP",
+        "50mg",
+        "Handung12/11/2028",
+        "Losx250969",
+        "56Vienx",
+        "3.960",
+        "221.760"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "IBUTOP 50mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.960",
+        "thanh_tien": "221.760"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        17,
+        233,
+        489,
+        317
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "3.TETRACYCLIN",
+        "500mg DMC",
+        "Handung20/06/2028",
+        "Losx00125",
+        "56 Vien x",
+        "966",
+        "54.096"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "TETRACYCLIN 500mg DMC",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "966",
+        "thanh_tien": "54.096"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        17,
+        346,
+        492,
+        435
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000024"
+      ],
+      "ocr_texts": [
+        "4.TINIDAZOL500mg DHG",
+        "Han dung12/06/2028",
+        "LosX040625B",
+        "1.155",
+        "32.340",
+        "28Vien x"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "TINIDAZOL 500mg DHG",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.155",
+        "thanh_tien": "32.340"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        17,
+        463,
+        492,
+        554
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "5.DOMELA",
+        "300mg",
+        "Handung12/08/2028",
+        "Losx535811",
+        "56 Vienx",
+        "3.673",
+        "205.688"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "DOMELA 300mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.673",
+        "thanh_tien": "205.688"
+      }
+    }
+  ]
+}

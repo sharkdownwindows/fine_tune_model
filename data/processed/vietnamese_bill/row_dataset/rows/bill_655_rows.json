@@ -1,0 +1,93 @@
+{
+  "bill_id": "bill_655",
+  "image_size": {
+    "width": 719,
+    "height": 383
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251220_20h51m45s749_zoehc77a565acb0fce4b41ac2e3f610e0d61570_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 655,
+  "ocr_run_id": "d9ecfb22-9fea-43b7-9639-42202422376b",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        17,
+        16,
+        633,
+        147
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "1.MYONAL50mg",
+        "Handung03/06/2027",
+        "Ls.48K.04P",
+        "105.224",
+        "28 Vien x",
+        "3.758"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MYONAL 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "viên",
+        "don_gia": "3.758",
+        "thanh_tien": "105.224"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        190,
+        633,
+        318
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.MAGNESI-B6470/5mgKH",
+        "Lsx4731025",
+        "Handung10/11/2028",
+        "4.340",
+        "28 Vien x",
+        "155"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MAGNESI-B6 470/5mg KH",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "155",
+        "thanh_tien": "4.340"
+      }
+    }
+  ]
+}

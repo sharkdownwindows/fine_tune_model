@@ -1,0 +1,181 @@
+{
+  "bill_id": "bill_064",
+  "image_size": {
+    "width": 1014,
+    "height": 670
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "345de9034b534615b13d9418b74416ec0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 64,
+  "ocr_run_id": "4ccdbb8e-a5cd-4cf0-b427-654caba7a746",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        44,
+        55,
+        829,
+        201
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9286,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "92.220",
+        "9.222",
+        "10",
+        "1 Vigentin500/12s",
+        "vien",
+        "DT(VIEN)",
+        "250566",
+        "Handung:02/08/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Vigentin 500/125 DT (VIÊN)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.222",
+        "thanh_tien": "92.220"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        204,
+        829,
+        339
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "47.850",
+        "3.190",
+        "15",
+        "2 Baci-SubtiGoi",
+        "Gigi",
+        "L05-25",
+        "Han dung21/07/2027"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Baci-Subti (Gói)",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "3.190",
+        "thanh_tien": "47.850"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        31,
+        336,
+        850,
+        496
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.8125,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "155.100",
+        "5.170",
+        "3 Kotelo200mg/5mi 30",
+        "Ong",
+        "(Ong 5ml)",
+        "L601035",
+        "Handung01/03/2027"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Kotelo 200mg/5ml (Ống 5ml)",
+        "so_luong": "30",
+        "don_vi_tinh": "Ống",
+        "don_gia": "5.170",
+        "thanh_tien": "155.100"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        30,
+        493,
+        849,
+        652
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "13.268132.680",
+        "10",
+        "4 Boncinco(ONG",
+        "6ng THUO",
+        "7,5ML)",
+        "to010525",
+        "Handüng:27/05/2027"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Boncinco (ỐNG 7,5ML)",
+        "so_luong": "10",
+        "don_vi_tinh": "Ống",
+        "don_gia": "13.268",
+        "thanh_tien": "132.680"
+      }
+    }
+  ]
+}

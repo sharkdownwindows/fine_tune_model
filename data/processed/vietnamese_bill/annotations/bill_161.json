@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_161",
+  "sample_index": 161,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 161,
+  "source_image": "97_4__0.jpg",
+  "image_size": {
+    "width": 630,
+    "height": 757
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PRICEFIL 500MG",
+      "so_luong": "14",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "36.915",
+      "thanh_tien": "516.810"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "HEPAROS",
+      "so_luong": "84",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "5.778",
+      "thanh_tien": "485.352"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ZYX FILM-COATED TABLETS 5MG",
+      "so_luong": "56",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "6.634",
+      "thanh_tien": "371.504"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "SILVERZINC 50MG",
+      "so_luong": "28",
+      "don_vi_tinh": "VIÊN",
+      "don_gia": "1.980",
+      "thanh_tien": "55.440"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "REDWIN TEA TREE SHAMPOO 250ML",
+      "so_luong": "1",
+      "don_vi_tinh": "CHAI",
+      "don_gia": "283.799",
+      "thanh_tien": "283.799"
+    }
+  ]
+}

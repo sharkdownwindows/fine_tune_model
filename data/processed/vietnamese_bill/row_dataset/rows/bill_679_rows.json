@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_679",
+  "image_size": {
+    "width": 749,
+    "height": 415
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251221_17h22m42s391_e9jitb48a3ecd195654e2f98506133b9d81f990_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 679,
+  "ocr_run_id": "ffc23f1e-b5b7-44a1-8182-39457f56d181",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        51,
+        120,
+        715,
+        192
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000005",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "500.000",
+        "1",
+        "500.000",
+        ".[Cl.C]Kham dich",
+        "yu theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "500.000",
+        "thanh_tien": "500.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        49,
+        197,
+        714,
+        235
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.7778,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.Skharbent",
+        "5.000",
+        "5.000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Sổ khám bệnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "5.000",
+        "thanh_tien": "5.000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        50,
+        253,
+        714,
+        389
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "86.400",
+        "3.ong phan tich",
+        "1",
+        "86.400",
+        "baomiaunaoaivi",
+        "bang may dem",
+        "lase"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "86.400",
+        "thanh_tien": "86.400"
+      }
+    }
+  ]
+}

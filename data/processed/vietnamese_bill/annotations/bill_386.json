@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_386",
+  "sample_index": 386,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 386,
+  "source_image": "img_20251214_10h24m07s748_gga9m728abe8b0a93d48538523f4278b2824ec0_0.jpg",
+  "image_size": {
+    "width": 586,
+    "height": 653
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Doxycyclin 100mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "587",
+      "thanh_tien": "16.436"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Medrol 4mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.130",
+      "thanh_tien": "15.820"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Stadnex 20 CAP 20mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.049",
+      "thanh_tien": "42.686"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Zealargy 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.087",
+      "thanh_tien": "170.436"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Asosalic - tuýp 30g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuýp",
+      "don_gia": "101.329",
+      "thanh_tien": "101.329"
+    }
+  ]
+}

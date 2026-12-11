@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_758",
+  "sample_index": 758,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 758,
+  "source_image": "img_20251223_20h08m23s059_bk8cof85e1d6655c864ad7b981fab1cafc36450_0.jpg",
+  "image_size": {
+    "width": 792,
+    "height": 252
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Incepavit 400 Capsule 400mg",
+      "so_luong": "30,0",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.885,72",
+      "thanh_tien": "56.571,60"
+    }
+  ]
+}

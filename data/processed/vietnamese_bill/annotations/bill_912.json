@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_912",
+  "sample_index": 912,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 912,
+  "source_image": "img_20251226_18h50m31s248_r3wcg1289afdcfc06d4109ab079b12c37e8e360_0.jpg",
+  "image_size": {
+    "width": 549,
+    "height": 647
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ERXIB 90mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.400",
+      "thanh_tien": "61.600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "STADNEX 20 CAP",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.915",
+      "thanh_tien": "40.810"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BAMIFEN 10mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.860",
+      "thanh_tien": "80.080"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "MIRENZINE 5mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.265",
+      "thanh_tien": "17.710"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "BILOBAN 80mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.741",
+      "thanh_tien": "188.748"
+    }
+  ]
+}

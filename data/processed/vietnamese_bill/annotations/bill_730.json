@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_730",
+  "sample_index": 730,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 730,
+  "source_image": "img_20251223_08h05m07s588_6i7ayz846dfeb263564ca2b404be3b8eca188b0_0.jpg",
+  "image_size": {
+    "width": 673,
+    "height": 596
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESPACOX 200mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.523",
+      "thanh_tien": "133.322"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ESTOR 40mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.526",
+      "thanh_tien": "119.364"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "FEBUMAC 80mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.190",
+      "thanh_tien": "254.660"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ESSEROSE 450mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.634",
+      "thanh_tien": "371.504"
+    }
+  ]
+}

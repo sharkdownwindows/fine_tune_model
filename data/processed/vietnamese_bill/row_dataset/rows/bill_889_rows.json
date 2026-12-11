@@ -1,0 +1,95 @@
+{
+  "bill_id": "bill_889",
+  "image_size": {
+    "width": 577,
+    "height": 250
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251226_11h08m40s314_ja55t1a9b703f52d5347978f5b35ebb568d2c40_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 889,
+  "ocr_run_id": "cc3b3e20-62e0-40f6-9959-a38741bfa207",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        59,
+        11,
+        523,
+        93
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "ORTIZOLE",
+        "500mg",
+        "LosX0050825",
+        "Handung07/09/2028",
+        "5Vien x",
+        "89.080",
+        "17.816"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "ORTIZOLE 500mg",
+        "so_luong": "5",
+        "don_vi_tinh": "Viên",
+        "don_gia": "17.816",
+        "thanh_tien": "89.080"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        37,
+        124,
+        522,
+        208
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2.NEO PENOTRAN",
+        "LsX.250004",
+        "Handung02/01/2028",
+        "7Vienx",
+        "71.043",
+        "10.149"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "NEO PENOTRAN",
+        "so_luong": "7",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.149",
+        "thanh_tien": "71.043"
+      }
+    }
+  ]
+}

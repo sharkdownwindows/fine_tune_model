@@ -1,0 +1,142 @@
+{
+  "bill_id": "bill_190",
+  "image_size": {
+    "width": 1117,
+    "height": 719
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "add8ac7235f842c9a8af1d865a337b660_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 190,
+  "ocr_run_id": "38ca516c-7f82-4ae2-9aba-1f386f5b3651",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        187,
+        149,
+        928,
+        254
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 0.9375,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000002",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1Do hoat dAST(GOT[Mau]",
+        "22,400x1=22,400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Đo hoạt độ AST (GOT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "22,400",
+        "thanh_tien": "22,400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        177,
+        269,
+        929,
+        384
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9412,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "2Do hoat d6 ALT (GPT) [Mau]",
+        "22,400x1=22,400"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Đo hoạt độ ALT (GPT) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "22,400",
+        "thanh_tien": "22,400"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        188,
+        408,
+        942,
+        590
+      ],
+      "anchor_block_id": "p0_b000007",
+      "name_prefix_similarity": 0.9545,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "3",
+        "Do hoatdo GCTGama Glutamy",
+        "TransferaseMau",
+        "200Ax20.000"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamy Transferase) [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "20,000",
+        "thanh_tien": "20,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        180,
+        593,
+        933,
+        705
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "4Dinh lucng Glucose[Mau]",
+        "22400x1=22,400"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Định lượng Glucose [Máu]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "22,400",
+        "thanh_tien": "22,400"
+      }
+    }
+  ]
+}

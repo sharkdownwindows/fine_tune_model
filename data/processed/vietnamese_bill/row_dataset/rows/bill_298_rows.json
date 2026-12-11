@@ -1,0 +1,292 @@
+{
+  "bill_id": "bill_298",
+  "image_size": {
+    "width": 593,
+    "height": 1036
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251211_15h17m44s529_tbcc2w9337534461704729a863b4ce6bed273a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 298,
+  "ocr_run_id": "fb483fd0-a8ce-4dd9-a1b2-90878a067358",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        34,
+        7,
+        561,
+        120
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1GRAXOSTAT 40mg",
+        "Hanung0708202",
+        "1.XA124043A",
+        "28Vien",
+        "10.058",
+        "281.624"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "GRAXOSTAT 40mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.058",
+        "thanh_tien": "281.624"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        32,
+        154,
+        561,
+        259
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "2 COLCHICIN",
+        "1mg KH",
+        "Handung20102028",
+        "LsX035102",
+        "14ien",
+        "5.152",
+        "368"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "COLCHICIN 1mg KH",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "368",
+        "thanh_tien": "5.152"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        32,
+        295,
+        558,
+        402
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "3 VENOKERN",
+        "500m",
+        "1andung.30112029",
+        "L6sxX129",
+        "56ien",
+        "3.300",
+        "184.800"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "VENOKERN 500mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.300",
+        "thanh_tien": "184.800"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        26,
+        437,
+        558,
+        549
+      ],
+      "anchor_block_id": "p0_b000020",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "4 CELEBREX Cap",
+        "200mg",
+        "LsXMK44o",
+        "Hadg18092027",
+        "178.458",
+        "1Vien x",
+        "12.747"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CELEBREX Cap 200mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "12.747",
+        "thanh_tien": "178.458"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        21,
+        586,
+        556,
+        691
+      ],
+      "anchor_block_id": "p0_b000027",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000029",
+        "p0_b000033",
+        "p0_b000032",
+        "p0_b000031"
+      ],
+      "ocr_texts": [
+        "5.EMANERA",
+        "20mg",
+        "Lo5xSP247",
+        "Han dung30002027",
+        "80.738",
+        "5.767",
+        "14Vien x"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "EMANERA 20mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.767",
+        "thanh_tien": "80.738"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        23,
+        729,
+        555,
+        842
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000037",
+        "p0_b000036",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000038"
+      ],
+      "ocr_texts": [
+        "6 DEPO-MEDROL",
+        "40mg/ml",
+        "LosxLK3189",
+        "Handung2405202",
+        "37.96",
+        "37.096",
+        "1x"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "DEPO-MEDROL 40mg/ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Lọ",
+        "don_gia": "37.096",
+        "thanh_tien": "37.096"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        29,
+        880,
+        555,
+        990
+      ],
+      "anchor_block_id": "p0_b000042",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000042",
+        "p0_b000041",
+        "p0_b000044",
+        "p0_b000043",
+        "p0_b000048",
+        "p0_b000047",
+        "p0_b000046",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "SYNOLIS VA40",
+        "7",
+        "25102001",
+        "Han dung30122026",
+        "2.856.000",
+        "E",
+        "2.83",
+        "1Ong x"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "SYNOLIS VA 40/80",
+        "so_luong": "1",
+        "don_vi_tinh": "Ống",
+        "don_gia": "2.856.000",
+        "thanh_tien": "2.856.000"
+      }
+    }
+  ]
+}

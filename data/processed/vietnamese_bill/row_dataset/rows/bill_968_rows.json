@@ -1,0 +1,132 @@
+{
+  "bill_id": "bill_968",
+  "image_size": {
+    "width": 711,
+    "height": 490
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251229_08h11m58s590_hlkofidb345fd05a4e442db890c380005a09f20_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 968,
+  "ocr_run_id": "9efeb2c8-0b09-430a-bb1b-7e3499f4959b",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        11,
+        624,
+        128
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002",
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "1.GALVUS MET 50/500mg",
+        "Han dung10/12.202o",
+        "LsXPT4680",
+        "9.923",
+        "56 Vien x",
+        "555.688"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "GALVUS MET 50/500mg",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.923",
+        "thanh_tien": "555.688"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        19,
+        165,
+        626,
+        281
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.LOSTAD T5050mg",
+        "L6sx1271025",
+        "Handung13/10/2028",
+        "1.453",
+        "40.684",
+        "28 Vien x"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "LOSTAD T50 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1.453",
+        "thanh_tien": "40.684"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        19,
+        318,
+        705,
+        489
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "3.GON SAATZETI10/10mg",
+        "L8sx.251897",
+        "Han dung22/09/2028",
+        "4.972",
+        "139.216",
+        "28 Vien x",
+        "JOOOC"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "GON SA ATZETI 10/10mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.972",
+        "thanh_tien": "139.216"
+      }
+    }
+  ]
+}

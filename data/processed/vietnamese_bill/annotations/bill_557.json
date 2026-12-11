@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_557",
+  "sample_index": 557,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 557,
+  "source_image": "img_20251217_22h36m33s623_i8m92qa76066231dd944098109e128738a53f50_0.jpg",
+  "image_size": {
+    "width": 598,
+    "height": 670
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEDROL 16MG",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.039",
+      "thanh_tien": "28.273"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "TRIMOXTAL 875/125",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "10.058",
+      "thanh_tien": "140.812"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "BilaZIN 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9.416",
+      "thanh_tien": "282.480"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Emzinc tablets 20mg",
+      "so_luong": "30",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.410",
+      "thanh_tien": "102.300"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Fucicort - tuýp 15g",
+      "so_luong": "1",
+      "don_vi_tinh": "Tuyp",
+      "don_gia": "105.224",
+      "thanh_tien": "105.224"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Cicaplast BAUME B5+ 40ml - La roche",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "312.537",
+      "thanh_tien": "312.537"
+    }
+  ]
+}

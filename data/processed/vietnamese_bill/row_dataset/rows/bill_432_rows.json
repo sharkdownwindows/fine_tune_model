@@ -1,0 +1,55 @@
+{
+  "bill_id": "bill_432",
+  "image_size": {
+    "width": 593,
+    "height": 143
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_11h40m45s782_pz5tsr43d1d40ffc514f8c8bf83f24b09d708e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 432,
+  "ocr_run_id": "d127c9f7-bc13-448b-bc18-245fe4c613fd",
+  "gt_items": 1,
+  "generated_rows": 1,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        9,
+        40,
+        582,
+        124
+      ],
+      "anchor_block_id": "p0_b000002",
+      "name_prefix_similarity": 0.9333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "73.300",
+        "Chandaan hinhanh",
+        "73.300",
+        "Cong tien hang hoa dich vu"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Chẩn đoán hình ảnh",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "73.300"
+      }
+    }
+  ]
+}

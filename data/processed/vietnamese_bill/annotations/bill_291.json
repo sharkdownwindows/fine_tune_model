@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_291",
+  "sample_index": 291,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 291,
+  "source_image": "img_20251211_12h20m56s016_obun894cb88ff6e8f7442da732bcfc265ff7ba0_0.jpg",
+  "image_size": {
+    "width": 775,
+    "height": 184
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PHÍ KHÁM BỆNH",
+      "so_luong": "1",
+      "don_vi_tinh": "VNĐ",
+      "don_gia": "100,000",
+      "thanh_tien": "100,000"
+    }
+  ]
+}

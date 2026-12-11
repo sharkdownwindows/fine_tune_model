@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_261",
+  "sample_index": 261,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 261,
+  "source_image": "f3a0d7910020412691e71b27856480700_0.jpg",
+  "image_size": {
+    "width": 812,
+    "height": 546
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fysoline ISOTONIC (ỐNG 5ML)",
+      "so_luong": "5",
+      "don_vi_tinh": "Ống",
+      "don_gia": "4.332",
+      "thanh_tien": "21.660"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Gadacal (Ống 10ml)",
+      "so_luong": "14",
+      "don_vi_tinh": "Ống",
+      "don_gia": "10.700",
+      "thanh_tien": "149.800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "AziPOWDER (200MG/5ML - CHAI 15ML)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "72.760",
+      "thanh_tien": "72.760"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "65.163",
+      "thanh_tien": "65.163"
+    }
+  ]
+}

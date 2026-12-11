@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_251",
+  "sample_index": 251,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 251,
+  "source_image": "e6fe5f3832e74de8881fc2995f05f1ba0_0.jpg",
+  "image_size": {
+    "width": 692,
+    "height": 613
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Concor cor 2,5mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "3,460",
+      "thanh_tien": "103,800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "PM Remem 120mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "8,500",
+      "thanh_tien": "255,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Haisamin 200mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "4,200",
+      "thanh_tien": "252,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Grandaxin 50mg",
+      "so_luong": "60",
+      "don_vi_tinh": "",
+      "don_gia": "8,600",
+      "thanh_tien": "516,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Deplat 75mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "11,800",
+      "thanh_tien": "354,000"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Diamicron MR 60mg",
+      "so_luong": "30",
+      "don_vi_tinh": "",
+      "don_gia": "5,500",
+      "thanh_tien": "165,000"
+    }
+  ]
+}

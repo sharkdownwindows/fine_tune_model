@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_132",
+  "sample_index": 132,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 132,
+  "source_image": "79202e33acfc46b083e6a3a2fa23171d0_0.jpg",
+  "image_size": {
+    "width": 542,
+    "height": 614
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "IBAMENTIN 1000/62.5mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "15.943",
+      "thanh_tien": "446.404"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "EMANERA 20mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.767",
+      "thanh_tien": "161.476"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MIMELIN 100F.I.P",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7.383",
+      "thanh_tien": "206.724"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "ZEALARGY 10mg",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.885",
+      "thanh_tien": "82.390"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "FOSMITIC 300mg",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "94.160",
+      "thanh_tien": "94.160"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "NOZEYTIN F 60 liều",
+      "so_luong": "2",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "126.000",
+      "thanh_tien": "252.000"
+    }
+  ]
+}

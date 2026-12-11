@@ -1,0 +1,91 @@
+{
+  "bill_id": "bill_014",
+  "image_size": {
+    "width": 830,
+    "height": 464
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "133fa199720343d09d47b0ca495bb29b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 14,
+  "ocr_run_id": "b77029bc-a47b-4bd6-9b4b-88c31709bc50",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        24,
+        42,
+        802,
+        167
+      ],
+      "anchor_block_id": "p0_b000001",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000001",
+        "p0_b000000",
+        "p0_b000003",
+        "p0_b000002",
+        "p0_b000005",
+        "p0_b000004"
+      ],
+      "ocr_texts": [
+        "THYROZOL 10mg",
+        "1.",
+        "L sXG02JVB",
+        "Handüng:19/09/2026",
+        "155.295d",
+        "63 Vien X 2.465d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "THYROZOL 10mg",
+        "so_luong": "63",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.465",
+        "thanh_tien": "155.295"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        24,
+        236,
+        804,
+        358
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.NEBILET 5mg",
+        "Lsx51002A",
+        "Han düng28/01/2028",
+        "170.772d",
+        "21ViénX8.132d"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "NEBILET 5mg",
+        "so_luong": "21",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.132",
+        "thanh_tien": "170.772"
+      }
+    }
+  ]
+}

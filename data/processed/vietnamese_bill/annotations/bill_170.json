@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_170",
+  "sample_index": 170,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 170,
+  "source_image": "9d541a58db154de88010864061fdcc760_0.jpg",
+  "image_size": {
+    "width": 566,
+    "height": 623
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TINIDAZOL 500mg DHG",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.155",
+      "thanh_tien": "48.510"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ULCERSEP 262.5mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.729",
+      "thanh_tien": "208.824"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "TETRACYCLINE 500mg MKP",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "891",
+      "thanh_tien": "49.896"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "NEXIUM MUPS 40mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24.028",
+      "thanh_tien": "672.784"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "NORMAGUT 250mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.955",
+      "thanh_tien": "194.740"
+    }
+  ]
+}

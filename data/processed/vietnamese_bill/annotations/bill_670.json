@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_670",
+  "sample_index": 670,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 670,
+  "source_image": "img_20251221_12h30m34s243_3x6ozk8a14a25f4f5e4143be9cc17d9d48a8b20_0.jpg",
+  "image_size": {
+    "width": 666,
+    "height": 499
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "RESTASIS 0.05% 0.4ml",
+      "so_luong": "30",
+      "don_vi_tinh": "Ông",
+      "don_gia": "19.159",
+      "thanh_tien": "574.770"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "SANLEIN EYE DROP 0.3% 5ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "132.300",
+      "thanh_tien": "132.300"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ATTOM",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.675",
+      "thanh_tien": "261.800"
+    }
+  ]
+}

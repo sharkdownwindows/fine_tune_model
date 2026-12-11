@@ -1,0 +1,61 @@
+{
+  "bill_id": "bill_712",
+  "sample_index": 712,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 712,
+  "source_image": "img_20251222_15h16m27s215_p2yydc6d5eecd795f54734a77f00946186ba990_0.jpg",
+  "image_size": {
+    "width": 557,
+    "height": 850
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ANGIOBLOCK 160mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.247",
+      "thanh_tien": "262.374"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AMLODIPINE Stella 5mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "401",
+      "thanh_tien": "16.842"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "SPINOLAC FORT 50/40mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2.426",
+      "thanh_tien": "50.946"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "BETALOC ZOK 25mg",
+      "so_luong": "21",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.828",
+      "thanh_tien": "101.388"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "ASPIRIN Stella 81mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "403",
+      "thanh_tien": "16.926"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "ATORPA E 40/10mg",
+      "so_luong": "42",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.634",
+      "thanh_tien": "278.628"
+    }
+  ]
+}

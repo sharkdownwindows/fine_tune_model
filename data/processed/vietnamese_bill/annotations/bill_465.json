@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_465",
+  "sample_index": 465,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 465,
+  "source_image": "img_20251215_23h08m21s812_i7h0u6387b5847747b4cb2801dae6c0b4e483f0_0.jpg",
+  "image_size": {
+    "width": 927,
+    "height": 557
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "MEPOLY (Neomycin; polymycin b; dexamethason) (1049940-20020)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "48,000",
+      "thanh_tien": "48,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "AUGMENTIN 1g H/14 (Amoxicillin / Clavulanate) (1052637-INTC00629)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "24,200",
+      "thanh_tien": "338,800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1052991-INTC00384)",
+      "so_luong": "5",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4,800",
+      "thanh_tien": "24,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "EFFERALGAN Codein H/40 (Acetaminophen / Codein 30mg) (1047219-INTC00020)",
+      "so_luong": "8",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,100",
+      "thanh_tien": "48,800"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_935",
+  "sample_index": 935,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 935,
+  "source_image": "img_20251227_15h38m54s594_i2yjdcc56b413cac534b85adf7c1751c8d37e40_0.jpg",
+  "image_size": {
+    "width": 605,
+    "height": 585
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "TIMI ROITIN",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.850",
+      "thanh_tien": "107.800"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "NUTROHADI F 10ml",
+      "so_luong": "56",
+      "don_vi_tinh": "Ống",
+      "don_gia": "8.025",
+      "thanh_tien": "449.400"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "ROTUNDIN ODT 30mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "1.617",
+      "thanh_tien": "45.276"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "PM NEXTG CAL",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "5.618",
+      "thanh_tien": "157.304"
+    }
+  ]
+}

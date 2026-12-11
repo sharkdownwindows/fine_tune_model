@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_231",
+  "sample_index": 231,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 231,
+  "source_image": "d43a4a19c7ef4d4bb01263972b5d16530_0.jpg",
+  "image_size": {
+    "width": 528,
+    "height": 132
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Augmentin 1g (viên)",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "343,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Aerius 5mg",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "",
+      "thanh_tien": "93,345"
+    }
+  ]
+}

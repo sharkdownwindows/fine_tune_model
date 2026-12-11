@@ -1,0 +1,871 @@
+[
+  {
+    "id": "bill_032-001-ten_dich_vu",
+    "transcript": "Khám bệnh nhi (trên 2 tháng tuổi)",
+    "alignment": "proposal",
+    "crop": "crops/bill_032-001-ten_dich_vu.png",
+    "evidence_text": "Khäm benhnhl(tren2thang tuoiSL",
+    "block_ids": [
+      "p0_b000003"
+    ],
+    "polygon": [
+      [
+        17.99985694885254,
+        156.0000762939453
+      ],
+      [
+        636.9998168945312,
+        154.0000762939453
+      ],
+      [
+        636.9998168945312,
+        186.0000457763672
+      ],
+      [
+        17.99985694885254,
+        188.0000457763672
+      ]
+    ]
+  },
+  {
+    "id": "bill_062-001-ten_dich_vu",
+    "transcript": "Khám Y học cổ truyền - NG",
+    "alignment": "proposal",
+    "crop": "crops/bill_062-001-ten_dich_vu.png",
+    "evidence_text": "Kham Y hoc co truyén - G",
+    "block_ids": [
+      "p0_b000005"
+    ],
+    "polygon": [
+      [
+        85.99971771240234,
+        147.99984741210938
+      ],
+      [
+        597.9999389648438,
+        130.00003051757812
+      ],
+      [
+        599.9999389648438,
+        180.0001220703125
+      ],
+      [
+        87.9997329711914,
+        197.9999542236328
+      ]
+    ]
+  },
+  {
+    "id": "bill_092-003-ten_dich_vu",
+    "transcript": "Pirolam - tuýp 20g",
+    "alignment": "proposal",
+    "crop": "crops/bill_092-003-ten_dich_vu.png",
+    "evidence_text": "Pirolam-tuyp20g",
+    "block_ids": [
+      "p0_b000023"
+    ],
+    "polygon": [
+      [
+        95.99979400634766,
+        324.9998779296875
+      ],
+      [
+        370.00006103515625,
+        332.9998474121094
+      ],
+      [
+        369.00006103515625,
+        364.0
+      ],
+      [
+        95.99979400634766,
+        356.9997863769531
+      ]
+    ]
+  },
+  {
+    "id": "bill_178-001-ten_dich_vu",
+    "transcript": "Meseca fort (60 liều)",
+    "alignment": "proposal",
+    "crop": "crops/bill_178-001-ten_dich_vu.png",
+    "evidence_text": "Meseca fort (60 lieu)",
+    "block_ids": [
+      "p0_b000006"
+    ],
+    "polygon": [
+      [
+        74.00045013427734,
+        133.00009155273438
+      ],
+      [
+        490.00018310546875,
+        133.00009155273438
+      ],
+      [
+        490.00018310546875,
+        178.99998474121094
+      ],
+      [
+        74.00045013427734,
+        178.99998474121094
+      ]
+    ]
+  },
+  {
+    "id": "bill_264-001-ten_dich_vu",
+    "transcript": "Thủ thuật, phẫu thuật",
+    "alignment": "proposal",
+    "crop": "crops/bill_264-001-ten_dich_vu.png",
+    "evidence_text": "Thu thuat,phau thuat",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        135.06288146972656,
+        55.36970520019531
+      ],
+      [
+        582.0005493164062,
+        45.99997329711914
+      ],
+      [
+        583.0001831054688,
+        90.00004577636719
+      ],
+      [
+        136.0635986328125,
+        99.36978149414062
+      ]
+    ]
+  },
+  {
+    "id": "bill_287-001-ten_dich_vu",
+    "transcript": "POVIDINE 10% PHARMEDIC 20ML",
+    "alignment": "proposal",
+    "crop": "crops/bill_287-001-ten_dich_vu.png",
+    "evidence_text": "P0VIDINE10%PHARMEDIC20ML",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        16.000200271606445,
+        56.000038146972656
+      ],
+      [
+        430.0002136230469,
+        56.000038146972656
+      ],
+      [
+        430.0002136230469,
+        81.00006866455078
+      ],
+      [
+        16.000200271606445,
+        81.00006866455078
+      ]
+    ]
+  },
+  {
+    "id": "bill_391-001-ten_dich_vu",
+    "transcript": "Khám Y học cổ truyền - NG",
+    "alignment": "proposal",
+    "crop": "crops/bill_391-001-ten_dich_vu.png",
+    "evidence_text": "Kham Y hoc cotruyen-NG",
+    "block_ids": [
+      "p0_b000005"
+    ],
+    "polygon": [
+      [
+        83.99976348876953,
+        104.9999771118164
+      ],
+      [
+        516.999755859375,
+        98.99993133544922
+      ],
+      [
+        516.999755859375,
+        131.99996948242188
+      ],
+      [
+        85.00023651123047,
+        138.00003051757812
+      ]
+    ]
+  },
+  {
+    "id": "bill_439-002-ten_dich_vu",
+    "transcript": "Thời gian máu chảy phương pháp Duke",
+    "alignment": "proposal",
+    "crop": "crops/bill_439-002-ten_dich_vu.png",
+    "evidence_text": "Chi gian mau chay phrong phap Duke",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        42.9997673034668,
+        93.99993896484375
+      ],
+      [
+        544.0001831054688,
+        92.00006103515625
+      ],
+      [
+        544.0001831054688,
+        131.9999237060547
+      ],
+      [
+        42.9997673034668,
+        133.99998474121094
+      ]
+    ]
+  },
+  {
+    "id": "bill_550-001-ten_dich_vu",
+    "transcript": "Khám bệnh/ Tư vấn Sản,Phụ Khoa",
+    "alignment": "proposal",
+    "crop": "crops/bill_550-001-ten_dich_vu.png",
+    "evidence_text": "Khäm bénh/Tu van San,Phu Khoa SL:",
+    "block_ids": [
+      "p0_b000003"
+    ],
+    "polygon": [
+      [
+        10.999872207641602,
+        122.00006866455078
+      ],
+      [
+        517.0000610351562,
+        121.00006866455078
+      ],
+      [
+        517.0000610351562,
+        148.0000457763672
+      ],
+      [
+        10.999872207641602,
+        149.0000457763672
+      ]
+    ]
+  },
+  {
+    "id": "bill_557-001-ten_dich_vu",
+    "transcript": "MEDROL 16MG",
+    "alignment": "proposal",
+    "crop": "crops/bill_557-001-ten_dich_vu.png",
+    "evidence_text": "MEDROL16MIG",
+    "block_ids": [
+      "p0_b000008"
+    ],
+    "polygon": [
+      [
+        103.9999771118164,
+        83.99990844726562
+      ],
+      [
+        340.00006103515625,
+        81.99996185302734
+      ],
+      [
+        340.00006103515625,
+        106.99967193603516
+      ],
+      [
+        103.9999771118164,
+        109.00028991699219
+      ]
+    ]
+  },
+  {
+    "id": "bill_557-003-ten_dich_vu",
+    "transcript": "BilaZIN 20mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_557-003-ten_dich_vu.png",
+    "evidence_text": "BilaZIN20ng",
+    "block_ids": [
+      "p0_b000020"
+    ],
+    "polygon": [
+      [
+        109.99971008300781,
+        260.9998474121094
+      ],
+      [
+        294.0001220703125,
+        262.9997863769531
+      ],
+      [
+        294.0001220703125,
+        290.999755859375
+      ],
+      [
+        109.99971008300781,
+        288.99981689453125
+      ]
+    ]
+  },
+  {
+    "id": "bill_557-004-ten_dich_vu",
+    "transcript": "Emzinc tablets 20mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_557-004-ten_dich_vu.png",
+    "evidence_text": "Envinc tablets 20mg",
+    "block_ids": [
+      "p0_b000026"
+    ],
+    "polygon": [
+      [
+        109.99971008300781,
+        349.9999694824219
+      ],
+      [
+        376.0002746582031,
+        346.99969482421875
+      ],
+      [
+        377.0001220703125,
+        374.9996643066406
+      ],
+      [
+        109.99971008300781,
+        377.99993896484375
+      ]
+    ]
+  },
+  {
+    "id": "bill_557-005-ten_dich_vu",
+    "transcript": "Fucicort - tuýp 15g",
+    "alignment": "proposal",
+    "crop": "crops/bill_557-005-ten_dich_vu.png",
+    "evidence_text": "Fucicont-tuyp15g",
+    "block_ids": [
+      "p0_b000032"
+    ],
+    "polygon": [
+      [
+        109.99971008300781,
+        461.0002136230469
+      ],
+      [
+        353.9998474121094,
+        456.0
+      ],
+      [
+        353.9998474121094,
+        487.0002136230469
+      ],
+      [
+        111.00016021728516,
+        491.999755859375
+      ]
+    ]
+  },
+  {
+    "id": "bill_574-004-ten_dich_vu",
+    "transcript": "Montelukast Normon 4mg granules:",
+    "alignment": "proposal",
+    "crop": "crops/bill_574-004-ten_dich_vu.png",
+    "evidence_text": "4/MontelukastNoron4mggranules:",
+    "block_ids": [
+      "p0_b000011"
+    ],
+    "polygon": [
+      [
+        90.99964141845703,
+        233.0
+      ],
+      [
+        636.9999389648438,
+        235.0000762939453
+      ],
+      [
+        636.9999389648438,
+        264.00018310546875
+      ],
+      [
+        90.99964141845703,
+        262.0001220703125
+      ]
+    ]
+  },
+  {
+    "id": "bill_641-005-ten_dich_vu",
+    "transcript": "Cezinco (Ống 5ml)",
+    "alignment": "proposal",
+    "crop": "crops/bill_641-005-ten_dich_vu.png",
+    "evidence_text": "CezincoOng 5ml)",
+    "block_ids": [
+      "p0_b000034"
+    ],
+    "polygon": [
+      [
+        86.0003433227539,
+        586.0001220703125
+      ],
+      [
+        345.00030517578125,
+        589.999755859375
+      ],
+      [
+        345.00030517578125,
+        620.0003051757812
+      ],
+      [
+        86.0003433227539,
+        616.9995727539062
+      ]
+    ]
+  },
+  {
+    "id": "bill_654-004-ten_dich_vu",
+    "transcript": "Tadaritin 5mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_654-004-ten_dich_vu.png",
+    "evidence_text": "TadaritinSmg",
+    "block_ids": [
+      "p0_b000020"
+    ],
+    "polygon": [
+      [
+        105.00003814697266,
+        321.9996643066406
+      ],
+      [
+        318.000244140625,
+        336.9996032714844
+      ],
+      [
+        315.99993896484375,
+        365.00006103515625
+      ],
+      [
+        102.9997329711914,
+        349.0003662109375
+      ]
+    ]
+  },
+  {
+    "id": "bill_677-002-ten_dich_vu",
+    "transcript": "Tập các kiểu thở",
+    "alignment": "proposal",
+    "crop": "crops/bill_677-002-ten_dich_vu.png",
+    "evidence_text": "Tap cac kieu tho",
+    "block_ids": [
+      "p0_b000010"
+    ],
+    "polygon": [
+      [
+        70.9900131225586,
+        156.72483825683594
+      ],
+      [
+        259.0002136230469,
+        154.99993896484375
+      ],
+      [
+        259.99993896484375,
+        178.99993896484375
+      ],
+      [
+        71.12750244140625,
+        180.72482299804688
+      ]
+    ]
+  },
+  {
+    "id": "bill_677-003-ten_dich_vu",
+    "transcript": "Tập ho có trợ giúp",
+    "alignment": "proposal",
+    "crop": "crops/bill_677-003-ten_dich_vu.png",
+    "evidence_text": "Tap ho có tro giup",
+    "block_ids": [
+      "p0_b000014"
+    ],
+    "polygon": [
+      [
+        71.6196517944336,
+        196.9998321533203
+      ],
+      [
+        282.00006103515625,
+        196.9998321533203
+      ],
+      [
+        282.00006103515625,
+        220.99981689453125
+      ],
+      [
+        71.6196517944336,
+        220.99981689453125
+      ]
+    ]
+  },
+  {
+    "id": "bill_695-001-ten_dich_vu",
+    "transcript": "AST (SGOT)",
+    "alignment": "proposal",
+    "crop": "crops/bill_695-001-ten_dich_vu.png",
+    "evidence_text": "AST(SGOT",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        30.999906539916992,
+        141.0001983642578
+      ],
+      [
+        233.99993896484375,
+        139.0003204345703
+      ],
+      [
+        234.9998321533203,
+        167.00006103515625
+      ],
+      [
+        30.999906539916992,
+        168.99993896484375
+      ]
+    ]
+  },
+  {
+    "id": "bill_695-002-ten_dich_vu",
+    "transcript": "ALT (SGPT)",
+    "alignment": "proposal",
+    "crop": "crops/bill_695-002-ten_dich_vu.png",
+    "evidence_text": "-ALT(SGPT)",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        30.000011444091797,
+        180.0
+      ],
+      [
+        230.00035095214844,
+        181.9998779296875
+      ],
+      [
+        228.99966430664062,
+        219.99974060058594
+      ],
+      [
+        30.000011444091797,
+        217.9998779296875
+      ]
+    ]
+  },
+  {
+    "id": "bill_695-004-ten_dich_vu",
+    "transcript": "Creatinine/máu (eGFR)",
+    "alignment": "proposal",
+    "crop": "crops/bill_695-004-ten_dich_vu.png",
+    "evidence_text": "-Creatinineimau(eGFR)",
+    "block_ids": [
+      "p0_b000008"
+    ],
+    "polygon": [
+      [
+        34.00038528442383,
+        284.000244140625
+      ],
+      [
+        396.00030517578125,
+        286.0001220703125
+      ],
+      [
+        396.00030517578125,
+        313.9998779296875
+      ],
+      [
+        34.00038528442383,
+        312.0
+      ]
+    ]
+  },
+  {
+    "id": "bill_695-009-ten_dich_vu",
+    "transcript": "ColonFlag",
+    "alignment": "proposal",
+    "crop": "crops/bill_695-009-ten_dich_vu.png",
+    "evidence_text": "\"ColonFlag",
+    "block_ids": [
+      "p0_b000018"
+    ],
+    "polygon": [
+      [
+        35.00027847290039,
+        511.00030517578125
+      ],
+      [
+        204.99981689453125,
+        511.00030517578125
+      ],
+      [
+        204.99981689453125,
+        535.0003051757812
+      ],
+      [
+        35.00027847290039,
+        535.0003051757812
+      ]
+    ]
+  },
+  {
+    "id": "bill_695-010-ten_dich_vu",
+    "transcript": "Tái khám Tổng Quát",
+    "alignment": "proposal",
+    "crop": "crops/bill_695-010-ten_dich_vu.png",
+    "evidence_text": "-Tai khäm Tong Quat",
+    "block_ids": [
+      "p0_b000020"
+    ],
+    "polygon": [
+      [
+        35.00027847290039,
+        580.9996948242188
+      ],
+      [
+        359.000244140625,
+        580.9996948242188
+      ],
+      [
+        359.000244140625,
+        611.0000610351562
+      ],
+      [
+        35.00027847290039,
+        611.0000610351562
+      ]
+    ]
+  },
+  {
+    "id": "bill_738-001-ten_dich_vu",
+    "transcript": "MRI chi (khớp, phần mềm)",
+    "alignment": "proposal",
+    "crop": "crops/bill_738-001-ten_dich_vu.png",
+    "evidence_text": "MRI chi (khóp,phanmem",
+    "block_ids": [
+      "p0_b000000"
+    ],
+    "polygon": [
+      [
+        34.999908447265625,
+        52.00004959106445
+      ],
+      [
+        484.00030517578125,
+        48.999942779541016
+      ],
+      [
+        485.0000305175781,
+        87.9999771118164
+      ],
+      [
+        34.999908447265625,
+        91.00008392333984
+      ]
+    ]
+  },
+  {
+    "id": "bill_750-002-ten_dich_vu",
+    "transcript": "Emzinc tablets 20mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_750-002-ten_dich_vu.png",
+    "evidence_text": "Emvinc tablets 20mg",
+    "block_ids": [
+      "p0_b000014"
+    ],
+    "polygon": [
+      [
+        125.0,
+        234.0
+      ],
+      [
+        470.9999084472656,
+        232.0
+      ],
+      [
+        470.9999084472656,
+        260.0
+      ],
+      [
+        125.0,
+        262.0
+      ]
+    ]
+  },
+  {
+    "id": "bill_769-001-ten_dich_vu",
+    "transcript": "COMBILIPID PERI INJ",
+    "alignment": "proposal",
+    "crop": "crops/bill_769-001-ten_dich_vu.png",
+    "evidence_text": "COMBILIPID PERI INU",
+    "block_ids": [
+      "p0_b000007"
+    ],
+    "polygon": [
+      [
+        46.00038146972656,
+        118.00007629394531
+      ],
+      [
+        340.000244140625,
+        117.0
+      ],
+      [
+        340.000244140625,
+        142.0000762939453
+      ],
+      [
+        46.00038146972656,
+        142.9999237060547
+      ]
+    ]
+  },
+  {
+    "id": "bill_785-001-ten_dich_vu",
+    "transcript": "Bio Sprenatal (TPCN) (0328 - 27C325)",
+    "alignment": "proposal",
+    "crop": "crops/bill_785-001-ten_dich_vu.png",
+    "evidence_text": "1 Bio Sprenatal(TPCN).0328-27C325)",
+    "block_ids": [
+      "p0_b000004"
+    ],
+    "polygon": [
+      [
+        101.00019073486328,
+        104.99998474121094
+      ],
+      [
+        998.000244140625,
+        98.00009155273438
+      ],
+      [
+        998.000244140625,
+        139.99990844726562
+      ],
+      [
+        101.00019073486328,
+        147.00003051757812
+      ]
+    ]
+  },
+  {
+    "id": "bill_852-001-ten_dich_vu",
+    "transcript": "Khám Nhi (NĐ2)",
+    "alignment": "proposal",
+    "crop": "crops/bill_852-001-ten_dich_vu.png",
+    "evidence_text": "Kham Nhi (ND2)",
+    "block_ids": [
+      "p0_b000005"
+    ],
+    "polygon": [
+      [
+        10.999679565429688,
+        69.99998474121094
+      ],
+      [
+        238.9996795654297,
+        73.99998474121094
+      ],
+      [
+        238.9996795654297,
+        107.99993896484375
+      ],
+      [
+        10.999679565429688,
+        103.99993896484375
+      ]
+    ]
+  },
+  {
+    "id": "bill_910-001-ten_dich_vu",
+    "transcript": "Phụ thu siêu âm",
+    "alignment": "proposal",
+    "crop": "crops/bill_910-001-ten_dich_vu.png",
+    "evidence_text": "2 Phu thu siéu am",
+    "block_ids": [
+      "p0_b000002"
+    ],
+    "polygon": [
+      [
+        150.99989318847656,
+        108.00010681152344
+      ],
+      [
+        461.0002746582031,
+        100.9999008178711
+      ],
+      [
+        462.0003356933594,
+        133.00003051757812
+      ],
+      [
+        151.99996948242188,
+        139.99993896484375
+      ]
+    ]
+  },
+  {
+    "id": "bill_935-002-ten_dich_vu",
+    "transcript": "NUTROHADI F 10ml",
+    "alignment": "proposal",
+    "crop": "crops/bill_935-002-ten_dich_vu.png",
+    "evidence_text": "2.NUTROHADI F 10ml",
+    "block_ids": [
+      "p0_b000006"
+    ],
+    "polygon": [
+      [
+        41.000244140625,
+        159.0000762939453
+      ],
+      [
+        355.0000915527344,
+        152.99972534179688
+      ],
+      [
+        355.0000915527344,
+        181.0001678466797
+      ],
+      [
+        41.000244140625,
+        186.0001678466797
+      ]
+    ]
+  },
+  {
+    "id": "bill_935-003-ten_dich_vu",
+    "transcript": "ROTUNDIN ODT 30mg",
+    "alignment": "proposal",
+    "crop": "crops/bill_935-003-ten_dich_vu.png",
+    "evidence_text": "3.ROTUNDIN ODT 30mg",
+    "block_ids": [
+      "p0_b000012",
+      "p0_b000013"
+    ],
+    "polygon": [
+      [
+        41.303260803222656,
+        296.0419616699219
+      ],
+      [
+        404.824951171875,
+        286.98651123046875
+      ],
+      [
+        405.7203674316406,
+        322.9323425292969
+      ],
+      [
+        42.19868469238281,
+        331.98779296875
+      ]
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_320",
+  "sample_index": 320,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 320,
+  "source_image": "img_20251212_11h02m00s962_gqw5ya84999a7e5f684ef3b0005e0b12c014700_0.jpg",
+  "image_size": {
+    "width": 815,
+    "height": 463
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "AVODART 0.5mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18.465",
+      "thanh_tien": "1.551.060"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "ALANBOSS XL 10mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6.943",
+      "thanh_tien": "583.212"
+    }
+  ]
+}

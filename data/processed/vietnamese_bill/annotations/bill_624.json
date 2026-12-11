@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_624",
+  "sample_index": 624,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 624,
+  "source_image": "img_20251219_17h16m25s892_z4zm7r9806027ff05243749fde6d1c489ae47e0_0.jpg",
+  "image_size": {
+    "width": 1064,
+    "height": 367
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Celebrex (Celecoxib - 200mg)",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "14.000",
+      "thanh_tien": "42.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Moriamin(Acid amin 8 loại và vit - )",
+      "so_luong": "3",
+      "don_vi_tinh": "Viên",
+      "don_gia": "4.300",
+      "thanh_tien": "12.900"
+    }
+  ]
+}

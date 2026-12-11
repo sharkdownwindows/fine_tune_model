@@ -1,0 +1,81 @@
+{
+  "bill_id": "bill_219",
+  "image_size": {
+    "width": 808,
+    "height": 291
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "c74070f62e124a7cbd295b1e0f3833b00_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 219,
+  "ocr_run_id": "35179e8b-d1af-4a9f-8ba0-0a5c069357b7",
+  "gt_items": 2,
+  "generated_rows": 2,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        35,
+        21,
+        794,
+        137
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000001",
+        "p0_b000002"
+      ],
+      "ocr_texts": [
+        "Xétnghiem te bac hcc ap nhuom thusng",
+        "quy",
+        "191.400"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Xét nghiệm tế bào học áp nhuộm thường quy",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "190,400"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        41,
+        155,
+        800,
+        284
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.931,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "Choc hut te bao khi uduroi huóngdar",
+        "cuasieuarn[tuyen giap]",
+        "17,900"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Chọc hút tế bào khối u dưới hướng dẫn của siêu âm [tuyến giáp]",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "171,900"
+      }
+    }
+  ]
+}

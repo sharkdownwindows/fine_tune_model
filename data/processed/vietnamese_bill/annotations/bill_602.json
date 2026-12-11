@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_602",
+  "sample_index": 602,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 602,
+  "source_image": "img_20251218_21h34m07s577_221qr0aee84545df544df2ac3c83bf2de056ea0_0.jpg",
+  "image_size": {
+    "width": 686,
+    "height": 218
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Stadexmin",
+      "so_luong": "2",
+      "don_vi_tinh": "Viên",
+      "don_gia": "500",
+      "thanh_tien": "1,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Brometic 2mg/10ml",
+      "so_luong": "4",
+      "don_vi_tinh": "Ống",
+      "don_gia": "4589",
+      "thanh_tien": "18,356"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "AT Zinc siro 10mg/5ml",
+      "so_luong": "4",
+      "don_vi_tinh": "Ống",
+      "don_gia": "3642",
+      "thanh_tien": "14,568"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Siro Ceelin 60ml",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "45650",
+      "thanh_tien": "45,650"
+    }
+  ]
+}

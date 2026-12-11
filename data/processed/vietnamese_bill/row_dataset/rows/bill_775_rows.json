@@ -1,0 +1,251 @@
+{
+  "bill_id": "bill_775",
+  "image_size": {
+    "width": 662,
+    "height": 492
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_08h53m42s319_ui5wmt0ca064f4c9934fe89135996b6433f3e10_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 775,
+  "ocr_run_id": "4abdefc5-2504-4559-ab71-4e257cadaf62",
+  "gt_items": 6,
+  "generated_rows": 6,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        31,
+        82,
+        603,
+        154
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 0.8889,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000010",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "300.000",
+        "1.",
+        "300.000",
+        "1",
+        "[NO-CLC] Kham",
+        "dich vu theo yeu",
+        "cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "[ND-CLC] Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "300.000",
+        "thanh_tien": "300.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        29,
+        153,
+        605,
+        187
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "60850",
+        "5.390",
+        "2.",
+        "BolabioG",
+        "15"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Bolabio (Gói)",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.390",
+        "thanh_tien": "80.850"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        29,
+        190,
+        603,
+        268
+      ],
+      "anchor_block_id": "p0_b000018",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000021",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000022",
+        "p0_b000023"
+      ],
+      "ocr_texts": [
+        "56.544",
+        "56.544",
+        "3.",
+        "NeopeptineF",
+        "1",
+        "DROPSCHAI",
+        "15ML)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "NeopeptineRF DROPS (CHAI 15ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "56.544",
+        "thanh_tien": "56.544"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        29,
+        265,
+        605,
+        321
+      ],
+      "anchor_block_id": "p0_b000025",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000025",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "55.640",
+        "55.640",
+        "OleXONSCHA",
+        "4.",
+        "1",
+        "90ML"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "OleXON S (CHAI 90ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "55.640",
+        "thanh_tien": "55.640"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        27,
+        319,
+        607,
+        423
+      ],
+      "anchor_block_id": "p0_b000031",
+      "name_prefix_similarity": 0.8333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000033",
+        "p0_b000031",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037"
+      ],
+      "ocr_texts": [
+        "72.760",
+        "72.760",
+        "Frospan Couoh",
+        "5.",
+        "1",
+        "Syrup",
+        "700mg/100",
+        "Chal85m"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Prospan Cough Syrup (700mg/100ml - Chai 85ml)",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "72.760",
+        "thanh_tien": "72.760"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        27,
+        422,
+        605,
+        479
+      ],
+      "anchor_block_id": "p0_b000038",
+      "name_prefix_similarity": 0.9167,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "123.690",
+        "123.690",
+        "6.Z:usa200MG/5ML",
+        "1",
+        "LQ22,5ML"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Ziusa 200MG/5ML (LỌ 22,5ML)",
+        "so_luong": "1",
+        "don_vi_tinh": "LỌ",
+        "don_gia": "123.690",
+        "thanh_tien": "123.690"
+      }
+    }
+  ]
+}

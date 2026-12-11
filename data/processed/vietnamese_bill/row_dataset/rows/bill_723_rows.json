@@ -1,0 +1,205 @@
+{
+  "bill_id": "bill_723",
+  "image_size": {
+    "width": 872,
+    "height": 591
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251222_20h43m50s898_yvztsq6934cd63f4b44cca9eabd94386e7adeb0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 723,
+  "ocr_run_id": "58791b4d-ad29-4694-93f0-19769ffbcfa4",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        40,
+        90,
+        795,
+        156
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9714,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000005"
+      ],
+      "ocr_texts": [
+        "#1Estor40mgEsameprazolH/281054919-30452",
+        "10",
+        "180,000",
+        "Vien",
+        "18,000"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Estor 40mg (Esomeprazol) (H/28) (1054919-30452)",
+        "so_luong": "10",
+        "don_vi_tinh": "Viên",
+        "don_gia": "18,000",
+        "thanh_tien": "180,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        40,
+        170,
+        785,
+        268
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 0.9429,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "#2MEDROL16ngMetprednlsoloneH/301052991-",
+        "INTC00384)",
+        "9,600",
+        "2",
+        "Vien",
+        "4,800"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1052991-INTC00384)",
+        "so_luong": "2",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,800",
+        "thanh_tien": "9,600"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        40,
+        275,
+        765,
+        376
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "#3MOBIC7,5mgMeloxicam)H/201052175-",
+        "INTC00370",
+        "151,200",
+        "Vien",
+        "14",
+        "10.800"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MOBIC 7,5mg (Meloxicam) H/20 (1052175-INTC00370)",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10,800",
+        "thanh_tien": "151,200"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        39,
+        381,
+        785,
+        457
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "#4MYONALEperisone50mg)H/301054396-06133",
+        "Vien",
+        "88,000",
+        "20",
+        "4,400"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "MYONAL (Eperisone 50mg) H/30 (1054396-06133)",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,400",
+        "thanh_tien": "88,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        40,
+        461,
+        785,
+        564
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 0.9714,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000029",
+        "p0_b000028"
+      ],
+      "ocr_texts": [
+        "#5MEDROL16mgMetprednisoloneH/30105388B-",
+        "INTC00384)",
+        "Vien",
+        "14,400",
+        "3",
+        "4,800"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "MEDROL 16mg (Metprednisolone) H/30 (1053888-INTC00384)",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4,800",
+        "thanh_tien": "14,400"
+      }
+    }
+  ]
+}

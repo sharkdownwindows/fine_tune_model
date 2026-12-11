@@ -1,0 +1,37 @@
+{
+  "bill_id": "bill_830",
+  "sample_index": 830,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 830,
+  "source_image": "img_20251225_10h21m25s960_61kbjye5c70de4ac214a8091ec96cd85ff9f4f0_0.jpg",
+  "image_size": {
+    "width": 800,
+    "height": 473
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Fexfed (Fexofenadine 180mg)",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,040",
+      "thanh_tien": "105,600"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Bilazin (Bilastin 20mg)",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "9,680",
+      "thanh_tien": "145,200"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Althax (Thymomodulin 120mg)",
+      "so_luong": "15",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,050",
+      "thanh_tien": "90,750"
+    }
+  ]
+}

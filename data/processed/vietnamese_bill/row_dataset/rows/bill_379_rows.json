@@ -1,0 +1,276 @@
+{
+  "bill_id": "bill_379",
+  "image_size": {
+    "width": 850,
+    "height": 606
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251214_05h55m36s070_8cdp7e68a9cebccc8047e9bcaa3801eeb6b63a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 379,
+  "ocr_run_id": "7dde0ae4-c3e7-4eaf-8564-d401036d3220",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007",
+    "p0_b000008",
+    "p0_b000009",
+    "p0_b000010"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        21,
+        210,
+        806,
+        242
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "94.910",
+        "31,840",
+        "KhamTMH",
+        "126,750"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám TMH",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "126,750"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        23,
+        258,
+        795,
+        334
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "113,000",
+        "113,000",
+        "Phuongphap Proetz",
+        "429,312",
+        "536,640",
+        "107,328",
+        "II.Ten Thuoc"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Phương pháp Proetz",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "113,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        23,
+        345,
+        778,
+        380
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "33,120",
+        "41,400",
+        "AnbroxolAuxilto 30mg",
+        "8,280"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Ambroxol Auxilto 30 mg",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "41,400"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        21,
+        392,
+        772,
+        424
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000027",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "192,000",
+        "153,600",
+        "Meseca",
+        "38.400"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Meseca",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "192,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        25,
+        440,
+        763,
+        469
+      ],
+      "anchor_block_id": "p0_b000030",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000030",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "254,400",
+        "203,520",
+        "Osvimec 300",
+        "50.880"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Osvimec 300",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "254,400"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        21,
+        483,
+        757,
+        514
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000036",
+        "p0_b000035",
+        "p0_b000037",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "28,800",
+        "36,000",
+        "7,200",
+        "Pharbacol650mg"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "Pharbacol 650mg",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "36,000"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        23,
+        528,
+        749,
+        605
+      ],
+      "anchor_block_id": "p0_b000038",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000041",
+        "p0_b000038",
+        "p0_b000039",
+        "p0_b000040",
+        "p0_b000043",
+        "p0_b000045",
+        "p0_b000044",
+        "p0_b000042"
+      ],
+      "ocr_texts": [
+        "2,568",
+        "Xonalrix forie",
+        "12,840",
+        "10,272",
+        "776,390",
+        "315.238",
+        "461,152",
+        "Tong cong:"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "Xonalrix forte",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "",
+        "thanh_tien": "12,840"
+      }
+    }
+  ]
+}

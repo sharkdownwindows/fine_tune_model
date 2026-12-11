@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_150",
+  "sample_index": 150,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 150,
+  "source_image": "90_7__0.jpg",
+  "image_size": {
+    "width": 543,
+    "height": 157
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PROGESTOGEL 1% 80G",
+      "so_luong": "1",
+      "don_vi_tinh": "Hộp",
+      "don_gia": "177.450",
+      "thanh_tien": "177.450"
+    }
+  ]
+}

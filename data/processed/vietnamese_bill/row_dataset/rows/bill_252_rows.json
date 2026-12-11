@@ -1,0 +1,283 @@
+{
+  "bill_id": "bill_252",
+  "image_size": {
+    "width": 527,
+    "height": 936
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "e77a67aa5d554e56b7f5056b2d8957430_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 252,
+  "ocr_run_id": "dec8ffda-024a-42be-ae61-bdae5fd3d64d",
+  "gt_items": 7,
+  "generated_rows": 7,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        11,
+        36,
+        522,
+        147
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "EXFORGE5/80MG NOVARTIS2X14",
+        "HSDTren6thang",
+        "San xuat talTay Ban Nha",
+        "456,750",
+        "10,150",
+        "45Vien"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "EXFORGE 5/80MG NOVARTIS 2X14",
+        "so_luong": "45",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10,150",
+        "thanh_tien": "456,750"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        11,
+        156,
+        518,
+        285
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000015",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "DIOVAN80NOVARTIS2X14",
+        "HSDTren6 thang",
+        "Sän xuat talTay Ban Nha",
+        "425,250",
+        "45Vien",
+        "9,450"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DIOVAN 80 NOVARTIS 2X14",
+        "so_luong": "45",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9,450",
+        "thanh_tien": "425,250"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        9,
+        289,
+        520,
+        407
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "STUGERON2525X10",
+        "HSDTren 6 thäng",
+        "San xuat taiThai Lan",
+        "45Vien",
+        "33.660",
+        "748"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "STUGERON 25 25X10",
+        "so_luong": "45",
+        "don_vi_tinh": "Viên",
+        "don_gia": "748",
+        "thanh_tien": "33,660"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        9,
+        409,
+        520,
+        535
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "CONCOR COR2.5MG MERCK3X10",
+        "HSDTren 6thang",
+        "San xuat taiDurc",
+        "23Vién",
+        "3,167",
+        "72,841"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "CONCOR COR 2.5MG MERCK 3X10",
+        "so_luong": "23",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,167",
+        "thanh_tien": "72,841"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        9,
+        540,
+        520,
+        663
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000031",
+        "p0_b000032",
+        "p0_b000033"
+      ],
+      "ocr_texts": [
+        "COLCHICIN1MGTRAPHACO1X20",
+        "HSDTrén 6 thang",
+        "Sän xuat taiVlet Nam",
+        "23Vien",
+        "1,100",
+        "25,300"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "COLCHICIN 1MG TRAPHACO 1X20",
+        "so_luong": "23",
+        "don_vi_tinh": "Viên",
+        "don_gia": "1,100",
+        "thanh_tien": "25,300"
+      }
+    },
+    {
+      "row_index": 6,
+      "bbox": [
+        9,
+        670,
+        520,
+        795
+      ],
+      "anchor_block_id": "p0_b000034",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000034",
+        "p0_b000035",
+        "p0_b000036",
+        "p0_b000037",
+        "p0_b000038",
+        "p0_b000039"
+      ],
+      "ocr_texts": [
+        "ASPIRIN81MG STELLA2X28",
+        "HSDTrén6 thäng",
+        "San xuat taiViet Nam",
+        "45ien",
+        "357",
+        "16,065"
+      ],
+      "master_data": {
+        "stt": "6",
+        "ten_dich_vu": "ASPIRIN 81MG STELLA 2X28",
+        "so_luong": "45",
+        "don_vi_tinh": "Viên",
+        "don_gia": "357",
+        "thanh_tien": "16,065"
+      }
+    },
+    {
+      "row_index": 7,
+      "bbox": [
+        9,
+        803,
+        516,
+        929
+      ],
+      "anchor_block_id": "p0_b000040",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000040",
+        "p0_b000041",
+        "p0_b000042",
+        "p0_b000043",
+        "p0_b000044",
+        "p0_b000045"
+      ],
+      "ocr_texts": [
+        "LYPSTAPLUS20/10MGABBOTT3X10",
+        "HSDTrén 6thang",
+        "San xuat taiAn Do",
+        "45Vien",
+        "14,000",
+        "630,000"
+      ],
+      "master_data": {
+        "stt": "7",
+        "ten_dich_vu": "LYPSTAPLUS 20/10MG ABBOTT 3X10",
+        "so_luong": "45",
+        "don_vi_tinh": "Viên",
+        "don_gia": "14,000",
+        "thanh_tien": "630,000"
+      }
+    }
+  ]
+}

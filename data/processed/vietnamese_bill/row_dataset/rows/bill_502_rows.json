@@ -1,0 +1,153 @@
+{
+  "bill_id": "bill_502",
+  "image_size": {
+    "width": 483,
+    "height": 309
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_20h23m43s081_a8ub3t892d13d49ccf436289e59fb2ad4ac7b50_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 502,
+  "ocr_run_id": "f2424613-2429-4305-a5b6-802484cd6468",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        33,
+        24,
+        450,
+        115
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": false,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000007",
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000006",
+        "p0_b000005",
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Glimsure2",
+        "90 Vien",
+        "238.0",
+        "2,645",
+        "(Glimepiride",
+        "1",
+        "2mg)",
+        "HanSD31/12/2027",
+        "L6SXGSSA24003A"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Glimsure 2 (Glimepiride 2mg)",
+        "so_luong": "90",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,645",
+        "thanh_tien": "238,050"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        33,
+        118,
+        471,
+        208
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000015",
+        "p0_b000014",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "Tyrozet",
+        "217,350",
+        "90Vien",
+        "2,415",
+        "Metformin",
+        "2",
+        "850mg)",
+        "HanSD31/07/2027",
+        "L6SX405003"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Tyrozet (Metformin 850mg)",
+        "so_luong": "90",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2,415",
+        "thanh_tien": "217,350"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        33,
+        214,
+        476,
+        304
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000027",
+        "p0_b000026",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000028",
+        "p0_b000030",
+        "p0_b000029"
+      ],
+      "ocr_texts": [
+        "Ruvastin",
+        "841,500",
+        "9,350",
+        "90VIen",
+        "3",
+        "(Rosuvastatin",
+        "10mg",
+        "HaSD31/07/2027",
+        "L6SX25G0334"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Ruvastin (Rosuvastatin 10mg)",
+        "so_luong": "90",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9,350",
+        "thanh_tien": "841,500"
+      }
+    }
+  ]
+}

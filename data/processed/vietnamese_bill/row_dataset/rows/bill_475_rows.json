@@ -1,0 +1,159 @@
+{
+  "bill_id": "bill_475",
+  "image_size": {
+    "width": 686,
+    "height": 724
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251216_12h19m12s454_223ewmcf4c4d41b3424150b8e67bb2ac6c650a0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 475,
+  "ocr_run_id": "8728e087-7dab-43da-a70b-18ddefbda245",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        41,
+        663,
+        146
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.MOBIC7.5mg",
+        "LsXG37271",
+        "Handüng08/09/2027",
+        "136.654d",
+        "14Vien X 9.761d"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "MOBIC 7.5mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.761",
+        "thanh_tien": "136.654"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        15,
+        200,
+        663,
+        307
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "2.SCOLANZO30mg",
+        "LsXLC95296",
+        "Han düng:30/09/2027",
+        "14 VienX10.112d",
+        "141.568"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "SCOLANZO 30mg",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "10.112",
+        "thanh_tien": "141.568"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        15,
+        362,
+        663,
+        468
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000010",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3.MYONAL50mg",
+        "Lsx48K03P",
+        "Handüng28/05/2027",
+        "28 ViénX3.758d",
+        "105.224d"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "MYONAL 50mg",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.758",
+        "thanh_tien": "105.224"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        19,
+        528,
+        660,
+        632
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "4.LEOLEN FORTE",
+        "LsX25010",
+        "Handüng10/10/2028",
+        "28 Vien X 4.070d",
+        "113.960d"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "LEOLEN FORTE",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "4.070",
+        "thanh_tien": "113.960"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_192",
+  "sample_index": 192,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 192,
+  "source_image": "b0d3fbcb9fa24eac8346b5d845f75b270_0.jpg",
+  "image_size": {
+    "width": 748,
+    "height": 228
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "PITATOR TABLETS 2mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "12.819",
+      "thanh_tien": "358.932"
+    }
+  ]
+}

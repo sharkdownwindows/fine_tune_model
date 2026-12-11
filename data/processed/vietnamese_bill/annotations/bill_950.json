@@ -1,0 +1,53 @@
+{
+  "bill_id": "bill_950",
+  "sample_index": 950,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 950,
+  "source_image": "img_20251228_05h17m11s851_0klhw094365d9004b94f669a306d4401a6fe940_0.jpg",
+  "image_size": {
+    "width": 696,
+    "height": 574
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "CRP",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "90,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "90,000"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Dengue virus NS1 Ag test nhanh",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "173,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Test nhanh cúm A/B",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "180,000"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Siêu âm doppler tim, van tim",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "300,000"
+    }
+  ]
+}

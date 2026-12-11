@@ -1,0 +1,127 @@
+{
+  "bill_id": "bill_859",
+  "image_size": {
+    "width": 540,
+    "height": 390
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251225_17h24m23s295_p4d2a8dfcf1467844f4dccb6650c6e30aff3940_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 859,
+  "ocr_run_id": "486ad12f-b395-4b6e-88f8-5877745d6bf7",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        14,
+        49,
+        528,
+        158
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 0.9333,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "IBUT0P50OPV2X10",
+        "HSDTren 6thang",
+        "56Vién",
+        "6,600",
+        "369,600"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "IBUTOP 50 OPV 2X10",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6,600",
+        "thanh_tien": "369,600"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        12,
+        164,
+        526,
+        268
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013"
+      ],
+      "ocr_texts": [
+        "RABESTAD 20MG STELLA3X10",
+        "HSD:Tren 6thang",
+        "56Vien",
+        "3,450",
+        "193,200"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "RABESTAD 20MG STELLA 3X10",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,450",
+        "thanh_tien": "193,200"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        14,
+        276,
+        528,
+        382
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000017"
+      ],
+      "ocr_texts": [
+        "PANCRES170MG10X10",
+        "HSD:Tren 6thana",
+        "230",
+        "180,880"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "PANCRES 170MG 10X10",
+        "so_luong": "56",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3,230",
+        "thanh_tien": "180,880"
+      }
+    }
+  ]
+}

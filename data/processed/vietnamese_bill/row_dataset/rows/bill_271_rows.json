@@ -1,0 +1,130 @@
+{
+  "bill_id": "bill_271",
+  "image_size": {
+    "width": 713,
+    "height": 453
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251210_17h23m41s192_qss8w57eee3e06a20141b59f3593c1e490be490_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 271,
+  "ocr_run_id": "327b48ab-7a8d-4e69-a3f3-4c3af34d5d19",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        47,
+        9,
+        651,
+        117
+      ],
+      "anchor_block_id": "p0_b000000",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000000",
+        "p0_b000002",
+        "p0_b000001",
+        "p0_b000005",
+        "p0_b000004",
+        "p0_b000003"
+      ],
+      "ocr_texts": [
+        "1.COZAAR100mg",
+        "LsxC127362",
+        "Handing21/11/2027",
+        "941.052",
+        "11.203",
+        "84 Vien x"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "COZAAR 100mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "11.203",
+        "thanh_tien": "941.052"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        47,
+        154,
+        652,
+        258
+      ],
+      "anchor_block_id": "p0_b000006",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000006",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000011",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2.DOGRELSAVI75mg",
+        "L6sx2511955",
+        "Handiing.13/11/2028",
+        "66.192",
+        "84 Vien x",
+        "788"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "DOGRELSAVI 75mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "788",
+        "thanh_tien": "66.192"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        49,
+        296,
+        654,
+        404
+      ],
+      "anchor_block_id": "p0_b000012",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000017",
+        "p0_b000016",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "3.EZECEPT20/10mg",
+        "L6sx130725",
+        "Handung30/07/2027",
+        "542.892",
+        "6.463",
+        "84 Vien x"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "EZECEPT 20/10mg",
+        "so_luong": "84",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.463",
+        "thanh_tien": "542.892"
+      }
+    }
+  ]
+}

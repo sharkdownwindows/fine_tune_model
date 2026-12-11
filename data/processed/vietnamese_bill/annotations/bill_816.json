@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_816",
+  "sample_index": 816,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 816,
+  "source_image": "img_20251224_16h25m05s813_0arkthce9bc6ee01da4ebc80d903f7ea8be83e0_0.jpg",
+  "image_size": {
+    "width": 709,
+    "height": 547
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESTOR 40mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.526",
+      "thanh_tien": "238.728"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "IBUTOP 50mg",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.960",
+      "thanh_tien": "332.640"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "GRAZYME",
+      "so_luong": "84",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.740",
+      "thanh_tien": "314.160"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "EVALDEZ 50mg",
+      "so_luong": "28",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3.630",
+      "thanh_tien": "101.640"
+    }
+  ]
+}

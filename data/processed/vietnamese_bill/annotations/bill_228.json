@@ -1,0 +1,21 @@
+{
+  "bill_id": "bill_228",
+  "sample_index": 228,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 228,
+  "source_image": "d04da829699b417eb8b4fb49ced82d330_0.jpg",
+  "image_size": {
+    "width": 788,
+    "height": 215
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "VIHACAPS 600mg",
+      "so_luong": "56",
+      "don_vi_tinh": "Viên",
+      "don_gia": "8.025",
+      "thanh_tien": "449.400"
+    }
+  ]
+}

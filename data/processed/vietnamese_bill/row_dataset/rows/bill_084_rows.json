@@ -1,0 +1,197 @@
+{
+  "bill_id": "bill_084",
+  "image_size": {
+    "width": 812,
+    "height": 457
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "578c085ff5a84447a982bf261611ac2d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 84,
+  "ocr_run_id": "4bf77019-3f06-424c-8e0e-0106956b7080",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        58,
+        60,
+        716,
+        143
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007",
+        "p0_b000004",
+        "p0_b000008"
+      ],
+      "ocr_texts": [
+        "28V",
+        "9.410",
+        "263.480",
+        "Pm Kiddieca!",
+        "[02]"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Pm Kiddieca! [02]",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.410",
+        "thanh_tien": "263.480"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        60,
+        148,
+        718,
+        187
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "224.560",
+        "8.020",
+        "28V",
+        "Betadolac [02]"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Betadolac [02]",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "8.020",
+        "thanh_tien": "224.560"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        60,
+        197,
+        716,
+        235
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "152.600",
+        "Soldexbu [02]",
+        "5.450",
+        "28V"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Soldexbu [02]",
+        "so_luong": "28",
+        "don_vi_tinh": "Viên",
+        "don_gia": "5.450",
+        "thanh_tien": "152.600"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        58,
+        248,
+        716,
+        370
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000020",
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000021",
+        "p0_b000022"
+      ],
+      "ocr_texts": [
+        "133.140",
+        "Ofemii",
+        "14V",
+        "9.510",
+        "40Mg/1.1G",
+        "[02]"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Ofemii 40Mg/1.1G [02]",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "9.510",
+        "thanh_tien": "133.140"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        60,
+        375,
+        718,
+        452
+      ],
+      "anchor_block_id": "p0_b000023",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000026",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000023",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "223.300",
+        "14V",
+        "15.950",
+        "Pregabakern",
+        "100Mg[02]"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Pregabakern 100Mg [02]",
+        "so_luong": "14",
+        "don_vi_tinh": "Viên",
+        "don_gia": "15.950",
+        "thanh_tien": "223.300"
+      }
+    }
+  ]
+}

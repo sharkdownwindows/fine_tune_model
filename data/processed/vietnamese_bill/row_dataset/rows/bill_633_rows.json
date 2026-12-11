@@ -1,0 +1,122 @@
+{
+  "bill_id": "bill_633",
+  "image_size": {
+    "width": 843,
+    "height": 394
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251219_22h38m41s392_pt4pzkf40e55fc8cfe4fce82752674bb4f2a120_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 633,
+  "ocr_run_id": "68aeaa5b-155d-4130-b616-9a697e8a99c3",
+  "gt_items": 3,
+  "generated_rows": 3,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        50,
+        58,
+        634,
+        209
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000006",
+        "p0_b000007"
+      ],
+      "ocr_texts": [
+        "1 Chai 56.539",
+        "l neoPEPTINE",
+        "DROPS 15ml",
+        "300mg+150mg",
+        "HD18/04/2027S616:@77K25004"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "neoPEPTINE DROPS 15ml 300mg+150mg",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "",
+        "thanh_tien": "56.539"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        51,
+        225,
+        631,
+        299
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000008",
+        "p0_b000009",
+        "p0_b000010"
+      ],
+      "ocr_texts": [
+        "2Zedcal Sp.100ml1Chai52.430",
+        "HD10/11/2027",
+        "S616:271P2411X"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Zedcal Sp. 100 ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "",
+        "thanh_tien": "52.430"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        49,
+        309,
+        651,
+        389
+      ],
+      "anchor_block_id": "p0_b000011",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000012",
+        "p0_b000013",
+        "p0_b000014"
+      ],
+      "ocr_texts": [
+        "3 dasBRAIN 1 g",
+        "20Vie269.640",
+        "HD09/07/2027",
+        "S6161C86070"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "dasBRAIN 1 g",
+        "so_luong": "20",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "269.640"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "bill_id": "bill_369",
+  "sample_index": 369,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 369,
+  "source_image": "img_20251213_17h56m36s742_b78cjh7a7e0ad9a1894200991b38b42d80344e0_0.jpg",
+  "image_size": {
+    "width": 639,
+    "height": 428
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Định lượng Bilirubin toàn phần",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "51.000 VNĐ"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Đo hoạt độ GGT (Gama Glutamyl Transferase)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "46.000 VNĐ"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Định lượng AFP (Alpha Fetoproteine)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "152.000 VNĐ"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Định lượng Bilirubin trực tiếp (bilirubin gián tiếp được ngoại suy khi chỉ định kèm Định lượng bilirubin toàn phần)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "51.000 VNĐ"
+    },
+    {
+      "stt": "5",
+      "ten_dich_vu": "Đo hoạt độ AST (GOT)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "51.000 VNĐ"
+    },
+    {
+      "stt": "6",
+      "ten_dich_vu": "Đo hoạt độ ALT (GPT)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "51.000 VNĐ"
+    },
+    {
+      "stt": "7",
+      "ten_dich_vu": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+      "so_luong": "1",
+      "don_vi_tinh": "",
+      "don_gia": "",
+      "thanh_tien": "113.000 VNĐ"
+    }
+  ]
+}

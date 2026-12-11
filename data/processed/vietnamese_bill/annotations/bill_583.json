@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_583",
+  "sample_index": 583,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 583,
+  "source_image": "img_20251218_15h47m51s116_9hs7qa03619daf56fd4755945d38262f7ea4a80_0.jpg",
+  "image_size": {
+    "width": 1033,
+    "height": 403
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zitromax Sus 200mg/5ml - 15ml (Chai)",
+      "so_luong": "1",
+      "don_vi_tinh": "Lọ",
+      "don_gia": "121.787",
+      "thanh_tien": "121.787"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+      "so_luong": "1",
+      "don_vi_tinh": "Chai",
+      "don_gia": "65.163",
+      "thanh_tien": "65.163"
+    }
+  ]
+}

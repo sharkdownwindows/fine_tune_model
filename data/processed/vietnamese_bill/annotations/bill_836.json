@@ -1,0 +1,45 @@
+{
+  "bill_id": "bill_836",
+  "sample_index": 836,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 836,
+  "source_image": "img_20251225_12h22m47s784_qym5fyb5acb9ccf99c404895b7e23805be71d40_0.jpg",
+  "image_size": {
+    "width": 663,
+    "height": 490
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Thyrozol 10mg (Thiamazole)",
+      "so_luong": "180",
+      "don_vi_tinh": "Viên",
+      "don_gia": "3,500",
+      "thanh_tien": "630,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Levothyrox 100mcg (Levothyroxine)",
+      "so_luong": "90",
+      "don_vi_tinh": "Viên",
+      "don_gia": "2,220",
+      "thanh_tien": "199,800"
+    },
+    {
+      "stt": "3",
+      "ten_dich_vu": "Esserose (Phospholipids 450mg)",
+      "so_luong": "180",
+      "don_vi_tinh": "Viên",
+      "don_gia": "7,150",
+      "thanh_tien": "1,287,000"
+    },
+    {
+      "stt": "4",
+      "ten_dich_vu": "Abricotis (Canxi 600mg, vitamin D3 500IU)",
+      "so_luong": "180",
+      "don_vi_tinh": "Viên",
+      "don_gia": "6,270",
+      "thanh_tien": "1,128,600"
+    }
+  ]
+}

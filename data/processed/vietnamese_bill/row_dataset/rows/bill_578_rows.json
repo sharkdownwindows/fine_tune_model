@@ -1,0 +1,161 @@
+{
+  "bill_id": "bill_578",
+  "image_size": {
+    "width": 936,
+    "height": 555
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251218_13h54m10s912_lg1t2te95d381ad40b4947b95c6888bbe6558b0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 578,
+  "ocr_run_id": "dfdb9791-007c-4762-af25-05594c47f669",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        55,
+        78,
+        726,
+        200
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1Chai32.040",
+        "1 SALLET-SP.100",
+        "ML2mg/5ml",
+        "S6160208.25",
+        "HD04/08/2027"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "SALLET- Sp. 100 ML 2mg/5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "",
+        "thanh_tien": "32.040"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        55,
+        213,
+        726,
+        341
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "14 Ong 53.130",
+        "2BATIwell 2 mg/",
+        "2,5 ml",
+        "HD03/06/2028",
+        "S616:002725"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "BATIwell 2 mg/ 2,5 ml",
+        "so_luong": "14",
+        "don_vi_tinh": "Ông",
+        "don_gia": "",
+        "thanh_tien": "53.130"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        53,
+        352,
+        702,
+        446
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 0.9091,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "6Vien 6.558",
+        "3Berztin DT mg",
+        "HD20/08/2028",
+        "S6160108.25"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Berztin DT 5 mg",
+        "so_luong": "6",
+        "don_vi_tinh": "Viên",
+        "don_gia": "",
+        "thanh_tien": "6.558"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        56,
+        456,
+        743,
+        547
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000017",
+        "p0_b000018",
+        "p0_b000019",
+        "p0_b000020",
+        "p0_b000021"
+      ],
+      "ocr_texts": [
+        "4Elumast4mg",
+        "15G6i",
+        "192.120",
+        "HD30/04/2027",
+        "So16:Z008"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Elumast 4 mg",
+        "so_luong": "15",
+        "don_vi_tinh": "Gói",
+        "don_gia": "",
+        "thanh_tien": "192.120"
+      }
+    }
+  ]
+}

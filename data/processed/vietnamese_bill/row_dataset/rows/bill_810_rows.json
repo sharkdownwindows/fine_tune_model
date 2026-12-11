@@ -1,0 +1,182 @@
+{
+  "bill_id": "bill_810",
+  "image_size": {
+    "width": 623,
+    "height": 587
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251224_15h32m33s448_5x85x60e68ade438124eb4bc7525f7b5b2fb6d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 810,
+  "ocr_run_id": "6786271d-4af4-418d-9aa9-b77662073cfa",
+  "gt_items": 4,
+  "generated_rows": 4,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004",
+    "p0_b000005",
+    "p0_b000006",
+    "p0_b000007"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        15,
+        76,
+        567,
+        184
+      ],
+      "anchor_block_id": "p0_b000009",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000008",
+        "p0_b000010",
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011"
+      ],
+      "ocr_texts": [
+        "Zealargy 10mg",
+        "1",
+        "S6L6ET915E5013-HanDung14/09/2027",
+        "182.610",
+        "6.087",
+        "30Vin"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Zealargy 10mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "6.087",
+        "thanh_tien": "182.610"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        13,
+        197,
+        568,
+        324
+      ],
+      "anchor_block_id": "p0_b000014",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000015",
+        "p0_b000016",
+        "p0_b000018",
+        "p0_b000020",
+        "p0_b000017",
+        "p0_b000019"
+      ],
+      "ocr_texts": [
+        "Emzinc tablets 20mg",
+        "2",
+        "S6L6E16RB25003-Han Dung15/05/2027",
+        "Vien",
+        "102.300",
+        "30",
+        "3.410"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Emzinc tablets 20mg",
+        "so_luong": "30",
+        "don_vi_tinh": "Viên",
+        "don_gia": "3.410",
+        "thanh_tien": "102.300"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        9,
+        344,
+        567,
+        451
+      ],
+      "anchor_block_id": "p0_b000022",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000025",
+        "p0_b000026",
+        "p0_b000027"
+      ],
+      "ocr_texts": [
+        "Menzag-tuyp15g",
+        "3",
+        "S6Lo071125-Han Dung07/11/2028",
+        "1",
+        "Tuyp",
+        "89.525",
+        "89.525"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Menzag - tuýp 15g",
+        "so_luong": "1",
+        "don_vi_tinh": "Tuýp",
+        "don_gia": "89.525",
+        "thanh_tien": "89.525"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        7,
+        469,
+        570,
+        581
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000028",
+        "p0_b000029",
+        "p0_b000030",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000033",
+        "p0_b000034"
+      ],
+      "ocr_texts": [
+        "Dalibour-chai60ml",
+        "4",
+        "S6Lo14032025-Han Dung:14/03/2027",
+        "Chai",
+        "2",
+        "12.285",
+        "24.570"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Dalibour - chai 60ml",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "12.285",
+        "thanh_tien": "24.570"
+      }
+    }
+  ]
+}

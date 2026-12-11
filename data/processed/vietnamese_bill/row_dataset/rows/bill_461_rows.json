@@ -1,0 +1,194 @@
+{
+  "bill_id": "bill_461",
+  "image_size": {
+    "width": 648,
+    "height": 513
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251215_21h33m54s682_drcarfbfb6dfb846f64688888cf684b84c7d9e0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 461,
+  "ocr_run_id": "b944a9b4-1e79-42ab-94ab-9c5a0e70e188",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        38,
+        40,
+        486,
+        129
+      ],
+      "anchor_block_id": "p0_b000003",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000004",
+        "p0_b000003",
+        "p0_b000005",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "1Chai 56.710",
+        "1CITIwel Sp.60ml",
+        "50mg/10ml",
+        "S616:160225",
+        "HD:28/02/2028"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "CITIwel Sp. 60ml 50 mg/10 ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "56.710",
+        "thanh_tien": "56.710"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        38,
+        135,
+        483,
+        223
+      ],
+      "anchor_block_id": "p0_b000008",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000009",
+        "p0_b000010",
+        "p0_b000008",
+        "p0_b000011",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Goi",
+        "13.530",
+        "2SiroHederaGOI",
+        "5ml0,035g/5ml",
+        "HD:20/06/2027S16:100624"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Siro Hedera GÓI 5ml 0,035g/5ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Gói",
+        "don_gia": "4.510",
+        "thanh_tien": "13.530"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        38,
+        226,
+        468,
+        315
+      ],
+      "anchor_block_id": "p0_b000013",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000015",
+        "p0_b000016"
+      ],
+      "ocr_texts": [
+        "Vien7.920",
+        "3BERZTINDT 20",
+        "mg",
+        "HD:19/08/2028S16:010825"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "BERZTIN DT 20 mg",
+        "so_luong": "3",
+        "don_vi_tinh": "Viên",
+        "don_gia": "2.640",
+        "thanh_tien": "7.920"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        38,
+        321,
+        482,
+        412
+      ],
+      "anchor_block_id": "p0_b000017",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000018",
+        "p0_b000017",
+        "p0_b000019",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "1Chai 36.808",
+        "4Desloratadin Sp.",
+        "40ml2,5mg/5ml",
+        "HD10/10/2028S6161101025"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Desloratadin Sp. 40 ml 2,5 mg/5ml",
+        "so_luong": "1",
+        "don_vi_tinh": "Chai",
+        "don_gia": "36.808",
+        "thanh_tien": "36.808"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        34,
+        416,
+        482,
+        507
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000023",
+        "p0_b000021",
+        "p0_b000024",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "9Goi",
+        "25.272",
+        "5EFFEraigan GOI",
+        "150mg",
+        "HD:26/09/2026S16:B1883"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "EFFEralgan GÓI 150 mg",
+        "so_luong": "9",
+        "don_vi_tinh": "Gói",
+        "don_gia": "2.808",
+        "thanh_tien": "25.272"
+      }
+    }
+  ]
+}

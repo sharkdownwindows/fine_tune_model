@@ -1,0 +1,208 @@
+{
+  "bill_id": "bill_925",
+  "image_size": {
+    "width": 993,
+    "height": 608
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251227_08h11m15s898_9q8ytb7027a6c115e2462c92ee75470788a48d0_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 925,
+  "ocr_run_id": "23e42a62-b0db-46b4-9940-df9026fd63d5",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        127,
+        66,
+        960,
+        178
+      ],
+      "anchor_block_id": "p0_b000004",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000003",
+        "p0_b000004",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006"
+      ],
+      "ocr_texts": [
+        "ong",
+        "1",
+        "Guacanyl1.5mg/66,5mg",
+        "48,000",
+        "8,000",
+        "6"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Guacanyl 1.5 mg/66,5 mg",
+        "so_luong": "6",
+        "don_vi_tinh": "ống",
+        "don_gia": "8,000",
+        "thanh_tien": "48,000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        132,
+        183,
+        960,
+        288
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000009",
+        "p0_b000014",
+        "p0_b000013",
+        "p0_b000012"
+      ],
+      "ocr_texts": [
+        "Ong",
+        "Desone 0,5mgml",
+        "2",
+        "33,000",
+        "11,000",
+        "3"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "Desone 0,5mg/ml",
+        "so_luong": "3",
+        "don_vi_tinh": "Ông",
+        "don_gia": "11,000",
+        "thanh_tien": "33,000"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        139,
+        294,
+        959,
+        397
+      ],
+      "anchor_block_id": "p0_b000015",
+      "name_prefix_similarity": 0.8462,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000016",
+        "p0_b000015",
+        "p0_b000017",
+        "p0_b000020",
+        "p0_b000019",
+        "p0_b000018"
+      ],
+      "ocr_texts": [
+        "vién",
+        "Cpesinkast Smg",
+        "3",
+        "15,000",
+        "5,000",
+        "3"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Opesinkast 5 mg",
+        "so_luong": "3",
+        "don_vi_tinh": "viên",
+        "don_gia": "5,000",
+        "thanh_tien": "15,000"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        140,
+        392,
+        956,
+        489
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000023",
+        "p0_b000024",
+        "p0_b000026",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "chai",
+        "NasonexspraySomcg/xit",
+        "4",
+        "230,000",
+        "230,000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Nasonex spray 50mcg/xịt",
+        "so_luong": "1",
+        "don_vi_tinh": "chai",
+        "don_gia": "230,000",
+        "thanh_tien": "230,000"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        143,
+        479,
+        961,
+        588
+      ],
+      "anchor_block_id": "p0_b000028",
+      "name_prefix_similarity": 0.9474,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000027",
+        "p0_b000032",
+        "p0_b000031",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "Lan",
+        "Khannhi chatluong cao",
+        "5",
+        "150,000",
+        "150,000",
+        "1"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Khám nhi chất lượng cao",
+        "so_luong": "1",
+        "don_vi_tinh": "Lần",
+        "don_gia": "150,000",
+        "thanh_tien": "150,000"
+      }
+    }
+  ]
+}

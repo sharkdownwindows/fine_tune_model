@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_492",
+  "sample_index": 492,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 492,
+  "source_image": "img_20251216_16h55m56s581_ywt0yzc0b3b04cc0cd4bf5983e41d89838b6760_0.jpg",
+  "image_size": {
+    "width": 995,
+    "height": 361
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "ESPACOX 200MG (Celecoxib) (H/30) (1051681-30371",
+      "so_luong": "14",
+      "don_vi_tinh": "Viên",
+      "don_gia": "13,000",
+      "thanh_tien": "182,000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Estor 40mg (Esomeprazol) (H/28) (1054664-30452)",
+      "so_luong": "7",
+      "don_vi_tinh": "Viên",
+      "don_gia": "18,000",
+      "thanh_tien": "126,000"
+    }
+  ]
+}

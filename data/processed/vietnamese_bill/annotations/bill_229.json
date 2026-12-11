@@ -1,0 +1,29 @@
+{
+  "bill_id": "bill_229",
+  "sample_index": 229,
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 229,
+  "source_image": "d1141a2e7cab488ca14a1e7f781f17730_0.jpg",
+  "image_size": {
+    "width": 1272,
+    "height": 449
+  },
+  "master_data": [
+    {
+      "stt": "1",
+      "ten_dich_vu": "Zibifer 1500MG (CHAI 30ML)",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "147.000",
+      "thanh_tien": "294.000"
+    },
+    {
+      "stt": "2",
+      "ten_dich_vu": "Zedcal (Chai 100ml)",
+      "so_luong": "2",
+      "don_vi_tinh": "Chai",
+      "don_gia": "53.500",
+      "thanh_tien": "107.000"
+    }
+  ]
+}

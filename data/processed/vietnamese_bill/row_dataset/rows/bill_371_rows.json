@@ -1,0 +1,202 @@
+{
+  "bill_id": "bill_371",
+  "image_size": {
+    "width": 693,
+    "height": 494
+  },
+  "coordinate_format": "xyxy_pixels",
+  "method": "ocr_name_anchor_pilot_v1",
+  "status": "PENDING_MANUAL_QA",
+  "source_image": "img_20251213_18h10m47s069_lz9ropb23f3f78beb04803851f25f5a51bc9040_0.jpg",
+  "source_parquet": "train-00000-of-00001.parquet",
+  "source_row": 371,
+  "ocr_run_id": "01c0ceba-5004-4e25-b929-190d0f129153",
+  "gt_items": 5,
+  "generated_rows": 5,
+  "unassigned_ocr_block_ids": [
+    "p0_b000000",
+    "p0_b000001",
+    "p0_b000002",
+    "p0_b000003",
+    "p0_b000004"
+  ],
+  "rows": [
+    {
+      "row_index": 1,
+      "bbox": [
+        19,
+        107,
+        625,
+        168
+      ],
+      "anchor_block_id": "p0_b000005",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000005",
+        "p0_b000008",
+        "p0_b000007",
+        "p0_b000006",
+        "p0_b000009"
+      ],
+      "ocr_texts": [
+        "1.Kham dich vu",
+        "150.000",
+        "150.000",
+        "1",
+        "theo yeu cau"
+      ],
+      "master_data": {
+        "stt": "1",
+        "ten_dich_vu": "Khám dịch vụ theo yêu cầu",
+        "so_luong": "1",
+        "don_vi_tinh": "",
+        "don_gia": "150.000",
+        "thanh_tien": "150.000"
+      }
+    },
+    {
+      "row_index": 2,
+      "bbox": [
+        17,
+        177,
+        623,
+        271
+      ],
+      "anchor_block_id": "p0_b000010",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000013",
+        "p0_b000012",
+        "p0_b000011",
+        "p0_b000010",
+        "p0_b000014",
+        "p0_b000015"
+      ],
+      "ocr_texts": [
+        "155.322",
+        "155.322",
+        "1",
+        "2.FlixoNASE0,05%",
+        "(W/WCHAI60",
+        "LIEU)"
+      ],
+      "master_data": {
+        "stt": "2",
+        "ten_dich_vu": "FlixoNASE 0,05% (W/W) (CHAI 60 LIỀU)",
+        "so_luong": "1",
+        "don_vi_tinh": "CHAI",
+        "don_gia": "155.322",
+        "thanh_tien": "155.322"
+      }
+    },
+    {
+      "row_index": 3,
+      "bbox": [
+        16,
+        271,
+        626,
+        340
+      ],
+      "anchor_block_id": "p0_b000016",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000019",
+        "p0_b000018",
+        "p0_b000016",
+        "p0_b000017",
+        "p0_b000020"
+      ],
+      "ocr_texts": [
+        "27.500",
+        "5.500",
+        "3.Suplizinc 70mg",
+        "5",
+        "(G6i)"
+      ],
+      "master_data": {
+        "stt": "3",
+        "ten_dich_vu": "Suplizinc 70mg (Gói)",
+        "so_luong": "5",
+        "don_vi_tinh": "Gói",
+        "don_gia": "5.500",
+        "thanh_tien": "27.500"
+      }
+    },
+    {
+      "row_index": 4,
+      "bbox": [
+        14,
+        340,
+        624,
+        408
+      ],
+      "anchor_block_id": "p0_b000021",
+      "name_prefix_similarity": 0.9231,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000024",
+        "p0_b000023",
+        "p0_b000022",
+        "p0_b000021",
+        "p0_b000025"
+      ],
+      "ocr_texts": [
+        "130.326",
+        "65.163",
+        "2",
+        "4.Thuc Ho Astemix",
+        "Chai 120ml"
+      ],
+      "master_data": {
+        "stt": "4",
+        "ten_dich_vu": "Thuốc Ho Astemix (Chai 120ml)",
+        "so_luong": "2",
+        "don_vi_tinh": "Chai",
+        "don_gia": "65.163",
+        "thanh_tien": "130.326"
+      }
+    },
+    {
+      "row_index": 5,
+      "bbox": [
+        15,
+        407,
+        624,
+        474
+      ],
+      "anchor_block_id": "p0_b000026",
+      "name_prefix_similarity": 1.0,
+      "ambiguous_anchor": false,
+      "amount_found_in_ocr": true,
+      "ocr_block_ids": [
+        "p0_b000029",
+        "p0_b000028",
+        "p0_b000026",
+        "p0_b000027",
+        "p0_b000030"
+      ],
+      "ocr_texts": [
+        "8.800",
+        "1.760",
+        "5.Zaromax200",
+        "5",
+        "200MG-GOI"
+      ],
+      "master_data": {
+        "stt": "5",
+        "ten_dich_vu": "Zaromax 200 (200MG - GÓI)",
+        "so_luong": "5",
+        "don_vi_tinh": "GÓI",
+        "don_gia": "1.760",
+        "thanh_tien": "8.800"
+      }
+    }
+  ]
+}
